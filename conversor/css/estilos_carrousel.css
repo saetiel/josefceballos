@@ -1,0 +1,16 @@
+/*Este css controla el responsive de las imágenes*/
+.img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/*Esta entrada controla el tamaño a lo ancho de las imágenes del carrusel*/
+.container-sm {
+    --width: 520px;
+    height: var(--width);
+    margin:auto;
+}
+
+.height {
+    width: var(--widtht);
+}

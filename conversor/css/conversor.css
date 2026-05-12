@@ -1,0 +1,642 @@
+/* Aquí empieza el CSS de la hoja de conversion*/
+body {
+    background-image: url(../assets/img/conversor/fondo_conversor.jpg);
+    position:relative;
+    z-index:-5000;
+}
+* {
+    font-size: 14px;
+}
+.fondo_principal {
+    background-image: url(../assets/img/conversor/fondo_conversor.jpg);
+    background-attachment: fixed;
+    width: 1080px;
+    background-color: rgba(0,0,0,0.6);
+    align-content: center;
+    align-self: center;
+    position: static;
+   
+}
+.nueva_entrada_ico {
+    width: 1em;
+    height: 1em;
+}
+
+.nueva_entrada_ico:hover {
+    cursor: pointer;
+}
+
+.starwars_ico {
+    align-self: center;
+    width: 100%;
+
+}
+
+.text_rules {
+    align-content: center;
+    align-self: center;
+    border-radius: 50px;
+    background-image: url(../assets/img/conversor/stars_unsplash.jpg);
+    
+    -webkit-box-shadow: 10px 10px 31px 0px rgba(255,255,255,1);
+    -moz-box-shadow: 10px 10px 31px 0px rgba(255,255,255,1);
+    box-shadow: 10px 10px 31px 0px rgba(255,255,255,1);
+    -webkit-box-shadow: inset 10px 0px 31px 0px rgba(255,255,204,1);
+    -moz-box-shadow: inset 0px 0px 31px 0px rgba(255,255,204,1);
+    box-shadow: inset 0px 0px 31px 0px rgba(255,255,204,1);
+    padding: 2em;
+    border:2px solid #ffffcc;
+}
+
+
+
+.d6_d20_conversor {
+    color:#ffed00;
+    text-align: center;
+    font-size: 2em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 26.32pt;
+}
+
+.rules_conversor {
+    color:#fff;
+    text-align: justify;
+}
+
+
+.firma_footer {
+    color:#fff;
+    text-align: right;
+}
+
+.volver {
+    text-decoration: underline;
+    font-family: 'Poppins', sans-serif;
+    font-weight: regular;
+    font-size: 1em;
+    color:#00ffff;
+}
+
+/*Aquí empiezan los estilos del div de la ficha D6*/
+
+.imagen_dados {
+    width: 10%;
+    align-self: center;
+}
+
+.dseis_titulo {
+    color: #ffed00 !important;
+    text-align: center;
+    font-family: 'poppins', sans-serif;
+    font-weight: bold;
+    font-size: 2.5em;
+    text-transform: uppercase;
+}
+
+.ficha_d6 {
+       
+    border-radius: 20px;
+    background-image: url(../assets/img/conversor/stars_unsplash.jpg);
+    border-style: groove;
+}
+
+
+
+.selectores_ficha {
+   
+    color:#ffed00;
+    font-family: 'roboto', sans-serif;
+    font-size: .9em;
+    text-align: right;
+}
+
+.atributos_ficha {
+   
+    color:#ffed00;
+    font-family: 'roboto', sans-serif;
+    font-size: .9em;
+    text-align: left;
+}
+
+
+
+.cajas_texto {
+    border-radius: 20px;
+    font-family: 'roboto', sans-serif;
+    text-align: center;
+    font-size: .9em;
+    color: #0026ff;
+}
+
+
+.avatar_clase {
+    border-radius:10px;
+    border: 2px solid red;  
+}
+
+.desplegable {
+    color:#ffed00;
+    font-size: 1.5em;
+    text-align: right;
+    line-height: 0.2em;
+    
+    
+}
+
+.cajas_texto {
+    grid-area: dados;
+}
+
+.desplegable :hover {
+    cursor: pointer;
+    
+}
+.btn {
+    align-self: center;
+}
+
+.caja_puntos {
+    font-family: 'roboto', sans-serif;
+    text-align: center;
+    font-size: .9em;
+    color: #0026ff;
+    width: 90%;
+    
+
+}
+.nombre_del_pj_copia {
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1em;
+    color: #cc9933;
+    
+    
+}
+
+.caja_armas {
+
+    
+    padding: 3%;
+    text-align:center;
+   
+  
+}
+
+
+.registro_creditos {
+    color:#0026ff;
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1em;
+    
+}
+
+.d6btn {
+    border-radius: 10px;
+    background-color: #fff;
+    border-style: groove;
+    border: 1px solid #cc9933;
+    filter: filter
+}
+
+.pf {
+    color:#ffed00;
+    font-family: 'roboto', sans-serif;
+    font-size: .9em;
+    text-align: center;
+}
+
+.input {
+    box-sizing: border-box;
+    
+}
+
+.atributos {
+    font-family:            'roboto', sans-serif;
+    color:                               #cc9933;
+    border-radius:                          20px;
+}
+
+/*Aquí empieza el CSS de los divs para añadir nuevas habilidades a los atributos en D6*/
+
+
+.blindaje_opts {
+    font-family:        'roboto', sans-serif;
+    font-weight:        bold;
+    color:#000          #000;
+    margin-left: -15px;
+}
+.content_des_new_hab {
+    width:                          1080px;
+    height:                           240%;
+    align-content:                  center;
+    align-self:                     center;
+    background:     rgba(175,175,175,0.85);
+    position:                     relative;
+    justify-self:                   center;
+    /* z-index:                          3000; */
+  
+}
+
+.popup_cerrado {
+    margin-left:                    -3000px;
+    width:                          1080px;
+    height:                           240%;
+    align-content:                  center;
+    align-self:                     center;
+    background:     rgba(175,175,175,0.85);
+    position:                     absolute;
+    justify-self:                   relative;
+    z-index:                          3000;
+  
+}
+
+.popup_cerradoCon {
+    margin-left:                    -3000px;
+    width:                          1080px;
+    height:                           240%;
+    align-content:                  center;
+    align-self:                     center;
+    background:     rgba(175,175,175,0.85);
+    position:                     absolute;
+    justify-self:                   center;
+    z-index:                          3000;
+  
+}
+
+.popup_abierto {
+    
+    width:                          1080px;
+    height:                           240%;
+    align-content:                  center;
+    align-self:                     center;
+    background:     rgba(175,175,175,0.85);
+    position:                     relative;
+    justify-self:                   center;
+    z-index:                          10000;
+    margin-left:                      419px;
+    margin-top:                          0%;
+    
+  
+}
+
+.popup_abiertoCon {
+    
+    width:                          1080px;
+    height:                           240%;
+    align-content:                  center;
+    align-self:                     center;
+    background:     rgba(175,175,175,0.85);
+    position:                     absolute;
+    justify-self:                   center;
+    z-index:                          3000;
+  
+}
+
+.content_new_hab {
+    
+    margin:                          50% auto;
+    width:                             350px;
+    height:                             125px;
+    border-radius:                       40px;
+    background:                          #000;
+    border:                 2px solid #ab0505;
+    padding:                             15px;
+    text-align:                        center;
+}
+
+.atributosNH {
+    font-family:            'roboto', sans-serif;
+    color:                                  #fff;
+    border-radius:                          20px;
+    width:                                   20%;
+    
+}
+
+.dadosNH {
+    font-family:            'roboto', sans-serif;
+    color:                                  #fff;
+    border-radius:                          20px;
+    width:                                   20%;
+    text-align:                           center;
+}
+
+.ficha_d20 {
+       
+    border-radius:      20px;
+    background-image:   url(../assets/img/conversor/stars_unsplash.jpg);
+    border-style:       groove;
+    padding:            5%;
+    
+    
+}
+
+.d20titulo {
+    color:              #cf0000 !important;
+    text-align:          center;
+    font-family:        'poppins', sans-serif;
+    font-weight:         bold;
+    font-size:           2.5em;
+    text-transform:      uppercase;
+}
+
+.mod_l {
+    font-family:        'roboto', sans-serif;
+    border-radius:      15px 0 0 15px;
+    border:             1px solid #cc9933;
+    text-align:         left;
+    width:              100px;
+    color:              #cc9933;
+    font-weight:        bold;
+}
+.mod_m {
+    font-family:        'roboto', sans-serif;
+    border:             1px solid #cc9933;
+    text-align:         left;
+    width:              20px;
+    color:              #ffed00;
+}
+.mod_r {
+    font-family:        'roboto', sans-serif;
+    border-radius:      0 15px 15px 0;
+    border:             1px solid #cc9933;
+    text-align:         left;
+    width:              20px;
+    color:              #99ffff;
+}
+.modificadoresD20 {
+   margin-left:45px;
+}
+.attrb_basicos {
+    font-family:        'roboto', sans-serif;
+    font-size:          1em;
+    color:              #ffed00;
+    height:             1em;
+    
+    
+}
+
+.attrb_basicos_info {
+    font-family:        'roboto', sans-serif;
+    color:              #795204;
+    background:         #fff;
+    border-radius:      10px;
+    text-align:         center;
+    font-size:          0.9em;
+    /*height:             1.2em;*/
+  
+}
+
+.dado_vitalidad {
+    font-family:        'roboto', sans-serif;
+    color:              #99ffff;
+    background:         #fff;
+    border-radius:      10px;
+    text-align:         center;
+}
+
+.arbol_habilidades {
+    
+    border:             2px solid #cc9933;
+    border-radius:      10px;  
+}
+
+.arbol_habilidades_fuerza {
+    
+    border:             2px solid #cc9933;
+    border-radius:      10px;
+    height:             50vh;
+    
+}
+
+.dotes {
+    
+    border:             2px solid #cc9933;
+    border-radius:      10px;
+    
+    
+}
+
+.dotes_force {
+
+    border:             2px solid #cc9933;
+    border-radius:      10px;
+    height:              50%;
+
+}
+
+.rangos {
+    margin-left:        65%;
+    
+    
+        
+}
+
+.rangos_dotes {
+    font-family:        'roboto', sans-serif;
+    margin-left:        30%;
+    font-weight:        bold;
+    color:              #00ffff;
+}
+
+.rango_cubierta {
+    border-radius:      10px;
+    border:             1px solid #fff;
+    height:             1.2em;
+    width:              40px;
+}
+
+.leyenda {
+    font-family:        'roboto', sans-serif;
+    color:              #ffed00;
+    font-size:          0.8em;
+    
+}
+
+.mods {
+    font-family:        'roboto', sans-serif;
+    color:              #0026ff;
+    border-radius:      10px;
+    background:         #fff;
+    text-align:         center;
+   
+    
+}
+
+.mod_hab {
+    font-weight: bold;
+    text-align: center;
+    color:#cf0000;
+    
+}
+
+.textocontraido {
+
+    letter-spacing: -0.5pt;
+}
+
+.container.fichad20_general {
+
+    width: 100%;
+}
+
+.caja_creditos {
+
+    font-family:        'roboto', sans-serif;
+    color:              #0026ff;
+    border-radius:      10px;
+    background:         #fff;
+    padding:            2px;
+    text-align:         left;
+   
+    
+}
+
+.ventanaCor {
+
+    margin-left:0px;
+    background: #000;
+    color: #ffed00;
+}
+
+.bd20_c {
+    
+    position:                       relative;
+    z-index:                        -2000;
+    margin-top:                     -2000%;
+    
+}
+
+.bd20_op {
+    
+    position:                       relative;
+    z-index:                        2000;
+    width:                          150%;
+    margin-left:                    -5%;
+    margin-top:                     -162%;
+    background:       rgba(175,175,175);
+    
+}
+
+.newhabExp_c {
+    
+    position:                       relative;
+    z-index:                        -2000;
+    margin-top:                     -200%;
+    
+}
+
+.newhabExp_op {
+    
+    position:                       relative;
+    z-index:                        2000;
+    width:                          150%;
+    margin-left:                    -5%;
+    margin-top:                     -384%;
+    background:       rgba(175,175,175);
+    
+}
+
+.content_new_dot {
+    
+    margin:                          50% auto;
+    width:                             350px;
+    height:                             auto;
+    border-radius:                       40px;
+    background:                          #000;
+    border:                 2px solid #ab0505;
+    padding:                             15px;
+    text-align:                        center;
+}
+
+.opcionesDotes {
+
+    font-family:            'roboto', sans-serif;
+    color:                                #fff;
+    text-align:                             left;
+    
+   
+}
+
+.opcionesHab {
+
+    font-family:            'roboto', sans-serif;
+    color:                                #0026ff;
+    text-align:                             left;
+    
+   
+}
+
+.opcionesDotesCabecera {
+
+    font-family:            'roboto', sans-serif;
+    color:                             #ffed00;
+    font-weight:                            bold;
+    text-align:                           center;
+   
+}
+
+.newhabFront_c {
+    
+    position:                       relative;
+    z-index:                        -2000;
+    margin-top:                     -200%;
+    
+}
+
+.newhabFront_op {
+    
+    position:                       relative;
+    z-index:                        3000;
+    width:                          150%;
+    margin-left:                    19.6%;
+    margin-top:                     -38%;
+    background:       rgba(175,175,175);
+    
+}
+
+.ChabFront_c {
+    
+    position:                       relative;
+    z-index:                        -2000;
+    margin-top:                     -200%;
+    
+}
+
+.ChabFront_op {
+    
+    position:                       relative;
+    z-index:                        3000;
+    width:                          150%;
+    margin-left:                    19.6%;
+    margin-top:                     138%;
+    background:       rgba(175,175,175);
+    
+}
+
+.EHGranuja_c {
+    
+    position:                       relative;
+    z-index:                        -2000;
+    margin-top:                     -200%;
+    
+}
+
+.EHGranuja_op {
+    
+    position:                       relative;
+    z-index:                        3000;
+    width:                          150%;
+    margin-left:                    -5%;
+    margin-top:                     80%;
+    background:       rgba(175,175,175);
+    
+}
+
+.seccionDos {
+    margin-top:10%;
+}

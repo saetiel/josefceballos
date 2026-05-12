@@ -1,0 +1,17 @@
+.banderas {
+     width: 2em;
+     height: auto;
+           
+}
+
+#avatar_fer {
+    width: 20%;
+}
+
+#cabecera {
+    background-color: #31C5FF !important;
+}
+
+#presentacion_txt {
+    text-align: justify;
+}
