@@ -1,0 +1,111 @@
+header{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+header a{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenedorOpciones{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.opcionesGenerales{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+}
+#generarPJ{
+    padding: 10px;
+    border-radius:0.5em;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.selectordeImagenes{
+    
+    margin-top: 10px;
+    margin-left: 125px;
+    display: inline-grid;
+    grid-template-columns: repeat(5, 65px [col-start]);
+    
+}
+
+.selectordeImagenes img{
+    width: 65px;
+}
+
+.selectordeImagenes img:hover{
+    transform:scale(1.5);
+    transition: 0.2s ease-in-out;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+.imageChecked{
+    border: 2px solid #fff;
+    transform:scale(1.5);
+}
+
+.fichaPJ{
+   margin:0 auto;
+   position: absolute;
+   top: 741px;
+    left: 599px;
+}
+
+.heraldicaBase{
+    position:absolute;
+    left: 253px;
+    top: 654px;
+    z-index:10;
+}
+
+.caracteristicas1{
+    display: flex;
+    flex-direction: column;
+    position:absolute;
+    left: 302px;
+    top: 93px;
+    gap:20px;
+}
+
+.cuerpoymente{
+    display: flex;
+    font-size: 40pt;
+    margin-top:60px;
+    margin-bottom: 96px;
+}
+
+#puntosCuerpo{
+   margin-left:275px;
+}
+
+#puntosMente{
+    margin-left: -115px;
+}
+
+.atributos{
+    display: none;
+   
+}
+
+.atributos_mostrados{
+    display:flex;
+    flex-direction: column;
+    gap:0;
+}
+
+.armas{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: -100px;
+    overflow: none;
+    font-size: 10pt;
+}

@@ -1,0 +1,265 @@
+@import url(../font/HeroQuest.ttf);
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "HeroQuest";
+}
+
+body{
+    background-image:url(../img/pexels-scottwebb-2117937.jpg);
+}
+.contenedor{
+    display: flex;
+    flex-direction: column;
+}
+.cabecera{
+    display: flex;
+    justify-content: center;
+    
+}
+
+header{
+    display: flex;
+    justify-content: center;
+   
+}
+.cabecera header img{
+   width: 50%;
+}
+.navegacion{
+   
+    width: 150px;
+    height: 500px;
+    margin-left: 10px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navegacion nav{
+    background-color: #fff;
+    border: 1px solid #000;
+}
+
+.navegacion nav ul li{
+    text-decoration: none;
+    list-style: none;
+    padding: 10px;
+    
+}
+
+.navegacion nav ul li:hover{
+    background-color: #ccc;
+    cursor: pointer;
+}
+
+.contenido{
+    display: flex;
+    gap: 20px;
+}
+
+.hojadepj{
+    margin:0 auto;
+    margin-left: 385px;
+}
+.caracteristicas{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    left: -800px;
+    top: 81px;
+}
+.valores{
+    display:flex;
+  
+    gap:260px;
+    margin-bottom: 140px;
+}
+.clase{
+    margin-bottom: 130px;
+}
+
+h3{
+    font-size: 40pt;
+}
+
+.habilidades{
+    display: flex;
+    justify-content: start;
+    width: 250px;
+    text-align: center;
+}
+
+
+
+#imagenheraldica{
+    position:absolute;
+    left: 819px;
+    top: 917px;
+}
+
+.reconocimientos{
+    background-color: #fff;
+    border:2px solid #000;
+    width: 56%;
+    margin:0 auto;
+}
+.navegacion nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+/*Menú*/
+.fa-bars{
+    display: none  !important;
+}
+
+/*Responsive*/
+@media (max-width: 1440px){
+    .hojadepj{
+        margin-left: 0px;
+        position: absolute;
+        left:331px;
+        z-index:-1;
+    }
+
+    #imagenheraldica{
+        position:absolute;
+        left: 586px;
+        top: 902px;
+    }
+
+    .caracteristicas{
+        left: 338px;
+        top: 81px;
+    }
+
+    .reconocimientos{
+        position: absolute;
+        top:1389px;
+        left:296px;
+    }
+}
+
+@media (max-width: 1366px){
+   
+    #imagenheraldica{
+        left:585px;
+        top: 889px;
+    }
+}
+
+@media (max-width: 750px){
+    body{
+        display:flex;
+        justify-content: start;
+    }
+    .contenedor{
+        display: flex;
+        flex-direction: column;
+        
+    }
+    .cabecera {
+        display:flex;
+        justify-content: center;
+        position:absolute;
+        left:320px;
+    }
+
+    .cabecera header img{
+        width: 75%;
+    }
+    .contenido{
+        gap:0px;
+        position: absolute;
+        left: 150px;
+    }
+
+    .hojadepj{
+        margin-left: 0px;
+        position: absolute;
+        top:150px;
+        left:0px;
+    }
+
+    .navegacion{
+        position: absolute;
+        left:-160px;
+        top:50px;
+    }
+
+    nav{
+        position: relative;
+        top:50px;
+    }
+
+    .ulCerrada{
+        display: none;
+    }
+
+    .ulAbierta{
+        display: block;
+        margin-top: 15px;
+    }
+
+    .fa-bars{
+        display:block !important;
+        position: absolute;
+        top:-18px;
+        left:45px;
+        font-size: 40pt;
+    }
+
+    #imagenheraldica{
+        position:absolute;
+        left: 406px;
+        top: 803px;
+    }
+
+    .caracteristicas{
+       
+        left: 208px;
+        top: 234px;
+    }
+
+    .reconocimientos{
+        position: absolute;
+        top:1310px;
+        left:250px;
+        text-align: justify;
+        
+    }
+}
+
+@media (max-width: 450px){
+   
+    .cabecera{
+        left:0px;
+        margin-left:100px;
+    }
+
+    .cabecera header img{
+        margin-left: 413px;
+    }
+   
+    .reconocimientos{
+        width: 100%;
+    }
+}
+
+@media (max-width: 375px){
+   
+    .cabecera{
+        left:0px;
+        margin-left:100px;
+    }
+
+    .cabecera header img{
+        margin-left: 413px;
+    }
+   
+    .reconocimientos{
+        width: 100%;
+    }
+}

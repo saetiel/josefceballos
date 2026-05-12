@@ -1,0 +1,101 @@
+.contenedorHab{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+.navegacionHab {
+    display: flex;
+    position:fixed;
+    background-color: #9c9c9c;
+    gap:20px;
+    margin-bottom: 10px;
+}
+
+.navegacionHab a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.navegacionHab a:hover{
+    color:aqua;
+}
+
+.navegacionHab ul{
+    display: flex;
+}
+
+
+.navegacionHab ul li {
+   
+    list-style: none;
+}
+
+.navegacionHab ul li a {
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.contenedorHabilidades{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    margin-bottom: 10px;
+}
+
+.margenSuperior{
+    margin-top: 25px;
+}
+
+.tituloBerserker{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #9c9c9c;
+}
+
+.cartasBerserker, .textoCartas{
+    border: 2px solid black;
+}
+
+.cartasBerserker img{
+    height: 250px;
+}
+.textoCartas{
+    height: 258px;
+    padding: 10px;
+    background-color: #fff;
+}
+.explicacion {
+    display: flex;
+    align-items: center;
+}
+
+.pixie{
+    font-size: 9pt;
+}
+
+@media (max-width: 750px){
+
+   
+    .margenSuperior{
+        margin-top: 0px;
+    }
+
+    .contenedorHabilidades{
+        width: 100%;
+    }
+
+    .tituloBerserker{
+       width: 100%;
+
+    }
+
+    .explicacion{
+        flex-direction: column;
+    }
+
+    .textoCartas{
+        width: 50%;
+        height: 100%;
+    }
+}

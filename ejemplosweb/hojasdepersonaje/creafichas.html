@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/general.css">
+    <title>Creador de fichas de HeroQuest</title>
+</head>
+<body>
+    <div class="contenedor">
+        <div class="cabecera">
+            <header><a href="index.html"><img src="img/heroquest_logo.png" alt="logo de heroquest"></a><h1>Creador de fichas</h1></header>
+        </div>
+        <div class="contenedorOpciones">
+           
+            <div class="opcionesGenerales">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombrePJ">
+                <label for="razaPJ">Raza:</label>
+                <select name="razaPJ" id="razaPJ">
+                    <option value="humano" selected>Humano</option>
+                    <option value="elfo">Elfo</option>
+                    <option value="enano">Enano</option>
+                    <option value="orco">Orco</option>
+                    <option value="mediano">Mediano</option>
+                </select>
+                <label for="clasePJ">Clase:</label>
+                <select name="clasePJ" id="clasePJ">
+                
+                    
+                </select>
+            </div>
+            <div class="selectordeImagenes">
+             
+                
+            </div>
+            <button id="generarPJ">Generar Personaje</button>
+        </div>
+        <div class="fichaPJ">
+            <div class="heraldicaBase"></div>
+            <div class="caracteristicas1">
+                <div id="personaje"></div>
+                <div id="nombre"></div>
+                <div class="cuerpoymente">
+                    <div id="puntosMente"></div>
+                    <div id="puntosCuerpo"></div>
+                </div>
+                <div class="atributos">
+                    <div id="notas"></div>
+                <div class="armas">
+                    <label for="armaIni">Arma Inicial</label>
+                    <div id="armaIni"></div>
+                    <label for="ataque">Ataque</label>
+                    <div id="ataque"></div>
+                    <label for="defensa">Defensa</label>
+                    <div id="defensa"></div>
+                    <label for="movimiento">Movimiento</label>
+                    <div id="movimiento">2 dados rojos</div>
+                </div>
+                 </div>
+            </div>
+            <img src="img/hojadepersonaje.png" alt="fichaPJ">
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/creapj.js"></script>
+    
+
+</body>
+</html>
