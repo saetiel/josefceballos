@@ -1,0 +1,1385 @@
+May 17 14:10:45 10.71.57.0 u109380757 Connection from 10.71.57.0 port 57760 on 82.165.89.2 port 22 rdomain ""
+May 17 14:10:45 10.71.57.0 u109380757 Accepted password for u109380757 from 10.71.57.0 port 57760 ssh2
+May 17 14:10:45 10.71.57.0 u109380757 Starting session: subsystem 'sftp' for u109380757 from 10.71.57.0 port 57760 id 0
+May 17 14:10:45 10.71.57.0 u109380757 session opened for local user u109380757 from [10.71.57.0]
+May 17 14:12:10 10.71.57.0 u109380757 Connection from 10.71.57.0 port 58118 on 82.165.89.2 port 22 rdomain ""
+May 17 14:12:11 10.71.57.0 u109380757 Accepted password for u109380757 from 10.71.57.0 port 58118 ssh2
+May 17 14:12:10 10.71.57.0 u109380757 Connection from 10.71.57.0 port 58116 on 82.165.89.2 port 22 rdomain ""
+May 17 14:12:11 10.71.57.0 u109380757 Accepted password for u109380757 from 10.71.57.0 port 58116 ssh2
+May 17 14:12:11 10.71.57.0 u109380757 Starting session: subsystem 'sftp' for u109380757 from 10.71.57.0 port 58116 id 0
+May 17 14:12:11 10.71.57.0 u109380757 Starting session: subsystem 'sftp' for u109380757 from 10.71.57.0 port 58118 id 0
+May 17 14:12:11 10.71.57.0 u109380757 session opened for local user u109380757 from [10.71.57.0]
+May 17 14:12:11 10.71.57.0 u109380757 session opened for local user u109380757 from [10.71.57.0]
+May 17 14:12:11 10.71.57.0 u109380757 open "/index.html" flags READ mode 0666
+May 17 14:12:11 10.71.57.0 u109380757 open "/ferboards.html" flags READ mode 0666
+May 17 14:12:11 10.71.57.0 u109380757 close "/index.html" bytes read 31794 written 0
+May 17 14:12:11 10.71.57.0 u109380757 [10.71.57.0|get|0|31794|0|0|0|2f696e6465782e68746d6c|]
+May 17 14:12:11 10.71.57.0 u109380757 close "/ferboards.html" bytes read 30921 written 0
+May 17 14:12:11 10.71.57.0 u109380757 [10.71.57.0|get|0|30921|0|0|0|2f666572626f617264732e68746d6c|]
+May 17 14:12:11 10.71.57.0 u109380757 open "/webs_para_mostrar.html" flags READ mode 0666
+May 17 14:12:12 10.71.57.0 u109380757 open "/andrei/index.html" flags READ mode 0666
+May 17 14:12:12 10.71.57.0 u109380757 close "/webs_para_mostrar.html" bytes read 2584 written 0
+May 17 14:12:12 10.71.57.0 u109380757 [10.71.57.0|get|1|2584|0|0|0|2f776562735f706172615f6d6f73747261722e68746d6c|]
+May 17 14:12:12 10.71.57.0 u109380757 close "/andrei/index.html" bytes read 13816 written 0
+May 17 14:12:12 10.71.57.0 u109380757 [10.71.57.0|get|1|13816|0|0|0|2f616e647265692f696e6465782e68746d6c|]
+May 17 14:12:12 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap.rtl.min.css.map" flags READ mode 0666
+May 17 14:12:12 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap.rtl.min.css" flags READ mode 0666
+May 17 14:12:12 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap.rtl.min.css.map" bytes read 587969 written 0
+May 17 14:12:12 10.71.57.0 u109380757 [10.71.57.0|get|0|587969|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:12:12 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap.rtl.min.css" bytes read 232798 written 0
+May 17 14:12:12 10.71.57.0 u109380757 [10.71.57.0|get|0|232798|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e72746c2e6d696e2e637373|]
+May 17 14:12:12 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap.rtl.css.map" flags READ mode 0666
+May 17 14:12:12 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap.rtl.css" flags READ mode 0666
+May 17 14:12:13 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap.rtl.css.map" bytes read 677854 written 0
+May 17 14:12:13 10.71.57.0 u109380757 [10.71.57.0|get|1|677854|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e72746c2e6373732e6d6170|]
+May 17 14:12:13 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap.rtl.css" bytes read 280181 written 0
+May 17 14:12:13 10.71.57.0 u109380757 [10.71.57.0|get|1|280181|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e72746c2e637373|]
+May 17 14:12:13 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap.min.css.map" flags READ mode 0666
+May 17 14:12:13 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap.min.css" flags READ mode 0666
+May 17 14:12:13 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap.min.css.map" bytes read 588436 written 0
+May 17 14:12:13 10.71.57.0 u109380757 [10.71.57.0|get|0|588436|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e6d696e2e6373732e6d6170|]
+May 17 14:12:13 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap.min.css" bytes read 232691 written 0
+May 17 14:12:13 10.71.57.0 u109380757 [10.71.57.0|get|0|232691|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e6d696e2e637373|]
+May 17 14:12:13 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap.css.map" flags READ mode 0666
+May 17 14:12:13 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap.css" flags READ mode 0666
+May 17 14:12:13 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap.css.map" bytes read 678009 written 0
+May 17 14:12:13 10.71.57.0 u109380757 [10.71.57.0|get|0|678009|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e6373732e6d6170|]
+May 17 14:12:13 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap.css" bytes read 280602 written 0
+May 17 14:12:13 10.71.57.0 u109380757 [10.71.57.0|get|0|280602|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e637373|]
+May 17 14:12:13 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-utilities.rtl.min.css.map" flags READ mode 0666
+May 17 14:12:13 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-utilities.rtl.min.css" flags READ mode 0666
+May 17 14:12:14 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-utilities.rtl.min.css" bytes read 84530 written 0
+May 17 14:12:14 10.71.57.0 u109380757 [10.71.57.0|get|1|84530|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e72746c2e6d696e2e637373|]
+May 17 14:12:14 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-utilities.rtl.min.css.map" bytes read 179035 written 0
+May 17 14:12:14 10.71.57.0 u109380757 [10.71.57.0|get|1|179035|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:12:14 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-utilities.rtl.css.map" flags READ mode 0666
+May 17 14:12:14 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-utilities.rtl.css" flags READ mode 0666
+May 17 14:12:14 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-utilities.rtl.css" bytes read 106897 written 0
+May 17 14:12:14 10.71.57.0 u109380757 [10.71.57.0|get|0|106897|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e72746c2e637373|]
+May 17 14:12:14 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-utilities.rtl.css.map" bytes read 265956 written 0
+May 17 14:12:14 10.71.57.0 u109380757 [10.71.57.0|get|0|265956|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e72746c2e6373732e6d6170|]
+May 17 14:12:14 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-utilities.min.css.map" flags READ mode 0666
+May 17 14:12:14 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-utilities.min.css" flags READ mode 0666
+May 17 14:12:14 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-utilities.min.css.map" bytes read 179199 written 0
+May 17 14:12:14 10.71.57.0 u109380757 [10.71.57.0|get|0|179199|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e6d696e2e6373732e6d6170|]
+May 17 14:12:14 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-utilities.min.css" bytes read 84601 written 0
+May 17 14:12:14 10.71.57.0 u109380757 [10.71.57.0|get|0|84601|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e6d696e2e637373|]
+May 17 14:12:14 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-utilities.css.map" flags READ mode 0666
+May 17 14:12:14 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-utilities.css" flags READ mode 0666
+May 17 14:12:15 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-utilities.css" bytes read 107029 written 0
+May 17 14:12:15 10.71.57.0 u109380757 [10.71.57.0|get|1|107029|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e637373|]
+May 17 14:12:15 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-utilities.css.map" bytes read 266015 written 0
+May 17 14:12:15 10.71.57.0 u109380757 [10.71.57.0|get|1|266015|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e6373732e6d6170|]
+May 17 14:12:15 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-reboot.rtl.min.css.map" flags READ mode 0666
+May 17 14:12:15 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-reboot.rtl.min.css" flags READ mode 0666
+May 17 14:12:15 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-reboot.rtl.min.css" bytes read 10043 written 0
+May 17 14:12:15 10.71.57.0 u109380757 [10.71.57.0|get|0|10043|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e72746c2e6d696e2e637373|]
+May 17 14:12:15 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-reboot.rtl.min.css.map" bytes read 63415 written 0
+May 17 14:12:15 10.71.57.0 u109380757 [10.71.57.0|get|0|63415|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:12:15 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-reboot.rtl.css.map" flags READ mode 0666
+May 17 14:12:15 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-reboot.rtl.css" flags READ mode 0666
+May 17 14:12:15 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-reboot.rtl.css" bytes read 11880 written 0
+May 17 14:12:15 10.71.57.0 u109380757 [10.71.57.0|get|0|11880|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e72746c2e637373|]
+May 17 14:12:15 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-reboot.rtl.css.map" bytes read 128561 written 0
+May 17 14:12:15 10.71.57.0 u109380757 [10.71.57.0|get|0|128561|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e72746c2e6373732e6d6170|]
+May 17 14:12:15 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-reboot.min.css.map" flags READ mode 0666
+May 17 14:12:15 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-reboot.min.css" flags READ mode 0666
+May 17 14:12:16 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-reboot.min.css" bytes read 9971 written 0
+May 17 14:12:16 10.71.57.0 u109380757 [10.71.57.0|get|1|9971|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e6d696e2e637373|]
+May 17 14:12:16 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-reboot.min.css.map" bytes read 51026 written 0
+May 17 14:12:16 10.71.57.0 u109380757 [10.71.57.0|get|1|51026|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e6d696e2e6373732e6d6170|]
+May 17 14:12:16 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-reboot.css.map" flags READ mode 0666
+May 17 14:12:16 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-reboot.css" flags READ mode 0666
+May 17 14:12:16 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-reboot.css.map" bytes read 128546 written 0
+May 17 14:12:16 10.71.57.0 u109380757 [10.71.57.0|get|0|128546|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e6373732e6d6170|]
+May 17 14:12:16 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-reboot.css" bytes read 11887 written 0
+May 17 14:12:16 10.71.57.0 u109380757 [10.71.57.0|get|0|11887|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e637373|]
+May 17 14:12:16 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-grid.rtl.min.css.map" flags READ mode 0666
+May 17 14:12:16 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-grid.rtl.min.css" flags READ mode 0666
+May 17 14:12:16 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-grid.rtl.min.css.map" bytes read 116093 written 0
+May 17 14:12:16 10.71.57.0 u109380757 [10.71.57.0|get|0|116093|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:12:16 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-grid.rtl.min.css" bytes read 51901 written 0
+May 17 14:12:16 10.71.57.0 u109380757 [10.71.57.0|get|0|51901|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e72746c2e6d696e2e637373|]
+May 17 14:12:16 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-grid.rtl.css.map" flags READ mode 0666
+May 17 14:12:16 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-grid.rtl.css" flags READ mode 0666
+May 17 14:12:17 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-grid.rtl.css.map" bytes read 202773 written 0
+May 17 14:12:17 10.71.57.0 u109380757 [10.71.57.0|get|1|202773|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e72746c2e6373732e6d6170|]
+May 17 14:12:17 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-grid.rtl.css" bytes read 70434 written 0
+May 17 14:12:17 10.71.57.0 u109380757 [10.71.57.0|get|1|70434|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e72746c2e637373|]
+May 17 14:12:17 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-grid.min.css.map" flags READ mode 0666
+May 17 14:12:17 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-grid.min.css" flags READ mode 0666
+May 17 14:12:17 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-grid.min.css.map" bytes read 116016 written 0
+May 17 14:12:17 10.71.57.0 u109380757 [10.71.57.0|get|0|116016|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e6d696e2e6373732e6d6170|]
+May 17 14:12:17 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-grid.min.css" bytes read 51826 written 0
+May 17 14:12:17 10.71.57.0 u109380757 [10.71.57.0|get|0|51826|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e6d696e2e637373|]
+May 17 14:12:17 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-grid.css.map" flags READ mode 0666
+May 17 14:12:17 10.71.57.0 u109380757 open "/andrei/Bootstrap/css/bootstrap-grid.css" flags READ mode 0666
+May 17 14:12:17 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-grid.css.map" bytes read 202769 written 0
+May 17 14:12:17 10.71.57.0 u109380757 [10.71.57.0|get|0|202769|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e6373732e6d6170|]
+May 17 14:12:17 10.71.57.0 u109380757 close "/andrei/Bootstrap/css/bootstrap-grid.css" bytes read 70360 written 0
+May 17 14:12:17 10.71.57.0 u109380757 [10.71.57.0|get|0|70360|0|0|0|2f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e637373|]
+May 17 14:12:17 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.min.js.map" flags READ mode 0666
+May 17 14:12:17 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.min.js" flags READ mode 0666
+May 17 14:12:18 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.min.js.map" bytes read 217399 written 0
+May 17 14:12:18 10.71.57.0 u109380757 [10.71.57.0|get|1|217399|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e6d696e2e6a732e6d6170|]
+May 17 14:12:18 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.min.js" bytes read 60505 written 0
+May 17 14:12:18 10.71.57.0 u109380757 [10.71.57.0|get|1|60505|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e6d696e2e6a73|]
+May 17 14:12:18 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.js.map" flags READ mode 0666
+May 17 14:12:18 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.js" flags READ mode 0666
+May 17 14:12:18 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.js.map" bytes read 305954 written 0
+May 17 14:12:18 10.71.57.0 u109380757 [10.71.57.0|get|0|305954|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e6a732e6d6170|]
+May 17 14:12:18 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.js" bytes read 145349 written 0
+May 17 14:12:18 10.71.57.0 u109380757 [10.71.57.0|get|0|145349|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e6a73|]
+May 17 14:12:18 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.esm.min.js.map" flags READ mode 0666
+May 17 14:12:18 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.esm.min.js" flags READ mode 0666
+May 17 14:12:18 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.esm.min.js" bytes read 74100 written 0
+May 17 14:12:18 10.71.57.0 u109380757 [10.71.57.0|get|0|74100|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e65736d2e6d696e2e6a73|]
+May 17 14:12:18 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.esm.min.js.map" bytes read 221670 written 0
+May 17 14:12:18 10.71.57.0 u109380757 [10.71.57.0|get|0|221670|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e65736d2e6d696e2e6a732e6d6170|]
+May 17 14:12:18 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.esm.js.map" flags READ mode 0666
+May 17 14:12:19 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.esm.js" flags READ mode 0666
+May 17 14:12:19 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.esm.js.map" bytes read 304787 written 0
+May 17 14:12:19 10.71.57.0 u109380757 [10.71.57.0|get|1|304787|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e65736d2e6a732e6d6170|]
+May 17 14:12:19 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.esm.js" bytes read 135792 written 0
+May 17 14:12:19 10.71.57.0 u109380757 [10.71.57.0|get|0|135792|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e65736d2e6a73|]
+May 17 14:12:19 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.bundle.min.js.map" flags READ mode 0666
+May 17 14:12:19 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.bundle.min.js" flags READ mode 0666
+May 17 14:12:19 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.bundle.min.js.map" bytes read 333719 written 0
+May 17 14:12:19 10.71.57.0 u109380757 [10.71.57.0|get|0|333719|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e62756e646c652e6d696e2e6a732e6d6170|]
+May 17 14:12:19 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.bundle.min.js" bytes read 80578 written 0
+May 17 14:12:19 10.71.57.0 u109380757 [10.71.57.0|get|0|80578|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e62756e646c652e6d696e2e6a73|]
+May 17 14:12:19 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.bundle.js.map" flags READ mode 0666
+May 17 14:12:19 10.71.57.0 u109380757 open "/andrei/Bootstrap/js/bootstrap.bundle.js" flags READ mode 0666
+May 17 14:12:19 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.bundle.js" bytes read 207852 written 0
+May 17 14:12:19 10.71.57.0 u109380757 [10.71.57.0|get|0|207852|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e62756e646c652e6a73|]
+May 17 14:12:19 10.71.57.0 u109380757 close "/andrei/Bootstrap/js/bootstrap.bundle.js.map" bytes read 448641 written 0
+May 17 14:12:19 10.71.57.0 u109380757 [10.71.57.0|get|0|448641|0|0|0|2f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e62756e646c652e6a732e6d6170|]
+May 17 14:12:20 10.71.57.0 u109380757 open "/andrei/css/main.css" flags READ mode 0666
+May 17 14:12:20 10.71.57.0 u109380757 open "/andrei/img/trampolin1.jpg" flags READ mode 0666
+May 17 14:12:20 10.71.57.0 u109380757 close "/andrei/css/main.css" bytes read 5639 written 0
+May 17 14:12:20 10.71.57.0 u109380757 [10.71.57.0|get|0|5639|0|0|0|2f616e647265692f6373732f6d61696e2e637373|]
+May 17 14:12:20 10.71.57.0 u109380757 close "/andrei/img/trampolin1.jpg" bytes read 13796 written 0
+May 17 14:12:20 10.71.57.0 u109380757 [10.71.57.0|get|0|13796|0|0|0|2f616e647265692f696d672f7472616d706f6c696e312e6a7067|]
+May 17 14:12:20 10.71.57.0 u109380757 open "/andrei/img/soldador.jpg" flags READ mode 0666
+May 17 14:12:20 10.71.57.0 u109380757 open "/andrei/img/toro.jpg" flags READ mode 0666
+May 17 14:12:20 10.71.57.0 u109380757 close "/andrei/img/soldador.jpg" bytes read 104023 written 0
+May 17 14:12:20 10.71.57.0 u109380757 [10.71.57.0|get|0|104023|0|0|0|2f616e647265692f696d672f736f6c6461646f722e6a7067|]
+May 17 14:12:20 10.71.57.0 u109380757 open "/andrei/img/orla_chico1.png" flags READ mode 0666
+May 17 14:12:20 10.71.57.0 u109380757 close "/andrei/img/toro.jpg" bytes read 318337 written 0
+May 17 14:12:20 10.71.57.0 u109380757 [10.71.57.0|get|0|318337|0|0|0|2f616e647265692f696d672f746f726f2e6a7067|]
+May 17 14:12:20 10.71.57.0 u109380757 close "/andrei/img/orla_chico1.png" bytes read 10001 written 0
+May 17 14:12:20 10.71.57.0 u109380757 [10.71.57.0|get|0|10001|0|0|0|2f616e647265692f696d672f6f726c615f636869636f312e706e67|]
+May 17 14:12:21 10.71.57.0 u109380757 open "/andrei/img/orla_chica1.png" flags READ mode 0666
+May 17 14:12:21 10.71.57.0 u109380757 open "/andrei/img/orla.png" flags READ mode 0666
+May 17 14:12:21 10.71.57.0 u109380757 close "/andrei/img/orla_chica1.png" bytes read 10719 written 0
+May 17 14:12:21 10.71.57.0 u109380757 [10.71.57.0|get|0|10719|0|0|0|2f616e647265692f696d672f6f726c615f6368696361312e706e67|]
+May 17 14:12:21 10.71.57.0 u109380757 close "/andrei/img/orla.png" bytes read 9539 written 0
+May 17 14:12:21 10.71.57.0 u109380757 [10.71.57.0|get|0|9539|0|0|0|2f616e647265692f696d672f6f726c612e706e67|]
+May 17 14:12:21 10.71.57.0 u109380757 open "/andrei/img/logo.png" flags READ mode 0666
+May 17 14:12:21 10.71.57.0 u109380757 open "/andrei/img/giroscopio1.jpg" flags READ mode 0666
+May 17 14:12:21 10.71.57.0 u109380757 close "/andrei/img/logo.png" bytes read 98826 written 0
+May 17 14:12:21 10.71.57.0 u109380757 [10.71.57.0|get|0|98826|0|0|0|2f616e647265692f696d672f6c6f676f2e706e67|]
+May 17 14:12:21 10.71.57.0 u109380757 close "/andrei/img/giroscopio1.jpg" bytes read 101077 written 0
+May 17 14:12:21 10.71.57.0 u109380757 [10.71.57.0|get|0|101077|0|0|0|2f616e647265692f696d672f6769726f73636f70696f312e6a7067|]
+May 17 14:12:21 10.71.57.0 u109380757 open "/andrei/img/formas.jpg" flags READ mode 0666
+May 17 14:12:21 10.71.57.0 u109380757 open "/andrei/img/carrousel.png" flags READ mode 0666
+May 17 14:12:21 10.71.57.0 u109380757 close "/andrei/img/formas.jpg" bytes read 42180 written 0
+May 17 14:12:21 10.71.57.0 u109380757 [10.71.57.0|get|0|42180|0|0|0|2f616e647265692f696d672f666f726d61732e6a7067|]
+May 17 14:12:21 10.71.57.0 u109380757 close "/andrei/img/carrousel.png" bytes read 196993 written 0
+May 17 14:12:21 10.71.57.0 u109380757 [10.71.57.0|get|0|196993|0|0|0|2f616e647265692f696d672f636172726f7573656c2e706e67|]
+May 17 14:12:22 10.71.57.0 u109380757 open "/andrei/img/edificio.jpg" flags READ mode 0666
+May 17 14:12:22 10.71.57.0 u109380757 open "/andrei/img/background.jpg" flags READ mode 0666
+May 17 14:12:22 10.71.57.0 u109380757 close "/andrei/img/edificio.jpg" bytes read 120478 written 0
+May 17 14:12:22 10.71.57.0 u109380757 [10.71.57.0|get|0|120478|0|0|0|2f616e647265692f696d672f656469666963696f2e6a7067|]
+May 17 14:12:22 10.71.57.0 u109380757 close "/andrei/img/background.jpg" bytes read 327105 written 0
+May 17 14:12:22 10.71.57.0 u109380757 [10.71.57.0|get|0|327105|0|0|0|2f616e647265692f696d672f6261636b67726f756e642e6a7067|]
+May 17 14:12:22 10.71.57.0 u109380757 open "/andrei/js/jquery-3.7.1.min.js" flags READ mode 0666
+May 17 14:12:22 10.71.57.0 u109380757 open "/andrei/js/validacion.js" flags READ mode 0666
+May 17 14:12:22 10.71.57.0 u109380757 close "/andrei/js/jquery-3.7.1.min.js" bytes read 87533 written 0
+May 17 14:12:22 10.71.57.0 u109380757 [10.71.57.0|get|0|87533|0|0|0|2f616e647265692f6a732f6a71756572792d332e372e312e6d696e2e6a73|]
+May 17 14:12:22 10.71.57.0 u109380757 close "/andrei/js/validacion.js" bytes read 2034 written 0
+May 17 14:12:22 10.71.57.0 u109380757 [10.71.57.0|get|0|2034|0|0|0|2f616e647265692f6a732f76616c69646163696f6e2e6a73|]
+May 17 14:12:22 10.71.57.0 u109380757 open "/andrei/js/menu.js" flags READ mode 0666
+May 17 14:12:22 10.71.57.0 u109380757 open "/andrei/js/cookies.js" flags READ mode 0666
+May 17 14:12:23 10.71.57.0 u109380757 close "/andrei/js/menu.js" bytes read 460 written 0
+May 17 14:12:23 10.71.57.0 u109380757 [10.71.57.0|get|1|460|0|0|0|2f616e647265692f6a732f6d656e752e6a73|]
+May 17 14:12:23 10.71.57.0 u109380757 close "/andrei/js/cookies.js" bytes read 610 written 0
+May 17 14:12:23 10.71.57.0 u109380757 [10.71.57.0|get|1|610|0|0|0|2f616e647265692f6a732f636f6f6b6965732e6a73|]
+May 17 14:12:23 10.71.57.0 u109380757 open "/andrei/js/cards.js" flags READ mode 0666
+May 17 14:12:23 10.71.57.0 u109380757 close "/andrei/js/cards.js" bytes read 200 written 0
+May 17 14:12:23 10.71.57.0 u109380757 [10.71.57.0|get|0|200|0|0|0|2f616e647265692f6a732f63617264732e6a73|]
+May 17 14:12:23 10.71.57.0 u109380757 open "/andrei/php/enviar.php" flags READ mode 0666
+May 17 14:12:23 10.71.57.0 u109380757 close "/andrei/php/enviar.php" bytes read 686 written 0
+May 17 14:12:23 10.71.57.0 u109380757 [10.71.57.0|get|0|686|0|0|0|2f616e647265692f7068702f656e766961722e706870|]
+May 17 14:12:23 10.71.57.0 u109380757 open "/assets/docs/JoseFernandoCeballosCastillo_docente.pdf" flags READ mode 0666
+May 17 14:12:23 10.71.57.0 u109380757 close "/assets/docs/JoseFernandoCeballosCastillo_docente.pdf" bytes read 112570 written 0
+May 17 14:12:23 10.71.57.0 u109380757 [10.71.57.0|get|0|112570|0|0|0|2f6173736574732f646f63732f4a6f73654665726e616e646f436562616c6c6f7343617374696c6c6f5f646f63656e74652e706466|]
+May 17 14:12:23 10.71.57.0 u109380757 open "/assets/docs/JoseFernandoCeballosCastillo_design.pdf" flags READ mode 0666
+May 17 14:12:23 10.71.57.0 u109380757 open "/assets/docs/Jose Fernando Ceballos Castillo_infografia.pdf" flags READ mode 0666
+May 17 14:12:24 10.71.57.0 u109380757 close "/assets/docs/JoseFernandoCeballosCastillo_design.pdf" bytes read 862197 written 0
+May 17 14:12:24 10.71.57.0 u109380757 [10.71.57.0|get|1|862197|0|0|0|2f6173736574732f646f63732f4a6f73654665726e616e646f436562616c6c6f7343617374696c6c6f5f64657369676e2e706466|]
+May 17 14:12:24 10.71.57.0 u109380757 close "/assets/docs/Jose Fernando Ceballos Castillo_infografia.pdf" bytes read 293174 written 0
+May 17 14:12:24 10.71.57.0 u109380757 [10.71.57.0|get|1|293174|0|0|0|2f6173736574732f646f63732f4a6f7365204665726e616e646f20436562616c6c6f732043617374696c6c6f5f696e666f6772616669612e706466|]
+May 17 14:12:24 10.71.57.0 u109380757 open "/assets/img/foto.jpg" flags READ mode 0666
+May 17 14:12:24 10.71.57.0 u109380757 open "/assets/img/favicon.ico" flags READ mode 0666
+May 17 14:12:24 10.71.57.0 u109380757 close "/assets/img/foto.jpg" bytes read 33426 written 0
+May 17 14:12:24 10.71.57.0 u109380757 [10.71.57.0|get|0|33426|0|0|0|2f6173736574732f696d672f666f746f2e6a7067|]
+May 17 14:12:24 10.71.57.0 u109380757 close "/assets/img/favicon.ico" bytes read 1150 written 0
+May 17 14:12:24 10.71.57.0 u109380757 [10.71.57.0|get|0|1150|0|0|0|2f6173736574732f696d672f66617669636f6e2e69636f|]
+May 17 14:12:24 10.71.57.0 u109380757 open "/assets/img/english.png" flags READ mode 0666
+May 17 14:12:24 10.71.57.0 u109380757 open "/assets/img/castellano.png" flags READ mode 0666
+May 17 14:12:24 10.71.57.0 u109380757 close "/assets/img/english.png" bytes read 22837 written 0
+May 17 14:12:24 10.71.57.0 u109380757 [10.71.57.0|get|0|22837|0|0|0|2f6173736574732f696d672f656e676c6973682e706e67|]
+May 17 14:12:24 10.71.57.0 u109380757 close "/assets/img/castellano.png" bytes read 13158 written 0
+May 17 14:12:24 10.71.57.0 u109380757 [10.71.57.0|get|0|13158|0|0|0|2f6173736574732f696d672f63617374656c6c616e6f2e706e67|]
+May 17 14:12:24 10.71.57.0 u109380757 open "/assets/img/avatar.png" flags READ mode 0666
+May 17 14:12:25 10.71.57.0 u109380757 open "/assets/img/avataaars.svg" flags READ mode 0666
+May 17 14:12:25 10.71.57.0 u109380757 close "/assets/img/avatar.png" bytes read 41683 written 0
+May 17 14:12:25 10.71.57.0 u109380757 [10.71.57.0|get|1|41683|0|0|0|2f6173736574732f696d672f6176617461722e706e67|]
+May 17 14:12:25 10.71.57.0 u109380757 close "/assets/img/avataaars.svg" bytes read 12807 written 0
+May 17 14:12:25 10.71.57.0 u109380757 [10.71.57.0|get|0|12807|0|0|0|2f6173736574732f696d672f6176617461616172732e737667|]
+May 17 14:12:25 10.71.57.0 u109380757 open "/assets/img/portfolio/andrei.PNG" flags READ mode 0666
+May 17 14:12:25 10.71.57.0 u109380757 open "/assets/img/portfolio/nautica-02.jpg" flags READ mode 0666
+May 17 14:12:25 10.71.57.0 u109380757 close "/assets/img/portfolio/andrei.PNG" bytes read 3122125 written 0
+May 17 14:12:25 10.71.57.0 u109380757 [10.71.57.0|get|0|3122125|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f616e647265692e504e47|]
+May 17 14:12:25 10.71.57.0 u109380757 close "/assets/img/portfolio/nautica-02.jpg" bytes read 1297196 written 0
+May 17 14:12:25 10.71.57.0 u109380757 [10.71.57.0|get|0|1297196|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f6e6175746963612d30322e6a7067|]
+May 17 14:12:25 10.71.57.0 u109380757 open "/assets/img/portfolio/chalet_sin_firma.jpg" flags READ mode 0666
+May 17 14:12:25 10.71.57.0 u109380757 open "/assets/img/portfolio/chalet_jardin_piscina.jpg" flags READ mode 0666
+May 17 14:12:25 10.71.57.0 u109380757 close "/assets/img/portfolio/chalet_sin_firma.jpg" bytes read 1222674 written 0
+May 17 14:12:25 10.71.57.0 u109380757 [10.71.57.0|get|0|1222674|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f6368616c65745f73696e5f6669726d612e6a7067|]
+May 17 14:12:25 10.71.57.0 u109380757 close "/assets/img/portfolio/chalet_jardin_piscina.jpg" bytes read 1551581 written 0
+May 17 14:12:25 10.71.57.0 u109380757 [10.71.57.0|get|0|1551581|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f6368616c65745f6a617264696e5f70697363696e612e6a7067|]
+May 17 14:12:26 10.71.57.0 u109380757 open "/assets/img/portfolio/salon_josefceballos.jpg" flags READ mode 0666
+May 17 14:12:26 10.71.57.0 u109380757 open "/assets/img/portfolio/canvas1.jpg" flags READ mode 0666
+May 17 14:12:26 10.71.57.0 u109380757 close "/assets/img/portfolio/salon_josefceballos.jpg" bytes read 879684 written 0
+May 17 14:12:26 10.71.57.0 u109380757 [10.71.57.0|get|0|879684|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f73616c6f6e5f6a6f736566636562616c6c6f732e6a7067|]
+May 17 14:12:26 10.71.57.0 u109380757 close "/assets/img/portfolio/canvas1.jpg" bytes read 3532426 written 0
+May 17 14:12:26 10.71.57.0 u109380757 [10.71.57.0|get|0|3532426|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f63616e766173312e6a7067|]
+May 17 14:12:26 10.71.57.0 u109380757 open "/assets/img/portfolio/recepci\303\263n.jpg" flags READ mode 0666
+May 17 14:12:26 10.71.57.0 u109380757 open "/assets/img/portfolio/LPDC.jpg" flags READ mode 0666
+May 17 14:12:26 10.71.57.0 u109380757 close "/assets/img/portfolio/recepci\303\263n.jpg" bytes read 555394 written 0
+May 17 14:12:26 10.71.57.0 u109380757 [10.71.57.0|get|0|555394|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f72656365706369c3b36e2e6a7067|]
+May 17 14:12:26 10.71.57.0 u109380757 open "/assets/img/portfolio/la_barrosa.png" flags READ mode 0666
+May 17 14:12:26 10.71.57.0 u109380757 close "/assets/img/portfolio/LPDC.jpg" bytes read 6169683 written 0
+May 17 14:12:26 10.71.57.0 u109380757 [10.71.57.0|get|0|6169683|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f4c5044432e6a7067|]
+May 17 14:12:26 10.71.57.0 u109380757 close "/assets/img/portfolio/la_barrosa.png" bytes read 110479 written 0
+May 17 14:12:26 10.71.57.0 u109380757 [10.71.57.0|get|0|110479|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f6c615f626172726f73612e706e67|]
+May 17 14:12:27 10.71.57.0 u109380757 open "/assets/img/portfolio/en-cartel.png" flags READ mode 0666
+May 17 14:12:27 10.71.57.0 u109380757 open "/assets/img/portfolio/el_toison_de_oro_jarra.jpg" flags READ mode 0666
+May 17 14:12:27 10.71.57.0 u109380757 close "/assets/img/portfolio/en-cartel.png" bytes read 169456 written 0
+May 17 14:12:27 10.71.57.0 u109380757 [10.71.57.0|get|0|169456|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f656e2d63617274656c2e706e67|]
+May 17 14:12:27 10.71.57.0 u109380757 close "/assets/img/portfolio/el_toison_de_oro_jarra.jpg" bytes read 5593003 written 0
+May 17 14:12:27 10.71.57.0 u109380757 [10.71.57.0|get|0|5593003|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f656c5f746f69736f6e5f64655f6f726f5f6a617272612e6a7067|]
+May 17 14:12:27 10.71.57.0 u109380757 open "/assets/img/portfolio/el_toison_de_oro.jpg" flags READ mode 0666
+May 17 14:12:27 10.71.57.0 u109380757 open "/assets/img/portfolio/coffe logo_vintage.jpg" flags READ mode 0666
+May 17 14:12:27 10.71.57.0 u109380757 close "/assets/img/portfolio/el_toison_de_oro.jpg" bytes read 2529591 written 0
+May 17 14:12:27 10.71.57.0 u109380757 [10.71.57.0|get|0|2529591|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f656c5f746f69736f6e5f64655f6f726f2e6a7067|]
+May 17 14:12:27 10.71.57.0 u109380757 close "/assets/img/portfolio/coffe logo_vintage.jpg" bytes read 324450 written 0
+May 17 14:12:27 10.71.57.0 u109380757 [10.71.57.0|get|0|324450|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f636f666665206c6f676f5f76696e746167652e6a7067|]
+May 17 14:12:27 10.71.57.0 u109380757 open "/assets/img/portfolio/coffe logo_vaso.jpg" flags READ mode 0666
+May 17 14:12:27 10.71.57.0 u109380757 open "/assets/img/portfolio/chicken_ranch.png" flags READ mode 0666
+May 17 14:12:27 10.71.57.0 u109380757 close "/assets/img/portfolio/coffe logo_vaso.jpg" bytes read 298433 written 0
+May 17 14:12:27 10.71.57.0 u109380757 [10.71.57.0|get|0|298433|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f636f666665206c6f676f5f7661736f2e6a7067|]
+May 17 14:12:27 10.71.57.0 u109380757 close "/assets/img/portfolio/chicken_ranch.png" bytes read 177311 written 0
+May 17 14:12:27 10.71.57.0 u109380757 [10.71.57.0|get|0|177311|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f636869636b656e5f72616e63682e706e67|]
+May 17 14:12:28 10.71.57.0 u109380757 open "/assets/img/portfolio/chalet_jardin.jpg" flags READ mode 0666
+May 17 14:12:28 10.71.57.0 u109380757 open "/assets/img/portfolio/Centro_niemeyer.png" flags READ mode 0666
+May 17 14:12:28 10.71.57.0 u109380757 close "/assets/img/portfolio/chalet_jardin.jpg" bytes read 336719 written 0
+May 17 14:12:28 10.71.57.0 u109380757 [10.71.57.0|get|0|336719|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f6368616c65745f6a617264696e2e6a7067|]
+May 17 14:12:28 10.71.57.0 u109380757 close "/assets/img/portfolio/Centro_niemeyer.png" bytes read 129114 written 0
+May 17 14:12:28 10.71.57.0 u109380757 [10.71.57.0|get|0|129114|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f43656e74726f5f6e69656d657965722e706e67|]
+May 17 14:12:28 10.71.57.0 u109380757 open "/assets/img/portfolio/cartel_f7.png" flags READ mode 0666
+May 17 14:12:28 10.71.57.0 u109380757 open "/assets/img/portfolio/carta_bar_jarra.png" flags READ mode 0666
+May 17 14:12:28 10.71.57.0 u109380757 close "/assets/img/portfolio/carta_bar_jarra.png" bytes read 1041533 written 0
+May 17 14:12:28 10.71.57.0 u109380757 [10.71.57.0|get|0|1041533|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f63617274615f6261725f6a617272612e706e67|]
+May 17 14:12:28 10.71.57.0 u109380757 close "/assets/img/portfolio/cartel_f7.png" bytes read 76717 written 0
+May 17 14:12:28 10.71.57.0 u109380757 [10.71.57.0|get|0|76717|0|0|0|2f6173736574732f696d672f706f7274666f6c696f2f63617274656c5f66372e706e67|]
+May 17 14:12:28 10.71.57.0 u109380757 open "/assets/mail/jqBootstrapValidation.js" flags READ mode 0666
+May 17 14:12:28 10.71.57.0 u109380757 open "/assets/mail/contact_me.php" flags READ mode 0666
+May 17 14:12:28 10.71.57.0 u109380757 close "/assets/mail/jqBootstrapValidation.js" bytes read 36180 written 0
+May 17 14:12:28 10.71.57.0 u109380757 [10.71.57.0|get|0|36180|0|0|0|2f6173736574732f6d61696c2f6a71426f6f74737472617056616c69646174696f6e2e6a73|]
+May 17 14:12:28 10.71.57.0 u109380757 close "/assets/mail/contact_me.php" bytes read 1168 written 0
+May 17 14:12:28 10.71.57.0 u109380757 [10.71.57.0|get|0|1168|0|0|0|2f6173736574732f6d61696c2f636f6e746163745f6d652e706870|]
+May 17 14:12:29 10.71.57.0 u109380757 open "/assets/mail/contact_me.js" flags READ mode 0666
+May 17 14:12:29 10.71.57.0 u109380757 open "/conversor/puntuacionCaracteristicas.json" flags READ mode 0666
+May 17 14:12:29 10.71.57.0 u109380757 close "/assets/mail/contact_me.js" bytes read 3670 written 0
+May 17 14:12:29 10.71.57.0 u109380757 [10.71.57.0|get|0|3670|0|0|0|2f6173736574732f6d61696c2f636f6e746163745f6d652e6a73|]
+May 17 14:12:29 10.71.57.0 u109380757 close "/conversor/puntuacionCaracteristicas.json" bytes read 349 written 0
+May 17 14:12:29 10.71.57.0 u109380757 [10.71.57.0|get|0|349|0|0|0|2f636f6e766572736f722f70756e74756163696f6e4361726163746572697374696361732e6a736f6e|]
+May 17 14:12:29 10.71.57.0 u109380757 open "/conversor/para_a\303\261ardir_nuevas_habilidades.txt" flags READ mode 0666
+May 17 14:12:29 10.71.57.0 u109380757 open "/conversor/id14506981_clases.sql" flags READ mode 0666
+May 17 14:12:29 10.71.57.0 u109380757 close "/conversor/para_a\303\261ardir_nuevas_habilidades.txt" bytes read 2403 written 0
+May 17 14:12:29 10.71.57.0 u109380757 [10.71.57.0|get|0|2403|0|0|0|2f636f6e766572736f722f706172615f61c3b161726469725f6e75657661735f686162696c6964616465732e747874|]
+May 17 14:12:29 10.71.57.0 u109380757 close "/conversor/id14506981_clases.sql" bytes read 20645 written 0
+May 17 14:12:29 10.71.57.0 u109380757 [10.71.57.0|get|0|20645|0|0|0|2f636f6e766572736f722f696431343530363938315f636c617365732e73716c|]
+May 17 14:12:29 10.71.57.0 u109380757 open "/conversor/id14506981_clases.json" flags READ mode 0666
+May 17 14:12:29 10.71.57.0 u109380757 open "/conversor/fichad20.php" flags READ mode 0666
+May 17 14:12:30 10.71.57.0 u109380757 close "/conversor/id14506981_clases.json" bytes read 47462 written 0
+May 17 14:12:30 10.71.57.0 u109380757 [10.71.57.0|get|1|47462|0|0|0|2f636f6e766572736f722f696431343530363938315f636c617365732e6a736f6e|]
+May 17 14:12:30 10.71.57.0 u109380757 close "/conversor/fichad20.php" bytes read 138878 written 0
+May 17 14:12:30 10.71.57.0 u109380757 [10.71.57.0|get|1|138878|0|0|0|2f636f6e766572736f722f66696368616432302e706870|]
+May 17 14:12:30 10.71.57.0 u109380757 open "/conversor/dotes.txt" flags READ mode 0666
+May 17 14:12:30 10.71.57.0 u109380757 open "/conversor/copia_seguridad_hojad20.txt" flags READ mode 0666
+May 17 14:12:30 10.71.57.0 u109380757 close "/conversor/dotes.txt" bytes read 15782 written 0
+May 17 14:12:30 10.71.57.0 u109380757 [10.71.57.0|get|0|15782|0|0|0|2f636f6e766572736f722f646f7465732e747874|]
+May 17 14:12:30 10.71.57.0 u109380757 close "/conversor/copia_seguridad_hojad20.txt" bytes read 17306 written 0
+May 17 14:12:30 10.71.57.0 u109380757 [10.71.57.0|get|0|17306|0|0|0|2f636f6e766572736f722f636f7069615f7365677572696461645f686f6a616432302e747874|]
+May 17 14:12:30 10.71.57.0 u109380757 open "/conversor/codigo_Desechado.txt" flags READ mode 0666
+May 17 14:12:30 10.71.57.0 u109380757 open "/conversor/conversor.php" flags READ mode 0666
+May 17 14:12:30 10.71.57.0 u109380757 close "/conversor/codigo_Desechado.txt" bytes read 27554 written 0
+May 17 14:12:30 10.71.57.0 u109380757 [10.71.57.0|get|0|27554|0|0|0|2f636f6e766572736f722f636f6469676f5f44657365636861646f2e747874|]
+May 17 14:12:30 10.71.57.0 u109380757 close "/conversor/conversor.php" bytes read 248042 written 0
+May 17 14:12:30 10.71.57.0 u109380757 [10.71.57.0|get|0|248042|0|0|0|2f636f6e766572736f722f636f6e766572736f722e706870|]
+May 17 14:12:30 10.71.57.0 u109380757 open "/conversor/.git/index" flags READ mode 0666
+May 17 14:12:30 10.71.57.0 u109380757 open "/conversor/.git/HEAD" flags READ mode 0666
+May 17 14:12:31 10.71.57.0 u109380757 close "/conversor/.git/index" bytes read 6930 written 0
+May 17 14:12:31 10.71.57.0 u109380757 [10.71.57.0|get|1|6930|0|0|0|2f636f6e766572736f722f2e6769742f696e646578|]
+May 17 14:12:31 10.71.57.0 u109380757 close "/conversor/.git/HEAD" bytes read 23 written 0
+May 17 14:12:31 10.71.57.0 u109380757 [10.71.57.0|get|1|23|0|0|0|2f636f6e766572736f722f2e6769742f48454144|]
+May 17 14:12:31 10.71.57.0 u109380757 open "/conversor/.git/description" flags READ mode 0666
+May 17 14:12:31 10.71.57.0 u109380757 open "/conversor/.git/COMMIT_EDITMSG" flags READ mode 0666
+May 17 14:12:31 10.71.57.0 u109380757 close "/conversor/.git/description" bytes read 73 written 0
+May 17 14:12:31 10.71.57.0 u109380757 [10.71.57.0|get|0|73|0|0|0|2f636f6e766572736f722f2e6769742f6465736372697074696f6e|]
+May 17 14:12:31 10.71.57.0 u109380757 close "/conversor/.git/COMMIT_EDITMSG" bytes read 5 written 0
+May 17 14:12:31 10.71.57.0 u109380757 [10.71.57.0|get|0|5|0|0|0|2f636f6e766572736f722f2e6769742f434f4d4d49545f454449544d5347|]
+May 17 14:12:31 10.71.57.0 u109380757 open "/conversor/.git/config" flags READ mode 0666
+May 17 14:12:31 10.71.57.0 u109380757 open "/conversor/.git/hooks/update.sample" flags READ mode 0666
+May 17 14:12:31 10.71.57.0 u109380757 close "/conversor/.git/config" bytes read 246 written 0
+May 17 14:12:31 10.71.57.0 u109380757 [10.71.57.0|get|0|246|0|0|0|2f636f6e766572736f722f2e6769742f636f6e666967|]
+May 17 14:12:31 10.71.57.0 u109380757 close "/conversor/.git/hooks/update.sample" bytes read 3635 written 0
+May 17 14:12:31 10.71.57.0 u109380757 [10.71.57.0|get|0|3635|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f7570646174652e73616d706c65|]
+May 17 14:12:32 10.71.57.0 u109380757 open "/conversor/.git/hooks/prepare-commit-msg.sample" flags READ mode 0666
+May 17 14:12:32 10.71.57.0 u109380757 open "/conversor/.git/hooks/pre-receive.sample" flags READ mode 0666
+May 17 14:12:32 10.71.57.0 u109380757 close "/conversor/.git/hooks/prepare-commit-msg.sample" bytes read 1492 written 0
+May 17 14:12:32 10.71.57.0 u109380757 [10.71.57.0|get|0|1492|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f707265706172652d636f6d6d69742d6d73672e73616d706c65|]
+May 17 14:12:32 10.71.57.0 u109380757 close "/conversor/.git/hooks/pre-receive.sample" bytes read 544 written 0
+May 17 14:12:32 10.71.57.0 u109380757 [10.71.57.0|get|0|544|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f7072652d726563656976652e73616d706c65|]
+May 17 14:12:32 10.71.57.0 u109380757 open "/conversor/.git/hooks/pre-rebase.sample" flags READ mode 0666
+May 17 14:12:32 10.71.57.0 u109380757 open "/conversor/.git/hooks/pre-push.sample" flags READ mode 0666
+May 17 14:12:32 10.71.57.0 u109380757 close "/conversor/.git/hooks/pre-push.sample" bytes read 1348 written 0
+May 17 14:12:32 10.71.57.0 u109380757 [10.71.57.0|get|0|1348|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f7072652d707573682e73616d706c65|]
+May 17 14:12:32 10.71.57.0 u109380757 close "/conversor/.git/hooks/pre-rebase.sample" bytes read 4898 written 0
+May 17 14:12:32 10.71.57.0 u109380757 [10.71.57.0|get|0|4898|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f7072652d7265626173652e73616d706c65|]
+May 17 14:12:32 10.71.57.0 u109380757 open "/conversor/.git/hooks/pre-merge-commit.sample" flags READ mode 0666
+May 17 14:12:32 10.71.57.0 u109380757 open "/conversor/.git/hooks/pre-commit.sample" flags READ mode 0666
+May 17 14:12:32 10.71.57.0 u109380757 close "/conversor/.git/hooks/pre-merge-commit.sample" bytes read 416 written 0
+May 17 14:12:32 10.71.57.0 u109380757 [10.71.57.0|get|0|416|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f7072652d6d657267652d636f6d6d69742e73616d706c65|]
+May 17 14:12:32 10.71.57.0 u109380757 close "/conversor/.git/hooks/pre-commit.sample" bytes read 1643 written 0
+May 17 14:12:32 10.71.57.0 u109380757 [10.71.57.0|get|0|1643|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f7072652d636f6d6d69742e73616d706c65|]
+May 17 14:12:32 10.71.57.0 u109380757 open "/conversor/.git/hooks/pre-applypatch.sample" flags READ mode 0666
+May 17 14:12:32 10.71.57.0 u109380757 open "/conversor/.git/hooks/post-update.sample" flags READ mode 0666
+May 17 14:12:33 10.71.57.0 u109380757 close "/conversor/.git/hooks/pre-applypatch.sample" bytes read 424 written 0
+May 17 14:12:33 10.71.57.0 u109380757 [10.71.57.0|get|1|424|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f7072652d6170706c7970617463682e73616d706c65|]
+May 17 14:12:33 10.71.57.0 u109380757 close "/conversor/.git/hooks/post-update.sample" bytes read 189 written 0
+May 17 14:12:33 10.71.57.0 u109380757 [10.71.57.0|get|1|189|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f706f73742d7570646174652e73616d706c65|]
+May 17 14:12:33 10.71.57.0 u109380757 open "/conversor/.git/hooks/fsmonitor-watchman.sample" flags READ mode 0666
+May 17 14:12:33 10.71.57.0 u109380757 open "/conversor/.git/hooks/commit-msg.sample" flags READ mode 0666
+May 17 14:12:33 10.71.57.0 u109380757 close "/conversor/.git/hooks/fsmonitor-watchman.sample" bytes read 4655 written 0
+May 17 14:12:33 10.71.57.0 u109380757 [10.71.57.0|get|0|4655|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f66736d6f6e69746f722d77617463686d616e2e73616d706c65|]
+May 17 14:12:33 10.71.57.0 u109380757 close "/conversor/.git/hooks/commit-msg.sample" bytes read 896 written 0
+May 17 14:12:33 10.71.57.0 u109380757 [10.71.57.0|get|0|896|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f636f6d6d69742d6d73672e73616d706c65|]
+May 17 14:12:33 10.71.57.0 u109380757 open "/conversor/.git/hooks/applypatch-msg.sample" flags READ mode 0666
+May 17 14:12:33 10.71.57.0 u109380757 open "/conversor/.git/info/exclude" flags READ mode 0666
+May 17 14:12:33 10.71.57.0 u109380757 close "/conversor/.git/hooks/applypatch-msg.sample" bytes read 478 written 0
+May 17 14:12:33 10.71.57.0 u109380757 [10.71.57.0|get|0|478|0|0|0|2f636f6e766572736f722f2e6769742f686f6f6b732f6170706c7970617463682d6d73672e73616d706c65|]
+May 17 14:12:33 10.71.57.0 u109380757 close "/conversor/.git/info/exclude" bytes read 240 written 0
+May 17 14:12:33 10.71.57.0 u109380757 [10.71.57.0|get|0|240|0|0|0|2f636f6e766572736f722f2e6769742f696e666f2f6578636c756465|]
+May 17 14:12:34 10.71.57.0 u109380757 open "/conversor/.git/logs/HEAD" flags READ mode 0666
+May 17 14:12:34 10.71.57.0 u109380757 open "/conversor/.git/logs/refs/heads/master" flags READ mode 0666
+May 17 14:12:34 10.71.57.0 u109380757 close "/conversor/.git/logs/HEAD" bytes read 2145 written 0
+May 17 14:12:34 10.71.57.0 u109380757 [10.71.57.0|get|0|2145|0|0|0|2f636f6e766572736f722f2e6769742f6c6f67732f48454144|]
+May 17 14:12:34 10.71.57.0 u109380757 close "/conversor/.git/logs/refs/heads/master" bytes read 1125 written 0
+May 17 14:12:34 10.71.57.0 u109380757 [10.71.57.0|get|0|1125|0|0|0|2f636f6e766572736f722f2e6769742f6c6f67732f726566732f68656164732f6d6173746572|]
+May 17 14:12:34 10.71.57.0 u109380757 open "/conversor/.git/logs/refs/remotes/origin/master" flags READ mode 0666
+May 17 14:12:34 10.71.57.0 u109380757 open "/conversor/.git/objects/05/a5e736a17f93cf3a1a4706e507db78d7e11d49" flags READ mode 0666
+May 17 14:12:34 10.71.57.0 u109380757 close "/conversor/.git/logs/refs/remotes/origin/master" bytes read 180 written 0
+May 17 14:12:34 10.71.57.0 u109380757 [10.71.57.0|get|0|180|0|0|0|2f636f6e766572736f722f2e6769742f6c6f67732f726566732f72656d6f7465732f6f726967696e2f6d6173746572|]
+May 17 14:12:34 10.71.57.0 u109380757 close "/conversor/.git/objects/05/a5e736a17f93cf3a1a4706e507db78d7e11d49" bytes read 97 written 0
+May 17 14:12:34 10.71.57.0 u109380757 [10.71.57.0|get|0|97|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f30352f6135653733366131376639336366336131613437303665353037646237386437653131643439|]
+May 17 14:12:34 10.71.57.0 u109380757 open "/conversor/.git/objects/05/0e962f0e213885a22d15c63d456656c95c17bb" flags READ mode 0666
+May 17 14:12:35 10.71.57.0 u109380757 open "/conversor/.git/objects/0a/e33d1db62593d8c2c361b3842db47844ff40cf" flags READ mode 0666
+May 17 14:12:35 10.71.57.0 u109380757 close "/conversor/.git/objects/05/0e962f0e213885a22d15c63d456656c95c17bb" bytes read 961 written 0
+May 17 14:12:35 10.71.57.0 u109380757 [10.71.57.0|get|1|961|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f30352f3065393632663065323133383835613232643135633633643435363635366339356331376262|]
+May 17 14:12:35 10.71.57.0 u109380757 close "/conversor/.git/objects/0a/e33d1db62593d8c2c361b3842db47844ff40cf" bytes read 35810 written 0
+May 17 14:12:35 10.71.57.0 u109380757 [10.71.57.0|get|0|35810|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f30612f6533336431646236323539336438633263333631623338343264623437383434666634306366|]
+May 17 14:12:35 10.71.57.0 u109380757 open "/conversor/.git/objects/08/9c498568b514acde3d8d407fa9dc871d1af587" flags READ mode 0666
+May 17 14:12:35 10.71.57.0 u109380757 open "/conversor/.git/objects/0c/5c465c7bc54f7c084aa87acca7fb035d7700ae" flags READ mode 0666
+May 17 14:12:35 10.71.57.0 u109380757 close "/conversor/.git/objects/08/9c498568b514acde3d8d407fa9dc871d1af587" bytes read 582 written 0
+May 17 14:12:35 10.71.57.0 u109380757 [10.71.57.0|get|0|582|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f30382f3963343938353638623531346163646533643864343037666139646338373164316166353837|]
+May 17 14:12:35 10.71.57.0 u109380757 close "/conversor/.git/objects/0c/5c465c7bc54f7c084aa87acca7fb035d7700ae" bytes read 793 written 0
+May 17 14:12:35 10.71.57.0 u109380757 [10.71.57.0|get|0|793|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f30632f3563343635633762633534663763303834616138376163636137666230333564373730306165|]
+May 17 14:12:35 10.71.57.0 u109380757 open "/conversor/.git/objects/10/109378baa46d9cefc0fb6a679938904491e86d" flags READ mode 0666
+May 17 14:12:35 10.71.57.0 u109380757 open "/conversor/.git/objects/15/f337eb898964ec15d13e6893a3a6b496801325" flags READ mode 0666
+May 17 14:12:35 10.71.57.0 u109380757 close "/conversor/.git/objects/10/109378baa46d9cefc0fb6a679938904491e86d" bytes read 597 written 0
+May 17 14:12:35 10.71.57.0 u109380757 [10.71.57.0|get|0|597|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f31302f3130393337386261613436643963656663306662366136373939333839303434393165383664|]
+May 17 14:12:36 10.71.57.0 u109380757 close "/conversor/.git/objects/15/f337eb898964ec15d13e6893a3a6b496801325" bytes read 567 written 0
+May 17 14:12:36 10.71.57.0 u109380757 [10.71.57.0|get|1|567|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f31352f6633333765623839383936346563313564313365363839336133613662343936383031333235|]
+May 17 14:12:36 10.71.57.0 u109380757 open "/conversor/.git/objects/15/50ae708942d1a8b67238d67eb7e4f439fc2280" flags READ mode 0666
+May 17 14:12:36 10.71.57.0 u109380757 open "/conversor/.git/objects/16/c74da63bbf7ef51942fbc1d397da53b88f6b6b" flags READ mode 0666
+May 17 14:12:36 10.71.57.0 u109380757 close "/conversor/.git/objects/15/50ae708942d1a8b67238d67eb7e4f439fc2280" bytes read 536691 written 0
+May 17 14:12:36 10.71.57.0 u109380757 [10.71.57.0|get|0|536691|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f31352f3530616537303839343264316138623637323338643637656237653466343339666332323830|]
+May 17 14:12:36 10.71.57.0 u109380757 close "/conversor/.git/objects/16/c74da63bbf7ef51942fbc1d397da53b88f6b6b" bytes read 177384 written 0
+May 17 14:12:36 10.71.57.0 u109380757 [10.71.57.0|get|0|177384|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f31362f6337346461363362626637656635313934326662633164333937646135336238386636623662|]
+May 17 14:12:36 10.71.57.0 u109380757 open "/conversor/.git/objects/19/d7ed2358357931a1a301d9209353d8c00b37bd" flags READ mode 0666
+May 17 14:12:36 10.71.57.0 u109380757 open "/conversor/.git/objects/1f/71cf48ea70ba64c2c6b90b65469ff57dc8a7a7" flags READ mode 0666
+May 17 14:12:36 10.71.57.0 u109380757 close "/conversor/.git/objects/19/d7ed2358357931a1a301d9209353d8c00b37bd" bytes read 444 written 0
+May 17 14:12:36 10.71.57.0 u109380757 [10.71.57.0|get|0|444|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f31392f6437656432333538333537393331613161333031643932303933353364386330306233376264|]
+May 17 14:12:37 10.71.57.0 u109380757 close "/conversor/.git/objects/1f/71cf48ea70ba64c2c6b90b65469ff57dc8a7a7" bytes read 434 written 0
+May 17 14:12:37 10.71.57.0 u109380757 [10.71.57.0|get|1|434|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f31662f3731636634386561373062613634633263366239306236353436396666353764633861376137|]
+May 17 14:12:37 10.71.57.0 u109380757 open "/conversor/.git/objects/20/9879a962e8b05eb64cd24e2ba55290ae6cfd26" flags READ mode 0666
+May 17 14:12:37 10.71.57.0 u109380757 open "/conversor/.git/objects/21/396daf27434ab93a6b81847336debb64daf34c" flags READ mode 0666
+May 17 14:12:37 10.71.57.0 u109380757 close "/conversor/.git/objects/20/9879a962e8b05eb64cd24e2ba55290ae6cfd26" bytes read 169529 written 0
+May 17 14:12:37 10.71.57.0 u109380757 [10.71.57.0|get|0|169529|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f32302f3938373961393632653862303565623634636432346532626135353239306165366366643236|]
+May 17 14:12:37 10.71.57.0 u109380757 close "/conversor/.git/objects/21/396daf27434ab93a6b81847336debb64daf34c" bytes read 45813 written 0
+May 17 14:12:37 10.71.57.0 u109380757 [10.71.57.0|get|0|45813|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f32312f3339366461663237343334616239336136623831383437333336646562623634646166333463|]
+May 17 14:12:37 10.71.57.0 u109380757 open "/conversor/.git/objects/23/d55309ad951e517b1f6d2672fe581195a77a55" flags READ mode 0666
+May 17 14:12:37 10.71.57.0 u109380757 open "/conversor/.git/objects/24/e36734f3ea1971afa55c03d260efbbea50bb20" flags READ mode 0666
+May 17 14:12:37 10.71.57.0 u109380757 close "/conversor/.git/objects/23/d55309ad951e517b1f6d2672fe581195a77a55" bytes read 2116 written 0
+May 17 14:12:37 10.71.57.0 u109380757 [10.71.57.0|get|0|2116|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f32332f6435353330396164393531653531376231663664323637326665353831313935613737613535|]
+May 17 14:12:37 10.71.57.0 u109380757 close "/conversor/.git/objects/24/e36734f3ea1971afa55c03d260efbbea50bb20" bytes read 20908 written 0
+May 17 14:12:37 10.71.57.0 u109380757 [10.71.57.0|get|0|20908|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f32342f6533363733346633656131393731616661353563303364323630656662626561353062623230|]
+May 17 14:12:38 10.71.57.0 u109380757 open "/conversor/.git/objects/29/cbb083eb8a5244c0d86db8d9d4b7402676c188" flags READ mode 0666
+May 17 14:12:38 10.71.57.0 u109380757 open "/conversor/.git/objects/2a/8c03c7ab6f9f37c90374a3aad0239bcfe4405e" flags READ mode 0666
+May 17 14:12:38 10.71.57.0 u109380757 close "/conversor/.git/objects/29/cbb083eb8a5244c0d86db8d9d4b7402676c188" bytes read 8187 written 0
+May 17 14:12:38 10.71.57.0 u109380757 [10.71.57.0|get|0|8187|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f32392f6362623038336562386135323434633064383664623864396434623734303236373663313838|]
+May 17 14:12:38 10.71.57.0 u109380757 close "/conversor/.git/objects/2a/8c03c7ab6f9f37c90374a3aad0239bcfe4405e" bytes read 202629 written 0
+May 17 14:12:38 10.71.57.0 u109380757 [10.71.57.0|get|0|202629|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f32612f3863303363376162366639663337633930333734613361616430323339626366653434303565|]
+May 17 14:12:38 10.71.57.0 u109380757 open "/conversor/.git/objects/2a/13ab721c8ae0ea4eecd9509388f1b62dd4fc9d" flags READ mode 0666
+May 17 14:12:38 10.71.57.0 u109380757 open "/conversor/.git/objects/30/b2f6510ea7127a1a21ad86f7a6b8d168e42855" flags READ mode 0666
+May 17 14:12:38 10.71.57.0 u109380757 close "/conversor/.git/objects/2a/13ab721c8ae0ea4eecd9509388f1b62dd4fc9d" bytes read 1155 written 0
+May 17 14:12:38 10.71.57.0 u109380757 [10.71.57.0|get|0|1155|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f32612f3133616237323163386165306561346565636439353039333838663162363264643466633964|]
+May 17 14:12:38 10.71.57.0 u109380757 close "/conversor/.git/objects/30/b2f6510ea7127a1a21ad86f7a6b8d168e42855" bytes read 1632 written 0
+May 17 14:12:38 10.71.57.0 u109380757 [10.71.57.0|get|0|1632|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f33302f6232663635313065613731323761316132316164383666376136623864313638653432383535|]
+May 17 14:12:39 10.71.57.0 u109380757 open "/conversor/.git/objects/2d/04bd2b0e89c727dd96c6400371209c0f25022e" flags READ mode 0666
+May 17 14:12:39 10.71.57.0 u109380757 open "/conversor/.git/objects/34/38d358ccc295ce3cfd14a69d01ab83bab0f010" flags READ mode 0666
+May 17 14:12:39 10.71.57.0 u109380757 close "/conversor/.git/objects/2d/04bd2b0e89c727dd96c6400371209c0f25022e" bytes read 569 written 0
+May 17 14:12:39 10.71.57.0 u109380757 [10.71.57.0|get|0|569|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f32642f3034626432623065383963373237646439366336343030333731323039633066323530323265|]
+May 17 14:12:39 10.71.57.0 u109380757 close "/conversor/.git/objects/34/38d358ccc295ce3cfd14a69d01ab83bab0f010" bytes read 204 written 0
+May 17 14:12:39 10.71.57.0 u109380757 [10.71.57.0|get|0|204|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f33342f3338643335386363633239356365336366643134613639643031616238336261623066303130|]
+May 17 14:12:39 10.71.57.0 u109380757 open "/conversor/.git/objects/37/46291b3dd42737885fc9550c6d5b2bf25a7f77" flags READ mode 0666
+May 17 14:12:39 10.71.57.0 u109380757 open "/conversor/.git/objects/39/9b02b79bb455a5d94517997d217dac075aa044" flags READ mode 0666
+May 17 14:12:39 10.71.57.0 u109380757 close "/conversor/.git/objects/37/46291b3dd42737885fc9550c6d5b2bf25a7f77" bytes read 1379 written 0
+May 17 14:12:39 10.71.57.0 u109380757 [10.71.57.0|get|0|1379|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f33372f3436323931623364643432373337383835666339353530633664356232626632356137663737|]
+May 17 14:12:39 10.71.57.0 u109380757 close "/conversor/.git/objects/39/9b02b79bb455a5d94517997d217dac075aa044" bytes read 8854 written 0
+May 17 14:12:39 10.71.57.0 u109380757 [10.71.57.0|get|0|8854|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f33392f3962303262373962623435356135643934353137393937643231376461633037356161303434|]
+May 17 14:12:39 10.71.57.0 u109380757 open "/conversor/.git/objects/3a/85e9e0f306db1c2efab2e12ef98780e7cbe777" flags READ mode 0666
+May 17 14:12:40 10.71.57.0 u109380757 open "/conversor/.git/objects/3b/292a83393a7b766ba5314e6e063fe779073092" flags READ mode 0666
+May 17 14:12:40 10.71.57.0 u109380757 close "/conversor/.git/objects/3a/85e9e0f306db1c2efab2e12ef98780e7cbe777" bytes read 21746 written 0
+May 17 14:12:40 10.71.57.0 u109380757 [10.71.57.0|get|1|21746|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f33612f3835653965306633303664623163326566616232653132656639383738306537636265373737|]
+May 17 14:12:40 10.71.57.0 u109380757 close "/conversor/.git/objects/3b/292a83393a7b766ba5314e6e063fe779073092" bytes read 122 written 0
+May 17 14:12:40 10.71.57.0 u109380757 [10.71.57.0|get|0|122|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f33622f3239326138333339336137623736366261353331346536653036336665373739303733303932|]
+May 17 14:12:40 10.71.57.0 u109380757 open "/conversor/.git/objects/3e/cf55f28bd98f8b6f25512d7e9a91bc4a60204e" flags READ mode 0666
+May 17 14:12:40 10.71.57.0 u109380757 open "/conversor/.git/objects/40/78d7bc1a89ea72c4b86afdb58c3b5a8ad7a9ae" flags READ mode 0666
+May 17 14:12:40 10.71.57.0 u109380757 close "/conversor/.git/objects/3e/cf55f28bd98f8b6f25512d7e9a91bc4a60204e" bytes read 18593 written 0
+May 17 14:12:40 10.71.57.0 u109380757 [10.71.57.0|get|0|18593|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f33652f6366353566323862643938663862366632353531326437653961393162633461363032303465|]
+May 17 14:12:40 10.71.57.0 u109380757 close "/conversor/.git/objects/40/78d7bc1a89ea72c4b86afdb58c3b5a8ad7a9ae" bytes read 233 written 0
+May 17 14:12:40 10.71.57.0 u109380757 [10.71.57.0|get|0|233|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f34302f3738643762633161383965613732633462383661666462353863336235613861643761396165|]
+May 17 14:12:40 10.71.57.0 u109380757 open "/conversor/.git/objects/41/ca9fa6a0300bcbc59b6c3105d65c29de021021" flags READ mode 0666
+May 17 14:12:41 10.71.57.0 u109380757 open "/conversor/.git/objects/44/05bf9b66ae6f832358e4a3f39e3a9cd1fa8001" flags READ mode 0666
+May 17 14:12:41 10.71.57.0 u109380757 close "/conversor/.git/objects/44/05bf9b66ae6f832358e4a3f39e3a9cd1fa8001" bytes read 966 written 0
+May 17 14:12:41 10.71.57.0 u109380757 [10.71.57.0|get|0|966|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f34342f3035626639623636616536663833323335386534613366333965336139636431666138303031|]
+May 17 14:12:41 10.71.57.0 u109380757 close "/conversor/.git/objects/41/ca9fa6a0300bcbc59b6c3105d65c29de021021" bytes read 5949046 written 0
+May 17 14:12:41 10.71.57.0 u109380757 [10.71.57.0|get|1|5949046|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f34312f6361396661366130333030626362633539623663333130356436356332396465303231303231|]
+May 17 14:12:41 10.71.57.0 u109380757 open "/conversor/.git/objects/46/74e209b1e0eb1164f75e81626382bd4d6e1c04" flags READ mode 0666
+May 17 14:12:41 10.71.57.0 u109380757 open "/conversor/.git/objects/47/85e2142a7659a8e486cf28c6d23e30dd779ca0" flags READ mode 0666
+May 17 14:12:41 10.71.57.0 u109380757 close "/conversor/.git/objects/47/85e2142a7659a8e486cf28c6d23e30dd779ca0" bytes read 16221 written 0
+May 17 14:12:41 10.71.57.0 u109380757 [10.71.57.0|get|0|16221|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f34372f3835653231343261373635396138653438366366323863366432336533306464373739636130|]
+May 17 14:12:41 10.71.57.0 u109380757 close "/conversor/.git/objects/46/74e209b1e0eb1164f75e81626382bd4d6e1c04" bytes read 5518902 written 0
+May 17 14:12:41 10.71.57.0 u109380757 [10.71.57.0|get|0|5518902|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f34362f3734653230396231653065623131363466373565383136323633383262643464366531633034|]
+May 17 14:12:41 10.71.57.0 u109380757 open "/conversor/.git/objects/48/cd656282c2de109f3ed824e93473e73df52177" flags READ mode 0666
+May 17 14:12:42 10.71.57.0 u109380757 open "/conversor/.git/objects/4a/cb7890f3f59736cf4538db3106cc0907686610" flags READ mode 0666
+May 17 14:12:42 10.71.57.0 u109380757 close "/conversor/.git/objects/48/cd656282c2de109f3ed824e93473e73df52177" bytes read 175 written 0
+May 17 14:12:42 10.71.57.0 u109380757 [10.71.57.0|get|1|175|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f34382f6364363536323832633264653130396633656438323465393334373365373364663532313737|]
+May 17 14:12:42 10.71.57.0 u109380757 close "/conversor/.git/objects/4a/cb7890f3f59736cf4538db3106cc0907686610" bytes read 928324 written 0
+May 17 14:12:42 10.71.57.0 u109380757 [10.71.57.0|get|0|928324|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f34612f6362373839306633663539373336636634353338646233313036636330393037363836363130|]
+May 17 14:12:42 10.71.57.0 u109380757 open "/conversor/.git/objects/4c/ad00cd1f50036035dc0ef455f781c6a5170bc8" flags READ mode 0666
+May 17 14:12:42 10.71.57.0 u109380757 open "/conversor/.git/objects/4d/8646444efaf2dc6bee3c348c373b7bcc2a041e" flags READ mode 0666
+May 17 14:12:42 10.71.57.0 u109380757 close "/conversor/.git/objects/4c/ad00cd1f50036035dc0ef455f781c6a5170bc8" bytes read 2397609 written 0
+May 17 14:12:42 10.71.57.0 u109380757 [10.71.57.0|get|0|2397609|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f34632f6164303063643166353030333630333564633065663435356637383163366135313730626338|]
+May 17 14:12:42 10.71.57.0 u109380757 close "/conversor/.git/objects/4d/8646444efaf2dc6bee3c348c373b7bcc2a041e" bytes read 1221 written 0
+May 17 14:12:42 10.71.57.0 u109380757 [10.71.57.0|get|0|1221|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f34642f3836343634343465666166326463366265653363333438633337336237626363326130343165|]
+May 17 14:12:42 10.71.57.0 u109380757 open "/conversor/.git/objects/52/31eb2bcd16d56b61057f8e59e40fad9ebada4b" flags READ mode 0666
+May 17 14:12:43 10.71.57.0 u109380757 open "/conversor/.git/objects/52/5069deff4ef25479108010be019ee3661b829d" flags READ mode 0666
+May 17 14:12:43 10.71.57.0 u109380757 close "/conversor/.git/objects/52/31eb2bcd16d56b61057f8e59e40fad9ebada4b" bytes read 180 written 0
+May 17 14:12:43 10.71.57.0 u109380757 [10.71.57.0|get|1|180|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f35322f3331656232626364313664353662363130353766386535396534306661643965626164613462|]
+May 17 14:12:43 10.71.57.0 u109380757 close "/conversor/.git/objects/52/5069deff4ef25479108010be019ee3661b829d" bytes read 26797 written 0
+May 17 14:12:43 10.71.57.0 u109380757 [10.71.57.0|get|1|26797|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f35322f3530363964656666346566323534373931303830313062653031396565333636316238323964|]
+May 17 14:12:43 10.71.57.0 u109380757 open "/conversor/.git/objects/53/5cab982723615695f0d177f43b8d6a39c9baab" flags READ mode 0666
+May 17 14:12:43 10.71.57.0 u109380757 open "/conversor/.git/objects/55/cc2f4557251fa7f836620ed2207793129eef03" flags READ mode 0666
+May 17 14:12:43 10.71.57.0 u109380757 close "/conversor/.git/objects/53/5cab982723615695f0d177f43b8d6a39c9baab" bytes read 263 written 0
+May 17 14:12:43 10.71.57.0 u109380757 [10.71.57.0|get|0|263|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f35332f3563616239383237323336313536393566306431373766343362386436613339633962616162|]
+May 17 14:12:43 10.71.57.0 u109380757 close "/conversor/.git/objects/55/cc2f4557251fa7f836620ed2207793129eef03" bytes read 192 written 0
+May 17 14:12:43 10.71.57.0 u109380757 [10.71.57.0|get|0|192|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f35352f6363326634353537323531666137663833363632306564323230373739333132396565663033|]
+May 17 14:12:43 10.71.57.0 u109380757 open "/conversor/.git/objects/56/75054e4eecf57cb0e2536e0edca75018c2a5a1" flags READ mode 0666
+May 17 14:12:43 10.71.57.0 u109380757 open "/conversor/.git/objects/59/91fcf32339fedac96c451d20e975a660497e10" flags READ mode 0666
+May 17 14:12:44 10.71.57.0 u109380757 close "/conversor/.git/objects/56/75054e4eecf57cb0e2536e0edca75018c2a5a1" bytes read 252 written 0
+May 17 14:12:44 10.71.57.0 u109380757 [10.71.57.0|get|1|252|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f35362f3735303534653465656366353763623065323533366530656463613735303138633261356131|]
+May 17 14:12:44 10.71.57.0 u109380757 close "/conversor/.git/objects/59/91fcf32339fedac96c451d20e975a660497e10" bytes read 869159 written 0
+May 17 14:12:44 10.71.57.0 u109380757 [10.71.57.0|get|1|869159|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f35392f3931666366333233333966656461633936633435316432306539373561363630343937653130|]
+May 17 14:12:44 10.71.57.0 u109380757 open "/conversor/.git/objects/59/26cd3905947c06652011901c71858a66259216" flags READ mode 0666
+May 17 14:12:44 10.71.57.0 u109380757 open "/conversor/.git/objects/5a/cbc67d87f4377fb77f01048e766484b4f71329" flags READ mode 0666
+May 17 14:12:44 10.71.57.0 u109380757 close "/conversor/.git/objects/59/26cd3905947c06652011901c71858a66259216" bytes read 849 written 0
+May 17 14:12:44 10.71.57.0 u109380757 [10.71.57.0|get|0|849|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f35392f3236636433393035393437633036363532303131393031633731383538613636323539323136|]
+May 17 14:12:44 10.71.57.0 u109380757 close "/conversor/.git/objects/5a/cbc67d87f4377fb77f01048e766484b4f71329" bytes read 1367 written 0
+May 17 14:12:44 10.71.57.0 u109380757 [10.71.57.0|get|0|1367|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f35612f6362633637643837663433373766623737663031303438653736363438346234663731333239|]
+May 17 14:12:44 10.71.57.0 u109380757 open "/conversor/.git/objects/60/73a59437b7e41e4a69519aaeca78458e272bd0" flags READ mode 0666
+May 17 14:12:44 10.71.57.0 u109380757 open "/conversor/.git/objects/68/3765aea1aefe9b8ce737ba39e7843aa2dec6fa" flags READ mode 0666
+May 17 14:12:44 10.71.57.0 u109380757 close "/conversor/.git/objects/60/73a59437b7e41e4a69519aaeca78458e272bd0" bytes read 323045 written 0
+May 17 14:12:44 10.71.57.0 u109380757 [10.71.57.0|get|0|323045|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f36302f3733613539343337623765343165346136393531396161656361373834353865323732626430|]
+May 17 14:12:45 10.71.57.0 u109380757 close "/conversor/.git/objects/68/3765aea1aefe9b8ce737ba39e7843aa2dec6fa" bytes read 91 written 0
+May 17 14:12:45 10.71.57.0 u109380757 [10.71.57.0|get|1|91|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f36382f3337363561656131616566653962386365373337626133396537383433616132646563366661|]
+May 17 14:12:45 10.71.57.0 u109380757 open "/conversor/.git/objects/69/f907796ee6fac51cbf3b7861ae9902960c6a2f" flags READ mode 0666
+May 17 14:12:45 10.71.57.0 u109380757 open "/conversor/.git/objects/6e/25fd3b0d94c32c37e10145564b742316fbbb67" flags READ mode 0666
+May 17 14:12:45 10.71.57.0 u109380757 close "/conversor/.git/objects/69/f907796ee6fac51cbf3b7861ae9902960c6a2f" bytes read 314 written 0
+May 17 14:12:45 10.71.57.0 u109380757 [10.71.57.0|get|0|314|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f36392f6639303737393665653666616335316362663362373836316165393930323936306336613266|]
+May 17 14:12:45 10.71.57.0 u109380757 close "/conversor/.git/objects/6e/25fd3b0d94c32c37e10145564b742316fbbb67" bytes read 2023 written 0
+May 17 14:12:45 10.71.57.0 u109380757 [10.71.57.0|get|0|2023|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f36652f3235666433623064393463333263333765313031343535363462373432333136666262623637|]
+May 17 14:12:45 10.71.57.0 u109380757 open "/conversor/.git/objects/72/aba31f5e7a3b4ae9ef24fe227fedb3f7996cae" flags READ mode 0666
+May 17 14:12:45 10.71.57.0 u109380757 open "/conversor/.git/objects/72/3490a130c6a281c8b90af04b910b2c9398c65f" flags READ mode 0666
+May 17 14:12:45 10.71.57.0 u109380757 close "/conversor/.git/objects/72/aba31f5e7a3b4ae9ef24fe227fedb3f7996cae" bytes read 132 written 0
+May 17 14:12:45 10.71.57.0 u109380757 [10.71.57.0|get|0|132|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37322f6162613331663565376133623461653965663234666532323766656462336637393936636165|]
+May 17 14:12:45 10.71.57.0 u109380757 close "/conversor/.git/objects/72/3490a130c6a281c8b90af04b910b2c9398c65f" bytes read 151 written 0
+May 17 14:12:45 10.71.57.0 u109380757 [10.71.57.0|get|0|151|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37322f3334393061313330633661323831633862393061663034623931306232633933393863363566|]
+May 17 14:12:46 10.71.57.0 u109380757 open "/conversor/.git/objects/75/b5cf06ec0057829cdf767de9dcb6bc0781d614" flags READ mode 0666
+May 17 14:12:46 10.71.57.0 u109380757 open "/conversor/.git/objects/77/3ad95c56f8321eb4901736930024ec517a948a" flags READ mode 0666
+May 17 14:12:46 10.71.57.0 u109380757 close "/conversor/.git/objects/75/b5cf06ec0057829cdf767de9dcb6bc0781d614" bytes read 103254 written 0
+May 17 14:12:46 10.71.57.0 u109380757 [10.71.57.0|get|0|103254|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37352f6235636630366563303035373832396364663736376465396463623662633037383164363134|]
+May 17 14:12:46 10.71.57.0 u109380757 close "/conversor/.git/objects/77/3ad95c56f8321eb4901736930024ec517a948a" bytes read 101394 written 0
+May 17 14:12:46 10.71.57.0 u109380757 [10.71.57.0|get|0|101394|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37372f3361643935633536663833323165623439303137333639333030323465633531376139343861|]
+May 17 14:12:46 10.71.57.0 u109380757 open "/conversor/.git/objects/79/1821c656dae98a9d9d6950bc31a6c07a898daa" flags READ mode 0666
+May 17 14:12:46 10.71.57.0 u109380757 close "/conversor/.git/objects/79/1821c656dae98a9d9d6950bc31a6c07a898daa" bytes read 110454 written 0
+May 17 14:12:46 10.71.57.0 u109380757 [10.71.57.0|get|0|110454|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37392f3138323163363536646165393861396439643639353062633331613663303761383938646161|]
+May 17 14:12:47 10.71.57.0 u109380757 open "/conversor/.git/objects/7a/9dfa044d022f5ca8cf9191e37fef926dd67f77" flags READ mode 0666
+May 17 14:12:47 10.71.57.0 u109380757 open "/conversor/.git/objects/7a/3d4b05e02a3cc429370b8eb673362343915450" flags READ mode 0666
+May 17 14:12:47 10.71.57.0 u109380757 close "/conversor/.git/objects/7a/9dfa044d022f5ca8cf9191e37fef926dd67f77" bytes read 307 written 0
+May 17 14:12:47 10.71.57.0 u109380757 [10.71.57.0|get|0|307|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37612f3964666130343464303232663563613863663931393165333766656639323664643637663737|]
+May 17 14:12:47 10.71.57.0 u109380757 close "/conversor/.git/objects/7a/3d4b05e02a3cc429370b8eb673362343915450" bytes read 63328 written 0
+May 17 14:12:47 10.71.57.0 u109380757 [10.71.57.0|get|0|63328|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37612f3364346230356530326133636334323933373062386562363733333632333433393135343530|]
+May 17 14:12:47 10.71.57.0 u109380757 open "/conversor/.git/objects/7b/5ad1588a378d3434b3ada131938d7cea93c29f" flags READ mode 0666
+May 17 14:12:47 10.71.57.0 u109380757 open "/conversor/.git/objects/7b/5ed1fc0d016bfb138f03aececf0dd8155105d3" flags READ mode 0666
+May 17 14:12:47 10.71.57.0 u109380757 close "/conversor/.git/objects/7b/5ad1588a378d3434b3ada131938d7cea93c29f" bytes read 205 written 0
+May 17 14:12:47 10.71.57.0 u109380757 [10.71.57.0|get|0|205|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37622f3561643135383861333738643334333462336164613133313933386437636561393363323966|]
+May 17 14:12:47 10.71.57.0 u109380757 close "/conversor/.git/objects/7b/5ed1fc0d016bfb138f03aececf0dd8155105d3" bytes read 371 written 0
+May 17 14:12:47 10.71.57.0 u109380757 [10.71.57.0|get|0|371|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37622f3565643166633064303136626662313338663033616563656366306464383135353130356433|]
+May 17 14:12:48 10.71.57.0 u109380757 open "/conversor/.git/objects/7c/d00d7c44d4988deef75d2f64dedcfad4b218ee" flags READ mode 0666
+May 17 14:12:48 10.71.57.0 u109380757 close "/conversor/.git/objects/7c/d00d7c44d4988deef75d2f64dedcfad4b218ee" bytes read 3254 written 0
+May 17 14:12:48 10.71.57.0 u109380757 [10.71.57.0|get|0|3254|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37632f6430306437633434643439383864656566373564326636346465646366616434623231386565|]
+May 17 14:12:48 10.71.57.0 u109380757 open "/conversor/.git/objects/7d/a580c9c3cbc138f268e2d8f56a494c39cfd1be" flags READ mode 0666
+May 17 14:12:48 10.71.57.0 u109380757 open "/conversor/.git/objects/7d/2a868f578fb6f9d8febb6b2d3f3ff84a1b1086" flags READ mode 0666
+May 17 14:12:48 10.71.57.0 u109380757 close "/conversor/.git/objects/7d/a580c9c3cbc138f268e2d8f56a494c39cfd1be" bytes read 5951 written 0
+May 17 14:12:48 10.71.57.0 u109380757 [10.71.57.0|get|0|5951|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37642f6135383063396333636263313338663236386532643866353661343934633339636664316265|]
+May 17 14:12:48 10.71.57.0 u109380757 close "/conversor/.git/objects/7d/2a868f578fb6f9d8febb6b2d3f3ff84a1b1086" bytes read 31796 written 0
+May 17 14:12:48 10.71.57.0 u109380757 [10.71.57.0|get|0|31796|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37642f3261383638663537386662366639643866656262366232643366336666383461316231303836|]
+May 17 14:12:49 10.71.57.0 u109380757 open "/conversor/.git/objects/7e/42e87f57a7515fa32f9f7325422e630f850bdf" flags READ mode 0666
+May 17 14:12:49 10.71.57.0 u109380757 close "/conversor/.git/objects/7e/42e87f57a7515fa32f9f7325422e630f850bdf" bytes read 472663 written 0
+May 17 14:12:49 10.71.57.0 u109380757 [10.71.57.0|get|0|472663|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f37652f3432653837663537613735313566613332663966373332353432326536333066383530626466|]
+May 17 14:12:49 10.71.57.0 u109380757 open "/conversor/.git/objects/84/f8a16dc16ea6cc388874e1a858c37571ea6f1e" flags READ mode 0666
+May 17 14:12:49 10.71.57.0 u109380757 close "/conversor/.git/objects/84/f8a16dc16ea6cc388874e1a858c37571ea6f1e" bytes read 180 written 0
+May 17 14:12:49 10.71.57.0 u109380757 [10.71.57.0|get|0|180|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f38342f6638613136646331366561366363333838383734653161383538633337353731656136663165|]
+May 17 14:12:50 10.71.57.0 u109380757 open "/conversor/.git/objects/87/d216c54caffe85610e75cc72b990ceb3da030f" flags READ mode 0666
+May 17 14:12:50 10.71.57.0 u109380757 open "/conversor/.git/objects/87/91cd6b55233ab0b8b2d9dc9da9c724b6929e30" flags READ mode 0666
+May 17 14:12:50 10.71.57.0 u109380757 close "/conversor/.git/objects/87/91cd6b55233ab0b8b2d9dc9da9c724b6929e30" bytes read 546 written 0
+May 17 14:12:50 10.71.57.0 u109380757 [10.71.57.0|get|0|546|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f38372f3931636436623535323333616230623862326439646339646139633732346236393239653330|]
+May 17 14:12:50 10.71.57.0 u109380757 close "/conversor/.git/objects/87/d216c54caffe85610e75cc72b990ceb3da030f" bytes read 1041333 written 0
+May 17 14:12:50 10.71.57.0 u109380757 [10.71.57.0|get|0|1041333|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f38372f6432313663353463616666653835363130653735636337326239393063656233646130333066|]
+May 17 14:12:50 10.71.57.0 u109380757 open "/conversor/.git/objects/87/080865786f17d2aeb8b8a6aa5035231e2cd507" flags READ mode 0666
+May 17 14:12:50 10.71.57.0 u109380757 close "/conversor/.git/objects/87/080865786f17d2aeb8b8a6aa5035231e2cd507" bytes read 50299 written 0
+May 17 14:12:50 10.71.57.0 u109380757 [10.71.57.0|get|0|50299|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f38372f3038303836353738366631376432616562386238613661613530333532333165326364353037|]
+May 17 14:12:50 10.71.57.0 u109380757 open "/conversor/.git/objects/8a/cde1462aa4d77636b4e28f2f0f29b7dc0bfe74" flags READ mode 0666
+May 17 14:12:51 10.71.57.0 u109380757 close "/conversor/.git/objects/8a/cde1462aa4d77636b4e28f2f0f29b7dc0bfe74" bytes read 339 written 0
+May 17 14:12:51 10.71.57.0 u109380757 [10.71.57.0|get|1|339|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f38612f6364653134363261613464373736333662346532386632663066323962376463306266653734|]
+May 17 14:12:51 10.71.57.0 u109380757 open "/conversor/.git/objects/95/bf7865cfabdff5cbf11cf38f3841e937799626" flags READ mode 0666
+May 17 14:12:51 10.71.57.0 u109380757 close "/conversor/.git/objects/95/bf7865cfabdff5cbf11cf38f3841e937799626" bytes read 306154 written 0
+May 17 14:12:51 10.71.57.0 u109380757 [10.71.57.0|get|0|306154|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f39352f6266373836356366616264666635636266313163663338663338343165393337373939363236|]
+May 17 14:12:51 10.71.57.0 u109380757 open "/conversor/.git/objects/99/b825c21fa347bec54500f0e52b67d3d7be20af" flags READ mode 0666
+May 17 14:12:52 10.71.57.0 u109380757 close "/conversor/.git/objects/99/b825c21fa347bec54500f0e52b67d3d7be20af" bytes read 7340 written 0
+May 17 14:12:52 10.71.57.0 u109380757 [10.71.57.0|get|1|7340|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f39392f6238323563323166613334376265633534353030663065353262363764336437626532306166|]
+May 17 14:12:52 10.71.57.0 u109380757 open "/conversor/.git/objects/9a/109332989e80580fdd00707bec2f6195be8ca0" flags READ mode 0666
+May 17 14:12:52 10.71.57.0 u109380757 close "/conversor/.git/objects/9a/109332989e80580fdd00707bec2f6195be8ca0" bytes read 46 written 0
+May 17 14:12:52 10.71.57.0 u109380757 [10.71.57.0|get|0|46|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f39612f3130393333323938396538303538306664643030373037626563326636313935626538636130|]
+May 17 14:12:52 10.71.57.0 u109380757 open "/conversor/.git/objects/9d/c7999f57eb0d3238fb8aa523cf4bffedeec061" flags READ mode 0666
+May 17 14:12:53 10.71.57.0 u109380757 close "/conversor/.git/objects/9d/c7999f57eb0d3238fb8aa523cf4bffedeec061" bytes read 178 written 0
+May 17 14:12:53 10.71.57.0 u109380757 [10.71.57.0|get|1|178|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f39642f6337393939663537656230643332333866623861613532336366346266666564656563303631|]
+May 17 14:12:53 10.71.57.0 u109380757 open "/conversor/.git/objects/a0/0f52a3bccd1578781a8f41cfb4e5d2461b1f3e" flags READ mode 0666
+May 17 14:12:53 10.71.57.0 u109380757 close "/conversor/.git/objects/a0/0f52a3bccd1578781a8f41cfb4e5d2461b1f3e" bytes read 7581 written 0
+May 17 14:12:53 10.71.57.0 u109380757 [10.71.57.0|get|0|7581|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f61302f3066353261336263636431353738373831613866343163666234653564323436316231663365|]
+May 17 14:12:54 10.71.57.0 u109380757 open "/conversor/.git/objects/a1/c07fd803b5fc9c54f44e31123ae4fa11e134b0" flags READ mode 0666
+May 17 14:12:54 10.71.57.0 u109380757 close "/conversor/.git/objects/a1/c07fd803b5fc9c54f44e31123ae4fa11e134b0" bytes read 35754 written 0
+May 17 14:12:54 10.71.57.0 u109380757 [10.71.57.0|get|0|35754|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f61312f6330376664383033623566633963353466343465333131323361653466613131653133346230|]
+May 17 14:12:54 10.71.57.0 u109380757 open "/conversor/.git/objects/a5/97d0e2300ea69ce693c56d960844a8ebc93a5c" flags READ mode 0666
+May 17 14:12:54 10.71.57.0 u109380757 close "/conversor/.git/objects/a5/97d0e2300ea69ce693c56d960844a8ebc93a5c" bytes read 101 written 0
+May 17 14:12:54 10.71.57.0 u109380757 [10.71.57.0|get|0|101|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f61352f3937643065323330306561363963653639336335366439363038343461386562633933613563|]
+May 17 14:12:55 10.71.57.0 u109380757 open "/conversor/.git/objects/a6/ec35ca6c8483ca24df633cefd1af21c162609c" flags READ mode 0666
+May 17 14:12:55 10.71.57.0 u109380757 close "/conversor/.git/objects/a6/ec35ca6c8483ca24df633cefd1af21c162609c" bytes read 440 written 0
+May 17 14:12:55 10.71.57.0 u109380757 [10.71.57.0|get|0|440|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f61362f6563333563613663383438336361323464663633336365666431616632316331363236303963|]
+May 17 14:12:55 10.71.57.0 u109380757 open "/conversor/.git/objects/aa/abce8392529ef00f059869f3cc949ee28d3b43" flags READ mode 0666
+May 17 14:12:55 10.71.57.0 u109380757 close "/conversor/.git/objects/aa/abce8392529ef00f059869f3cc949ee28d3b43" bytes read 81954 written 0
+May 17 14:12:55 10.71.57.0 u109380757 [10.71.57.0|get|0|81954|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f61612f6162636538333932353239656630306630353938363966336363393439656532386433623433|]
+May 17 14:12:56 10.71.57.0 u109380757 open "/conversor/.git/objects/ab/3480ae2d5a60970d017579fd733a16588013f1" flags READ mode 0666
+May 17 14:12:56 10.71.57.0 u109380757 close "/conversor/.git/objects/ab/3480ae2d5a60970d017579fd733a16588013f1" bytes read 156 written 0
+May 17 14:12:56 10.71.57.0 u109380757 [10.71.57.0|get|0|156|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f61622f3334383061653264356136303937306430313735373966643733336131363538383031336631|]
+May 17 14:12:56 10.71.57.0 u109380757 open "/conversor/.git/objects/af/7a103404505de1c98836ada634d9946d116fb0" flags READ mode 0666
+May 17 14:12:56 10.71.57.0 u109380757 open "/conversor/.git/objects/af/151cfe3feac4541ed4855e7801a52a5728e739" flags READ mode 0666
+May 17 14:12:56 10.71.57.0 u109380757 close "/conversor/.git/objects/af/151cfe3feac4541ed4855e7801a52a5728e739" bytes read 28451 written 0
+May 17 14:12:56 10.71.57.0 u109380757 [10.71.57.0|get|0|28451|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f61662f3135316366653366656163343534316564343835356537383031613532613537323865373339|]
+May 17 14:12:56 10.71.57.0 u109380757 close "/conversor/.git/objects/af/7a103404505de1c98836ada634d9946d116fb0" bytes read 417 written 0
+May 17 14:12:56 10.71.57.0 u109380757 [10.71.57.0|get|0|417|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f61662f3761313033343034353035646531633938383336616461363334643939343664313136666230|]
+May 17 14:12:57 10.71.57.0 u109380757 open "/conversor/.git/objects/b0/6961f10e4d8de7448915126ceb6f28a87ee156" flags READ mode 0666
+May 17 14:12:57 10.71.57.0 u109380757 close "/conversor/.git/objects/b0/6961f10e4d8de7448915126ceb6f28a87ee156" bytes read 290 written 0
+May 17 14:12:57 10.71.57.0 u109380757 [10.71.57.0|get|0|290|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f62302f3639363166313065346438646537343438393135313236636562366632386138376565313536|]
+May 17 14:12:57 10.71.57.0 u109380757 open "/conversor/.git/objects/b1/c770ef46b6a577e01bf055f9f461a937a9af3d" flags READ mode 0666
+May 17 14:12:57 10.71.57.0 u109380757 close "/conversor/.git/objects/b1/c770ef46b6a577e01bf055f9f461a937a9af3d" bytes read 290 written 0
+May 17 14:12:57 10.71.57.0 u109380757 [10.71.57.0|get|0|290|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f62312f6337373065663436623661353737653031626630353566396634363161393337613961663364|]
+May 17 14:12:58 10.71.57.0 u109380757 open "/conversor/.git/objects/b3/caded584d5b736f0d866f906e235babe58d09d" flags READ mode 0666
+May 17 14:12:58 10.71.57.0 u109380757 close "/conversor/.git/objects/b3/caded584d5b736f0d866f906e235babe58d09d" bytes read 226 written 0
+May 17 14:12:58 10.71.57.0 u109380757 [10.71.57.0|get|0|226|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f62332f6361646564353834643562373336663064383636663930366532333562616265353864303964|]
+May 17 14:12:58 10.71.57.0 u109380757 open "/conversor/.git/objects/b6/c9ded762b52548f386224f149fafccdf7e9792" flags READ mode 0666
+May 17 14:12:59 10.71.57.0 u109380757 close "/conversor/.git/objects/b6/c9ded762b52548f386224f149fafccdf7e9792" bytes read 14611 written 0
+May 17 14:12:59 10.71.57.0 u109380757 [10.71.57.0|get|0|14611|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f62362f6339646564373632623532353438663338363232346631343966616663636466376539373932|]
+May 17 14:12:59 10.71.57.0 u109380757 open "/conversor/.git/objects/b8/1680dd3c3b24c1128fff01cdc7ceb0b93034a3" flags READ mode 0666
+May 17 14:12:59 10.71.57.0 u109380757 close "/conversor/.git/objects/b8/1680dd3c3b24c1128fff01cdc7ceb0b93034a3" bytes read 56 written 0
+May 17 14:12:59 10.71.57.0 u109380757 [10.71.57.0|get|0|56|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f62382f3136383064643363336232346331313238666666303163646337636562306239333033346133|]
+May 17 14:12:59 10.71.57.0 u109380757 open "/conversor/.git/objects/b9/c600fdb2e6881d910dcdb7d4cba5189fa5ef67" flags READ mode 0666
+May 17 14:13:00 10.71.57.0 u109380757 close "/conversor/.git/objects/b9/c600fdb2e6881d910dcdb7d4cba5189fa5ef67" bytes read 664 written 0
+May 17 14:13:00 10.71.57.0 u109380757 [10.71.57.0|get|1|664|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f62392f6336303066646232653638383164393130646364623764346362613531383966613565663637|]
+May 17 14:13:00 10.71.57.0 u109380757 open "/conversor/.git/objects/ba/5297c5b4dc15edd956241c203df8d5ba4ab988" flags READ mode 0666
+May 17 14:13:00 10.71.57.0 u109380757 close "/conversor/.git/objects/ba/5297c5b4dc15edd956241c203df8d5ba4ab988" bytes read 105064 written 0
+May 17 14:13:00 10.71.57.0 u109380757 [10.71.57.0|get|0|105064|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f62612f3532393763356234646331356564643935363234316332303364663864356261346162393838|]
+May 17 14:13:00 10.71.57.0 u109380757 open "/conversor/.git/objects/c0/f0df740f705a6c90075f70454800e8a07a96cd" flags READ mode 0666
+May 17 14:13:01 10.71.57.0 u109380757 close "/conversor/.git/objects/c0/f0df740f705a6c90075f70454800e8a07a96cd" bytes read 1057 written 0
+May 17 14:13:01 10.71.57.0 u109380757 [10.71.57.0|get|1|1057|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f63302f6630646637343066373035613663393030373566373034353438303065386130376139366364|]
+May 17 14:13:01 10.71.57.0 u109380757 open "/conversor/.git/objects/c1/404a8951d2cdc0348eb64acf4b27a7a73392e3" flags READ mode 0666
+May 17 14:13:01 10.71.57.0 u109380757 close "/conversor/.git/objects/c1/404a8951d2cdc0348eb64acf4b27a7a73392e3" bytes read 41637 written 0
+May 17 14:13:01 10.71.57.0 u109380757 [10.71.57.0|get|0|41637|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f63312f3430346138393531643263646330333438656236346163663462323761376137333339326533|]
+May 17 14:13:01 10.71.57.0 u109380757 open "/conversor/.git/objects/c6/025386ac4f9dfad01fa7f15b3ef298b77baf0d" flags READ mode 0666
+May 17 14:13:02 10.71.57.0 u109380757 close "/conversor/.git/objects/c6/025386ac4f9dfad01fa7f15b3ef298b77baf0d" bytes read 233 written 0
+May 17 14:13:02 10.71.57.0 u109380757 [10.71.57.0|get|1|233|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f63362f3032353338366163346639646661643031666137663135623365663239386237376261663064|]
+May 17 14:13:02 10.71.57.0 u109380757 open "/conversor/.git/objects/ca/dd4d4571c1bc5f118e85264868e9cde88040d0" flags READ mode 0666
+May 17 14:13:02 10.71.57.0 u109380757 open "/conversor/.git/objects/ca/6aac77a45a066c1e321a93be62ff8e2b210aa4" flags READ mode 0666
+May 17 14:13:02 10.71.57.0 u109380757 close "/conversor/.git/objects/ca/dd4d4571c1bc5f118e85264868e9cde88040d0" bytes read 58 written 0
+May 17 14:13:02 10.71.57.0 u109380757 [10.71.57.0|get|0|58|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f63612f6464346434353731633162633566313138653835323634383638653963646538383034306430|]
+May 17 14:13:02 10.71.57.0 u109380757 close "/conversor/.git/objects/ca/6aac77a45a066c1e321a93be62ff8e2b210aa4" bytes read 2734 written 0
+May 17 14:13:02 10.71.57.0 u109380757 [10.71.57.0|get|0|2734|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f63612f3661616337376134356130363663316533323161393362653632666638653262323130616134|]
+May 17 14:13:03 10.71.57.0 u109380757 open "/conversor/.git/objects/d1/5fa9f8f9ee6da7eb3cc769e1dfa6dbc5a27176" flags READ mode 0666
+May 17 14:13:03 10.71.57.0 u109380757 close "/conversor/.git/objects/d1/5fa9f8f9ee6da7eb3cc769e1dfa6dbc5a27176" bytes read 185 written 0
+May 17 14:13:03 10.71.57.0 u109380757 [10.71.57.0|get|0|185|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f64312f3566613966386639656536646137656233636337363965316466613664626335613237313736|]
+May 17 14:13:03 10.71.57.0 u109380757 open "/conversor/.git/objects/d3/f44ce50cebc34b762671deed235c4327ed232d" flags READ mode 0666
+May 17 14:13:03 10.71.57.0 u109380757 close "/conversor/.git/objects/d3/f44ce50cebc34b762671deed235c4327ed232d" bytes read 123 written 0
+May 17 14:13:03 10.71.57.0 u109380757 [10.71.57.0|get|0|123|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f64332f6634346365353063656263333462373632363731646565643233356334333237656432333264|]
+May 17 14:13:04 10.71.57.0 u109380757 open "/conversor/.git/objects/d4/e42d5bcbb7fa48c4a4a827e058f090a59f9a6e" flags READ mode 0666
+May 17 14:13:04 10.71.57.0 u109380757 close "/conversor/.git/objects/d4/e42d5bcbb7fa48c4a4a827e058f090a59f9a6e" bytes read 755881 written 0
+May 17 14:13:04 10.71.57.0 u109380757 [10.71.57.0|get|0|755881|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f64342f6534326435626362623766613438633461346138323765303538663039306135396639613665|]
+May 17 14:13:04 10.71.57.0 u109380757 open "/conversor/.git/objects/d5/03ed1134b2b65c799e885550e498cf6d2052df" flags READ mode 0666
+May 17 14:13:04 10.71.57.0 u109380757 close "/conversor/.git/objects/d5/03ed1134b2b65c799e885550e498cf6d2052df" bytes read 11784 written 0
+May 17 14:13:04 10.71.57.0 u109380757 [10.71.57.0|get|0|11784|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f64352f3033656431313334623262363563373939653838353535306534393863663664323035326466|]
+May 17 14:13:05 10.71.57.0 u109380757 open "/conversor/.git/objects/db/8b6deae981b42c45012148dd0121057a510b8d" flags READ mode 0666
+May 17 14:13:05 10.71.57.0 u109380757 open "/conversor/.git/objects/db/24107af924ba1f4d439e0b3fab55f83a06f315" flags READ mode 0666
+May 17 14:13:05 10.71.57.0 u109380757 close "/conversor/.git/objects/db/24107af924ba1f4d439e0b3fab55f83a06f315" bytes read 16450 written 0
+May 17 14:13:05 10.71.57.0 u109380757 [10.71.57.0|get|0|16450|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f64622f3234313037616639323462613166346434333965306233666162353566383361303666333135|]
+May 17 14:13:05 10.71.57.0 u109380757 close "/conversor/.git/objects/db/8b6deae981b42c45012148dd0121057a510b8d" bytes read 59382 written 0
+May 17 14:13:05 10.71.57.0 u109380757 [10.71.57.0|get|0|59382|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f64622f3862366465616539383162343263343530313231343864643031323130353761353130623864|]
+May 17 14:13:05 10.71.57.0 u109380757 open "/conversor/.git/objects/dd/92640539239d74e007ec4769755b6bf1ef4e5c" flags READ mode 0666
+May 17 14:13:05 10.71.57.0 u109380757 close "/conversor/.git/objects/dd/92640539239d74e007ec4769755b6bf1ef4e5c" bytes read 125 written 0
+May 17 14:13:05 10.71.57.0 u109380757 [10.71.57.0|get|0|125|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f64642f3932363430353339323339643734653030376563343736393735356236626631656634653563|]
+May 17 14:13:06 10.71.57.0 u109380757 open "/conversor/.git/objects/df/665c49dd42c7e382387ab77c20056ba338bee4" flags READ mode 0666
+May 17 14:13:06 10.71.57.0 u109380757 open "/conversor/.git/objects/df/4ceb98be44fa79674413dcd8cfa3202c5970d7" flags READ mode 0666
+May 17 14:13:06 10.71.57.0 u109380757 close "/conversor/.git/objects/df/4ceb98be44fa79674413dcd8cfa3202c5970d7" bytes read 9800 written 0
+May 17 14:13:06 10.71.57.0 u109380757 [10.71.57.0|get|0|9800|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f64662f3463656239386265343466613739363734343133646364386366613332303263353937306437|]
+May 17 14:13:06 10.71.57.0 u109380757 close "/conversor/.git/objects/df/665c49dd42c7e382387ab77c20056ba338bee4" bytes read 129172 written 0
+May 17 14:13:06 10.71.57.0 u109380757 [10.71.57.0|get|0|129172|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f64662f3636356334396464343263376533383233383761623737633230303536626133333862656534|]
+May 17 14:13:06 10.71.57.0 u109380757 open "/conversor/.git/objects/e3/c219fb7d91fc892534e0c8ae320d6400cdf49b" flags READ mode 0666
+May 17 14:13:06 10.71.57.0 u109380757 close "/conversor/.git/objects/e3/c219fb7d91fc892534e0c8ae320d6400cdf49b" bytes read 190 written 0
+May 17 14:13:06 10.71.57.0 u109380757 [10.71.57.0|get|0|190|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f65332f6332313966623764393166633839323533346530633861653332306436343030636466343962|]
+May 17 14:13:07 10.71.57.0 u109380757 open "/conversor/.git/objects/e5/4fb43844e6a1abe3cfddd7dd6a0adefc2ba204" flags READ mode 0666
+May 17 14:13:07 10.71.57.0 u109380757 close "/conversor/.git/objects/e5/4fb43844e6a1abe3cfddd7dd6a0adefc2ba204" bytes read 606 written 0
+May 17 14:13:07 10.71.57.0 u109380757 [10.71.57.0|get|0|606|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f65352f3466623433383434653661316162653363666464643764643661306164656663326261323034|]
+May 17 14:13:07 10.71.57.0 u109380757 open "/conversor/.git/objects/e7/b0679ef7f2e260f1addbc0b4ccdc744668b7f2" flags READ mode 0666
+May 17 14:13:07 10.71.57.0 u109380757 close "/conversor/.git/objects/e7/b0679ef7f2e260f1addbc0b4ccdc744668b7f2" bytes read 433 written 0
+May 17 14:13:07 10.71.57.0 u109380757 [10.71.57.0|get|0|433|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f65372f6230363739656637663265323630663161646462633062346363646337343436363862376632|]
+May 17 14:13:08 10.71.57.0 u109380757 open "/conversor/.git/objects/ea/44c8d4a2badd5571e8afb7e955f17770518298" flags READ mode 0666
+May 17 14:13:08 10.71.57.0 u109380757 close "/conversor/.git/objects/ea/44c8d4a2badd5571e8afb7e955f17770518298" bytes read 1001 written 0
+May 17 14:13:08 10.71.57.0 u109380757 [10.71.57.0|get|0|1001|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f65612f3434633864346132626164643535373165386166623765393535663137373730353138323938|]
+May 17 14:13:08 10.71.57.0 u109380757 open "/conversor/.git/objects/ef/b266d055ecf24a0aed6ce86a312a3b7b73c148" flags READ mode 0666
+May 17 14:13:09 10.71.57.0 u109380757 close "/conversor/.git/objects/ef/b266d055ecf24a0aed6ce86a312a3b7b73c148" bytes read 76317 written 0
+May 17 14:13:09 10.71.57.0 u109380757 [10.71.57.0|get|1|76317|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f65662f6232363664303535656366323461306165643663653836613331326133623762373363313438|]
+May 17 14:13:09 10.71.57.0 u109380757 open "/conversor/.git/objects/f4/dbf5c0379b15663630f246074c1914d6279505" flags READ mode 0666
+May 17 14:13:09 10.71.57.0 u109380757 close "/conversor/.git/objects/f4/dbf5c0379b15663630f246074c1914d6279505" bytes read 371 written 0
+May 17 14:13:09 10.71.57.0 u109380757 [10.71.57.0|get|0|371|0|0|0|2f636f6e766572736f722f2e6769742f6f626a656374732f66342f6462663563303337396231353636333633306632343630373463313931346436323739353035|]
+May 17 14:13:11 10.71.57.0 u109380757 open "/conversor/.git/refs/heads/master" flags READ mode 0666
+May 17 14:13:11 10.71.57.0 u109380757 close "/conversor/.git/refs/heads/master" bytes read 41 written 0
+May 17 14:13:11 10.71.57.0 u109380757 [10.71.57.0|get|0|41|0|0|0|2f636f6e766572736f722f2e6769742f726566732f68656164732f6d6173746572|]
+May 17 14:13:12 10.71.57.0 u109380757 open "/conversor/.git/refs/remotes/origin/master" flags READ mode 0666
+May 17 14:13:13 10.71.57.0 u109380757 close "/conversor/.git/refs/remotes/origin/master" bytes read 41 written 0
+May 17 14:13:13 10.71.57.0 u109380757 [10.71.57.0|get|1|41|0|0|0|2f636f6e766572736f722f2e6769742f726566732f72656d6f7465732f6f726967696e2f6d6173746572|]
+May 17 14:13:13 10.71.57.0 u109380757 open "/conversor/.vscode/launch.json" flags READ mode 0666
+May 17 14:13:13 10.71.57.0 u109380757 close "/conversor/.vscode/launch.json" bytes read 502 written 0
+May 17 14:13:13 10.71.57.0 u109380757 [10.71.57.0|get|0|502|0|0|0|2f636f6e766572736f722f2e7673636f64652f6c61756e63682e6a736f6e|]
+May 17 14:13:13 10.71.57.0 u109380757 open "/conversor/css/propio.css" flags READ mode 0666
+May 17 14:13:13 10.71.57.0 u109380757 open "/conversor/css/styles.css" flags READ mode 0666
+May 17 14:13:14 10.71.57.0 u109380757 close "/conversor/css/propio.css" bytes read 217 written 0
+May 17 14:13:14 10.71.57.0 u109380757 [10.71.57.0|get|1|217|0|0|0|2f636f6e766572736f722f6373732f70726f70696f2e637373|]
+May 17 14:13:14 10.71.57.0 u109380757 close "/conversor/css/styles.css" bytes read 187645 written 0
+May 17 14:13:14 10.71.57.0 u109380757 [10.71.57.0|get|1|187645|0|0|0|2f636f6e766572736f722f6373732f7374796c65732e637373|]
+May 17 14:13:14 10.71.57.0 u109380757 open "/conversor/css/estilos_carrousel.css" flags READ mode 0666
+May 17 14:13:14 10.71.57.0 u109380757 open "/conversor/css/conversor.css" flags READ mode 0666
+May 17 14:13:14 10.71.57.0 u109380757 close "/conversor/css/estilos_carrousel.css" bytes read 334 written 0
+May 17 14:13:14 10.71.57.0 u109380757 [10.71.57.0|get|0|334|0|0|0|2f636f6e766572736f722f6373732f657374696c6f735f636172726f7573656c2e637373|]
+May 17 14:13:14 10.71.57.0 u109380757 close "/conversor/css/conversor.css" bytes read 13775 written 0
+May 17 14:13:14 10.71.57.0 u109380757 [10.71.57.0|get|0|13775|0|0|0|2f636f6e766572736f722f6373732f636f6e766572736f722e637373|]
+May 17 14:13:14 10.71.57.0 u109380757 open "/conversor/css/bootstrap.min.css" flags READ mode 0666
+May 17 14:13:14 10.71.57.0 u109380757 close "/conversor/css/bootstrap.min.css" bytes read 160403 written 0
+May 17 14:13:14 10.71.57.0 u109380757 [10.71.57.0|get|0|160403|0|0|0|2f636f6e766572736f722f6373732f626f6f7473747261702e6d696e2e637373|]
+May 17 14:13:14 10.71.57.0 u109380757 open "/conversor/css/jquery/jquery.slim.min.map" flags READ mode 0666
+May 17 14:13:15 10.71.57.0 u109380757 close "/conversor/css/jquery/jquery.slim.min.map" bytes read 108757 written 0
+May 17 14:13:15 10.71.57.0 u109380757 [10.71.57.0|get|1|108757|0|0|0|2f636f6e766572736f722f6373732f6a71756572792f6a71756572792e736c696d2e6d696e2e6d6170|]
+May 17 14:13:15 10.71.57.0 u109380757 open "/conversor/css/jquery/jquery.slim.min.js" flags READ mode 0666
+May 17 14:13:15 10.71.57.0 u109380757 open "/conversor/css/jquery/jquery.slim.js" flags READ mode 0666
+May 17 14:13:15 10.71.57.0 u109380757 close "/conversor/css/jquery/jquery.slim.min.js" bytes read 71037 written 0
+May 17 14:13:15 10.71.57.0 u109380757 [10.71.57.0|get|0|71037|0|0|0|2f636f6e766572736f722f6373732f6a71756572792f6a71756572792e736c696d2e6d696e2e6a73|]
+May 17 14:13:15 10.71.57.0 u109380757 close "/conversor/css/jquery/jquery.slim.js" bytes read 227022 written 0
+May 17 14:13:15 10.71.57.0 u109380757 [10.71.57.0|get|0|227022|0|0|0|2f636f6e766572736f722f6373732f6a71756572792f6a71756572792e736c696d2e6a73|]
+May 17 14:13:15 10.71.57.0 u109380757 open "/conversor/css/jquery/jquery.min.map" flags READ mode 0666
+May 17 14:13:15 10.71.57.0 u109380757 open "/conversor/css/jquery/jquery.js" flags READ mode 0666
+May 17 14:13:15 10.71.57.0 u109380757 close "/conversor/css/jquery/jquery.min.map" bytes read 136397 written 0
+May 17 14:13:15 10.71.57.0 u109380757 [10.71.57.0|get|0|136397|0|0|0|2f636f6e766572736f722f6373732f6a71756572792f6a71756572792e6d696e2e6d6170|]
+May 17 14:13:15 10.71.57.0 u109380757 close "/conversor/css/jquery/jquery.js" bytes read 280364 written 0
+May 17 14:13:15 10.71.57.0 u109380757 [10.71.57.0|get|0|280364|0|0|0|2f636f6e766572736f722f6373732f6a71756572792f6a71756572792e6a73|]
+May 17 14:13:15 10.71.57.0 u109380757 open "/conversor/css/jquery/jquery.min.js" flags READ mode 0666
+May 17 14:13:15 10.71.57.0 u109380757 close "/conversor/css/jquery/jquery.min.js" bytes read 88145 written 0
+May 17 14:13:15 10.71.57.0 u109380757 [10.71.57.0|get|0|88145|0|0|0|2f636f6e766572736f722f6373732f6a71756572792f6a71756572792e6d696e2e6a73|]
+May 17 14:13:16 10.71.57.0 u109380757 open "/conversor/js/scripts.js" flags READ mode 0666
+May 17 14:13:16 10.71.57.0 u109380757 close "/conversor/js/scripts.js" bytes read 2425 written 0
+May 17 14:13:16 10.71.57.0 u109380757 [10.71.57.0|get|0|2425|0|0|0|2f636f6e766572736f722f6a732f736372697074732e6a73|]
+May 17 14:13:16 10.71.57.0 u109380757 open "/conversor/js/razas.js" flags READ mode 0666
+May 17 14:13:16 10.71.57.0 u109380757 open "/conversor/js/razapj.js" flags READ mode 0666
+May 17 14:13:16 10.71.57.0 u109380757 close "/conversor/js/razas.js" bytes read 21971 written 0
+May 17 14:13:16 10.71.57.0 u109380757 [10.71.57.0|get|0|21971|0|0|0|2f636f6e766572736f722f6a732f72617a61732e6a73|]
+May 17 14:13:16 10.71.57.0 u109380757 close "/conversor/js/razapj.js" bytes read 8375 written 0
+May 17 14:13:16 10.71.57.0 u109380757 [10.71.57.0|get|0|8375|0|0|0|2f636f6e766572736f722f6a732f72617a61706a2e6a73|]
+May 17 14:13:16 10.71.57.0 u109380757 open "/conversor/js/puntos_caracteristica.js" flags READ mode 0666
+May 17 14:13:16 10.71.57.0 u109380757 open "/conversor/js/nueva_habilidad.js" flags READ mode 0666
+May 17 14:13:16 10.71.57.0 u109380757 close "/conversor/js/puntos_caracteristica.js" bytes read 126337 written 0
+May 17 14:13:16 10.71.57.0 u109380757 [10.71.57.0|get|0|126337|0|0|0|2f636f6e766572736f722f6a732f70756e746f735f63617261637465726973746963612e6a73|]
+May 17 14:13:16 10.71.57.0 u109380757 close "/conversor/js/nueva_habilidad.js" bytes read 5462 written 0
+May 17 14:13:16 10.71.57.0 u109380757 [10.71.57.0|get|0|5462|0|0|0|2f636f6e766572736f722f6a732f6e756576615f686162696c696461642e6a73|]
+May 17 14:13:16 10.71.57.0 u109380757 open "/conversor/js/new_hab.js" flags READ mode 0666
+May 17 14:13:16 10.71.57.0 u109380757 open "/conversor/js/modificadores_atributo.js" flags READ mode 0666
+May 17 14:13:17 10.71.57.0 u109380757 close "/conversor/js/new_hab.js" bytes read 6918 written 0
+May 17 14:13:17 10.71.57.0 u109380757 [10.71.57.0|get|1|6918|0|0|0|2f636f6e766572736f722f6a732f6e65775f6861622e6a73|]
+May 17 14:13:17 10.71.57.0 u109380757 close "/conversor/js/modificadores_atributo.js" bytes read 15404 written 0
+May 17 14:13:17 10.71.57.0 u109380757 [10.71.57.0|get|1|15404|0|0|0|2f636f6e766572736f722f6a732f6d6f646966696361646f7265735f617472696275746f2e6a73|]
+May 17 14:13:17 10.71.57.0 u109380757 open "/conversor/js/jquery.js" flags READ mode 0666
+May 17 14:13:17 10.71.57.0 u109380757 open "/conversor/js/dotes.js" flags READ mode 0666
+May 17 14:13:17 10.71.57.0 u109380757 close "/conversor/js/jquery.js" bytes read 287631 written 0
+May 17 14:13:17 10.71.57.0 u109380757 [10.71.57.0|get|0|287631|0|0|0|2f636f6e766572736f722f6a732f6a71756572792e6a73|]
+May 17 14:13:17 10.71.57.0 u109380757 close "/conversor/js/dotes.js" bytes read 70052 written 0
+May 17 14:13:17 10.71.57.0 u109380757 [10.71.57.0|get|0|70052|0|0|0|2f636f6e766572736f722f6a732f646f7465732e6a73|]
+May 17 14:13:17 10.71.57.0 u109380757 open "/conversor/js/conversor.js" flags READ mode 0666
+May 17 14:13:17 10.71.57.0 u109380757 open "/conversor/js/clases.js" flags READ mode 0666
+May 17 14:13:17 10.71.57.0 u109380757 close "/conversor/js/conversor.js" bytes read 70446 written 0
+May 17 14:13:17 10.71.57.0 u109380757 [10.71.57.0|get|0|70446|0|0|0|2f636f6e766572736f722f6a732f636f6e766572736f722e6a73|]
+May 17 14:13:17 10.71.57.0 u109380757 close "/conversor/js/clases.js" bytes read 3206 written 0
+May 17 14:13:17 10.71.57.0 u109380757 [10.71.57.0|get|0|3206|0|0|0|2f636f6e766572736f722f6a732f636c617365732e6a73|]
+May 17 14:13:17 10.71.57.0 u109380757 open "/conversor/js/caracteristicas_vitales.js" flags READ mode 0666
+May 17 14:13:17 10.71.57.0 u109380757 open "/conversor/js/calculo_habilidades.js" flags READ mode 0666
+May 17 14:13:17 10.71.57.0 u109380757 close "/conversor/js/caracteristicas_vitales.js" bytes read 5734 written 0
+May 17 14:13:17 10.71.57.0 u109380757 [10.71.57.0|get|0|5734|0|0|0|2f636f6e766572736f722f6a732f6361726163746572697374696361735f766974616c65732e6a73|]
+May 17 14:13:17 10.71.57.0 u109380757 close "/conversor/js/calculo_habilidades.js" bytes read 6702 written 0
+May 17 14:13:17 10.71.57.0 u109380757 [10.71.57.0|get|0|6702|0|0|0|2f636f6e766572736f722f6a732f63616c63756c6f5f686162696c6964616465732e6a73|]
+May 17 14:13:18 10.71.57.0 u109380757 open "/conversor/js/calculo_caracteristicas.js" flags READ mode 0666
+May 17 14:13:18 10.71.57.0 u109380757 open "/conversor/js/bootstrap.min.js" flags READ mode 0666
+May 17 14:13:18 10.71.57.0 u109380757 close "/conversor/js/calculo_caracteristicas.js" bytes read 3244 written 0
+May 17 14:13:18 10.71.57.0 u109380757 [10.71.57.0|get|0|3244|0|0|0|2f636f6e766572736f722f6a732f63616c63756c6f5f6361726163746572697374696361732e6a73|]
+May 17 14:13:18 10.71.57.0 u109380757 close "/conversor/js/bootstrap.min.js" bytes read 60174 written 0
+May 17 14:13:18 10.71.57.0 u109380757 [10.71.57.0|get|0|60174|0|0|0|2f636f6e766572736f722f6a732f626f6f7473747261702e6d696e2e6a73|]
+May 17 14:13:18 10.71.57.0 u109380757 open "/conversor/js/bootstrap.bundle.min.js" flags READ mode 0666
+May 17 14:13:18 10.71.57.0 u109380757 open "/conversor/js/alturaypeso.js" flags READ mode 0666
+May 17 14:13:18 10.71.57.0 u109380757 close "/conversor/js/bootstrap.bundle.min.js" bytes read 81084 written 0
+May 17 14:13:18 10.71.57.0 u109380757 [10.71.57.0|get|0|81084|0|0|0|2f636f6e766572736f722f6a732f626f6f7473747261702e62756e646c652e6d696e2e6a73|]
+May 17 14:13:18 10.71.57.0 u109380757 close "/conversor/js/alturaypeso.js" bytes read 2634 written 0
+May 17 14:13:18 10.71.57.0 u109380757 [10.71.57.0|get|0|2634|0|0|0|2f636f6e766572736f722f6a732f616c74757261797065736f2e6a73|]
+May 17 14:13:18 10.71.57.0 u109380757 open "/conversor/js/blindaje.js" flags READ mode 0666
+May 17 14:13:18 10.71.57.0 u109380757 close "/conversor/js/blindaje.js" bytes read 5616 written 0
+May 17 14:13:18 10.71.57.0 u109380757 [10.71.57.0|get|0|5616|0|0|0|2f636f6e766572736f722f6a732f626c696e64616a652e6a73|]
+May 17 14:13:18 10.71.57.0 u109380757 open "/conversor/php/especie.php" flags READ mode 0666
+May 17 14:13:19 10.71.57.0 u109380757 close "/conversor/php/especie.php" bytes read 1779 written 0
+May 17 14:13:19 10.71.57.0 u109380757 [10.71.57.0|get|1|1779|0|0|0|2f636f6e766572736f722f7068702f657370656369652e706870|]
+May 17 14:13:19 10.71.57.0 u109380757 open "/conversor/php/edad_pj.php" flags READ mode 0666
+May 17 14:13:19 10.71.57.0 u109380757 open "/conversor/php/codigo_dados_d6.php" flags READ mode 0666
+May 17 14:13:19 10.71.57.0 u109380757 close "/conversor/php/edad_pj.php" bytes read 485 written 0
+May 17 14:13:19 10.71.57.0 u109380757 [10.71.57.0|get|0|485|0|0|0|2f636f6e766572736f722f7068702f656461645f706a2e706870|]
+May 17 14:13:19 10.71.57.0 u109380757 close "/conversor/php/codigo_dados_d6.php" bytes read 2809 written 0
+May 17 14:13:19 10.71.57.0 u109380757 [10.71.57.0|get|0|2809|0|0|0|2f636f6e766572736f722f7068702f636f6469676f5f6461646f735f64362e706870|]
+May 17 14:13:19 10.71.57.0 u109380757 open "/conversor/php/clasepj.php" flags READ mode 0666
+May 17 14:13:19 10.71.57.0 u109380757 open "/conversor/php/clase.php" flags READ mode 0666
+May 17 14:13:19 10.71.57.0 u109380757 close "/conversor/php/clasepj.php" bytes read 582 written 0
+May 17 14:13:19 10.71.57.0 u109380757 [10.71.57.0|get|0|582|0|0|0|2f636f6e766572736f722f7068702f636c617365706a2e706870|]
+May 17 14:13:19 10.71.57.0 u109380757 close "/conversor/php/clase.php" bytes read 745 written 0
+May 17 14:13:19 10.71.57.0 u109380757 [10.71.57.0|get|0|745|0|0|0|2f636f6e766572736f722f7068702f636c6173652e706870|]
+May 17 14:13:19 10.71.57.0 u109380757 open "/conversor/php/blindaje.php" flags READ mode 0666
+May 17 14:13:19 10.71.57.0 u109380757 open "/conversor/php/altura_pj.php" flags READ mode 0666
+May 17 14:13:19 10.71.57.0 u109380757 close "/conversor/php/blindaje.php" bytes read 1733 written 0
+May 17 14:13:19 10.71.57.0 u109380757 [10.71.57.0|get|0|1733|0|0|0|2f636f6e766572736f722f7068702f626c696e64616a652e706870|]
+May 17 14:13:19 10.71.57.0 u109380757 close "/conversor/php/altura_pj.php" bytes read 336 written 0
+May 17 14:13:19 10.71.57.0 u109380757 [10.71.57.0|get|0|336|0|0|0|2f636f6e766572736f722f7068702f616c747572615f706a2e706870|]
+May 17 14:13:20 10.71.57.0 u109380757 open "/conversor/php/bbdd_conextion.php" flags READ mode 0666
+May 17 14:13:20 10.71.57.0 u109380757 open "/conversor/assets/docs/Jose Fernando Ceballos Castillo_infografia.pdf" flags READ mode 0666
+May 17 14:13:20 10.71.57.0 u109380757 close "/conversor/php/bbdd_conextion.php" bytes read 107 written 0
+May 17 14:13:20 10.71.57.0 u109380757 [10.71.57.0|get|0|107|0|0|0|2f636f6e766572736f722f7068702f626264645f636f6e657874696f6e2e706870|]
+May 17 14:13:20 10.71.57.0 u109380757 close "/conversor/assets/docs/Jose Fernando Ceballos Castillo_infografia.pdf" bytes read 948981 written 0
+May 17 14:13:20 10.71.57.0 u109380757 [10.71.57.0|get|0|948981|0|0|0|2f636f6e766572736f722f6173736574732f646f63732f4a6f7365204665726e616e646f20436562616c6c6f732043617374696c6c6f5f696e666f6772616669612e706466|]
+May 17 14:13:20 10.71.57.0 u109380757 open "/conversor/assets/docs/Jose Fernando Ceballos Castillo_dise\303\261o.pdf" flags READ mode 0666
+May 17 14:13:20 10.71.57.0 u109380757 close "/conversor/assets/docs/Jose Fernando Ceballos Castillo_dise\303\261o.pdf" bytes read 626389 written 0
+May 17 14:13:20 10.71.57.0 u109380757 [10.71.57.0|get|0|626389|0|0|0|2f636f6e766572736f722f6173736574732f646f63732f4a6f7365204665726e616e646f20436562616c6c6f732043617374696c6c6f5f64697365c3b16f2e706466|]
+May 17 14:13:20 10.71.57.0 u109380757 open "/conversor/assets/img/foto.jpg" flags READ mode 0666
+May 17 14:13:20 10.71.57.0 u109380757 close "/conversor/assets/img/foto.jpg" bytes read 33426 written 0
+May 17 14:13:20 10.71.57.0 u109380757 [10.71.57.0|get|0|33426|0|0|0|2f636f6e766572736f722f6173736574732f696d672f666f746f2e6a7067|]
+May 17 14:13:21 10.71.57.0 u109380757 open "/conversor/assets/img/favicon.ico" flags READ mode 0666
+May 17 14:13:21 10.71.57.0 u109380757 open "/conversor/assets/img/english.png" flags READ mode 0666
+May 17 14:13:21 10.71.57.0 u109380757 close "/conversor/assets/img/favicon.ico" bytes read 1150 written 0
+May 17 14:13:21 10.71.57.0 u109380757 [10.71.57.0|get|0|1150|0|0|0|2f636f6e766572736f722f6173736574732f696d672f66617669636f6e2e69636f|]
+May 17 14:13:21 10.71.57.0 u109380757 close "/conversor/assets/img/english.png" bytes read 22837 written 0
+May 17 14:13:21 10.71.57.0 u109380757 [10.71.57.0|get|0|22837|0|0|0|2f636f6e766572736f722f6173736574732f696d672f656e676c6973682e706e67|]
+May 17 14:13:21 10.71.57.0 u109380757 open "/conversor/assets/img/castellano.png" flags READ mode 0666
+May 17 14:13:21 10.71.57.0 u109380757 open "/conversor/assets/img/avatar.png" flags READ mode 0666
+May 17 14:13:21 10.71.57.0 u109380757 close "/conversor/assets/img/castellano.png" bytes read 13158 written 0
+May 17 14:13:21 10.71.57.0 u109380757 [10.71.57.0|get|0|13158|0|0|0|2f636f6e766572736f722f6173736574732f696d672f63617374656c6c616e6f2e706e67|]
+May 17 14:13:21 10.71.57.0 u109380757 close "/conversor/assets/img/avatar.png" bytes read 41683 written 0
+May 17 14:13:21 10.71.57.0 u109380757 [10.71.57.0|get|0|41683|0|0|0|2f636f6e766572736f722f6173736574732f696d672f6176617461722e706e67|]
+May 17 14:13:21 10.71.57.0 u109380757 open "/conversor/assets/img/avataaars.svg" flags READ mode 0666
+May 17 14:13:21 10.71.57.0 u109380757 close "/conversor/assets/img/avataaars.svg" bytes read 12807 written 0
+May 17 14:13:21 10.71.57.0 u109380757 [10.71.57.0|get|0|12807|0|0|0|2f636f6e766572736f722f6173736574732f696d672f6176617461616172732e737667|]
+May 17 14:13:21 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/vader.png" flags READ mode 0666
+May 17 14:13:22 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/vader.png" bytes read 1200 written 0
+May 17 14:13:22 10.71.57.0 u109380757 [10.71.57.0|get|1|1200|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f76616465722e706e67|]
+May 17 14:13:22 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/star_wars_ico.png" flags READ mode 0666
+May 17 14:13:22 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/stars_unsplash.jpg" flags READ mode 0666
+May 17 14:13:22 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/star_wars_ico.png" bytes read 7407 written 0
+May 17 14:13:22 10.71.57.0 u109380757 [10.71.57.0|get|0|7407|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f737461725f776172735f69636f2e706e67|]
+May 17 14:13:22 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/stars_unsplash.jpg" bytes read 757522 written 0
+May 17 14:13:22 10.71.57.0 u109380757 [10.71.57.0|get|0|757522|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f73746172735f756e73706c6173682e6a7067|]
+May 17 14:13:22 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/simbolo_no_entrenada.png" flags READ mode 0666
+May 17 14:13:22 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/simbolo_ajena.png" flags READ mode 0666
+May 17 14:13:22 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/simbolo_no_entrenada.png" bytes read 644 written 0
+May 17 14:13:22 10.71.57.0 u109380757 [10.71.57.0|get|0|644|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f73696d626f6c6f5f6e6f5f656e7472656e6164612e706e67|]
+May 17 14:13:22 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/simbolo_ajena.png" bytes read 577 written 0
+May 17 14:13:22 10.71.57.0 u109380757 [10.71.57.0|get|0|577|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f73696d626f6c6f5f616a656e612e706e67|]
+May 17 14:13:22 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/nueva_entrada.png" flags READ mode 0666
+May 17 14:13:22 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/jedi_guardian.jpg" flags READ mode 0666
+May 17 14:13:22 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/nueva_entrada.png" bytes read 1358 written 0
+May 17 14:13:22 10.71.57.0 u109380757 [10.71.57.0|get|0|1358|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f6e756576615f656e74726164612e706e67|]
+May 17 14:13:22 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/jedi_guardian.jpg" bytes read 73068 written 0
+May 17 14:13:22 10.71.57.0 u109380757 [10.71.57.0|get|0|73068|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f6a6564695f677561726469616e2e6a7067|]
+May 17 14:13:23 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/gnk.png" flags READ mode 0666
+May 17 14:13:23 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/fondo_conversor.jpg" flags READ mode 0666
+May 17 14:13:23 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/gnk.png" bytes read 829 written 0
+May 17 14:13:23 10.71.57.0 u109380757 [10.71.57.0|get|0|829|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f676e6b2e706e67|]
+May 17 14:13:23 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/fondo_conversor.jpg" bytes read 940140 written 0
+May 17 14:13:23 10.71.57.0 u109380757 [10.71.57.0|get|0|940140|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f666f6e646f5f636f6e766572736f722e6a7067|]
+May 17 14:13:23 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/flecha_abajo.png" flags READ mode 0666
+May 17 14:13:23 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/d20.png" flags READ mode 0666
+May 17 14:13:23 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/flecha_abajo.png" bytes read 1036 written 0
+May 17 14:13:23 10.71.57.0 u109380757 [10.71.57.0|get|0|1036|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f666c656368615f6162616a6f2e706e67|]
+May 17 14:13:23 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/d20.png" bytes read 16454 written 0
+May 17 14:13:23 10.71.57.0 u109380757 [10.71.57.0|get|0|16454|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f6432302e706e67|]
+May 17 14:13:23 10.71.57.0 u109380757 open "/conversor/assets/img/conversor/d6.png" flags READ mode 0666
+May 17 14:13:23 10.71.57.0 u109380757 close "/conversor/assets/img/conversor/d6.png" bytes read 5953 written 0
+May 17 14:13:23 10.71.57.0 u109380757 [10.71.57.0|get|0|5953|0|0|0|2f636f6e766572736f722f6173736574732f696d672f636f6e766572736f722f64362e706e67|]
+May 17 14:13:23 10.71.57.0 u109380757 open "/conversor/assets/img/ejemplo/abuelita.jpg" flags READ mode 0666
+May 17 14:13:24 10.71.57.0 u109380757 close "/conversor/assets/img/ejemplo/abuelita.jpg" bytes read 132587 written 0
+May 17 14:13:24 10.71.57.0 u109380757 [10.71.57.0|get|1|132587|0|0|0|2f636f6e766572736f722f6173736574732f696d672f656a656d706c6f2f616275656c6974612e6a7067|]
+May 17 14:13:24 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/sol_jazmin.png" flags READ mode 0666
+May 17 14:13:24 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/sol_jazmin.png" bytes read 105011 written 0
+May 17 14:13:24 10.71.57.0 u109380757 [10.71.57.0|get|0|105011|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f736f6c5f6a617a6d696e2e706e67|]
+May 17 14:13:24 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/recepci\303\263n.jpg" flags READ mode 0666
+May 17 14:13:24 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/LPDC.jpg" flags READ mode 0666
+May 17 14:13:24 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/recepci\303\263n.jpg" bytes read 555394 written 0
+May 17 14:13:24 10.71.57.0 u109380757 [10.71.57.0|get|0|555394|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f72656365706369c3b36e2e6a7067|]
+May 17 14:13:24 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/la_barrosa.png" flags READ mode 0666
+May 17 14:13:24 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/LPDC.jpg" bytes read 6169683 written 0
+May 17 14:13:24 10.71.57.0 u109380757 [10.71.57.0|get|0|6169683|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f4c5044432e6a7067|]
+May 17 14:13:24 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/la_barrosa.png" bytes read 110479 written 0
+May 17 14:13:24 10.71.57.0 u109380757 [10.71.57.0|get|0|110479|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f6c615f626172726f73612e706e67|]
+May 17 14:13:25 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/en-cartel.png" flags READ mode 0666
+May 17 14:13:25 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/el_toison_de_oro_jarra.jpg" flags READ mode 0666
+May 17 14:13:25 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/en-cartel.png" bytes read 169456 written 0
+May 17 14:13:25 10.71.57.0 u109380757 [10.71.57.0|get|0|169456|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f656e2d63617274656c2e706e67|]
+May 17 14:13:25 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/el_toison_de_oro_jarra.jpg" bytes read 5593003 written 0
+May 17 14:13:25 10.71.57.0 u109380757 [10.71.57.0|get|0|5593003|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f656c5f746f69736f6e5f64655f6f726f5f6a617272612e6a7067|]
+May 17 14:13:25 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/el_toison_de_oro.jpg" flags READ mode 0666
+May 17 14:13:25 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/coffe logo_vintage.jpg" flags READ mode 0666
+May 17 14:13:25 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/el_toison_de_oro.jpg" bytes read 2529591 written 0
+May 17 14:13:25 10.71.57.0 u109380757 [10.71.57.0|get|0|2529591|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f656c5f746f69736f6e5f64655f6f726f2e6a7067|]
+May 17 14:13:25 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/coffe logo_vintage.jpg" bytes read 324450 written 0
+May 17 14:13:25 10.71.57.0 u109380757 [10.71.57.0|get|0|324450|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f636f666665206c6f676f5f76696e746167652e6a7067|]
+May 17 14:13:25 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/coffe logo_vaso.jpg" flags READ mode 0666
+May 17 14:13:25 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/chicken_ranch.png" flags READ mode 0666
+May 17 14:13:25 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/chicken_ranch.png" bytes read 177311 written 0
+May 17 14:13:25 10.71.57.0 u109380757 [10.71.57.0|get|0|177311|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f636869636b656e5f72616e63682e706e67|]
+May 17 14:13:25 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/coffe logo_vaso.jpg" bytes read 298433 written 0
+May 17 14:13:25 10.71.57.0 u109380757 [10.71.57.0|get|0|298433|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f636f666665206c6f676f5f7661736f2e6a7067|]
+May 17 14:13:26 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/chalet_jardin.jpg" flags READ mode 0666
+May 17 14:13:26 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/Centro_niemeyer.png" flags READ mode 0666
+May 17 14:13:26 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/Centro_niemeyer.png" bytes read 129114 written 0
+May 17 14:13:26 10.71.57.0 u109380757 [10.71.57.0|get|0|129114|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f43656e74726f5f6e69656d657965722e706e67|]
+May 17 14:13:26 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/chalet_jardin.jpg" bytes read 336719 written 0
+May 17 14:13:26 10.71.57.0 u109380757 [10.71.57.0|get|0|336719|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f6368616c65745f6a617264696e2e6a7067|]
+May 17 14:13:26 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/carta_bar_jarra.png" flags READ mode 0666
+May 17 14:13:26 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/cartel_f7.png" flags READ mode 0666
+May 17 14:13:26 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/cartel_f7.png" bytes read 76717 written 0
+May 17 14:13:26 10.71.57.0 u109380757 [10.71.57.0|get|0|76717|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f63617274656c5f66372e706e67|]
+May 17 14:13:26 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/carta_bar_jarra.png" bytes read 1041533 written 0
+May 17 14:13:26 10.71.57.0 u109380757 [10.71.57.0|get|0|1041533|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f63617274615f6261725f6a617272612e706e67|]
+May 17 14:13:26 10.71.57.0 u109380757 open "/conversor/assets/img/portfolio/armario_laura.png" flags READ mode 0666
+May 17 14:13:26 10.71.57.0 u109380757 close "/conversor/assets/img/portfolio/armario_laura.png" bytes read 45983 written 0
+May 17 14:13:26 10.71.57.0 u109380757 [10.71.57.0|get|0|45983|0|0|0|2f636f6e766572736f722f6173736574732f696d672f706f7274666f6c696f2f61726d6172696f5f6c617572612e706e67|]
+May 17 14:13:26 10.71.57.0 u109380757 open "/conversor/assets/mail/jqBootstrapValidation.js" flags READ mode 0666
+May 17 14:13:27 10.71.57.0 u109380757 close "/conversor/assets/mail/jqBootstrapValidation.js" bytes read 36180 written 0
+May 17 14:13:27 10.71.57.0 u109380757 [10.71.57.0|get|1|36180|0|0|0|2f636f6e766572736f722f6173736574732f6d61696c2f6a71426f6f74737472617056616c69646174696f6e2e6a73|]
+May 17 14:13:27 10.71.57.0 u109380757 open "/conversor/assets/mail/contact_me.php" flags READ mode 0666
+May 17 14:13:27 10.71.57.0 u109380757 open "/conversor/assets/mail/contact_me.js" flags READ mode 0666
+May 17 14:13:27 10.71.57.0 u109380757 close "/conversor/assets/mail/contact_me.php" bytes read 1168 written 0
+May 17 14:13:27 10.71.57.0 u109380757 [10.71.57.0|get|0|1168|0|0|0|2f636f6e766572736f722f6173736574732f6d61696c2f636f6e746163745f6d652e706870|]
+May 17 14:13:27 10.71.57.0 u109380757 close "/conversor/assets/mail/contact_me.js" bytes read 3670 written 0
+May 17 14:13:27 10.71.57.0 u109380757 [10.71.57.0|get|0|3670|0|0|0|2f636f6e766572736f722f6173736574732f6d61696c2f636f6e746163745f6d652e6a73|]
+May 17 14:13:27 10.71.57.0 u109380757 open "/css/propio.css" flags READ mode 0666
+May 17 14:13:27 10.71.57.0 u109380757 open "/css/styles.css" flags READ mode 0666
+May 17 14:13:27 10.71.57.0 u109380757 close "/css/propio.css" bytes read 217 written 0
+May 17 14:13:27 10.71.57.0 u109380757 [10.71.57.0|get|0|217|0|0|0|2f6373732f70726f70696f2e637373|]
+May 17 14:13:27 10.71.57.0 u109380757 close "/css/styles.css" bytes read 187645 written 0
+May 17 14:13:27 10.71.57.0 u109380757 [10.71.57.0|get|0|187645|0|0|0|2f6373732f7374796c65732e637373|]
+May 17 14:13:27 10.71.57.0 u109380757 open "/css/estilos_carrousel.css" flags READ mode 0666
+May 17 14:13:27 10.71.57.0 u109380757 open "/css/conversor.css" flags READ mode 0666
+May 17 14:13:28 10.71.57.0 u109380757 close "/css/estilos_carrousel.css" bytes read 334 written 0
+May 17 14:13:28 10.71.57.0 u109380757 [10.71.57.0|get|1|334|0|0|0|2f6373732f657374696c6f735f636172726f7573656c2e637373|]
+May 17 14:13:28 10.71.57.0 u109380757 close "/css/conversor.css" bytes read 3439 written 0
+May 17 14:13:28 10.71.57.0 u109380757 [10.71.57.0|get|1|3439|0|0|0|2f6373732f636f6e766572736f722e637373|]
+May 17 14:13:28 10.71.57.0 u109380757 open "/css/bootstrap.min.css" flags READ mode 0666
+May 17 14:13:28 10.71.57.0 u109380757 open "/css/jquery/jquery.slim.min.map" flags READ mode 0666
+May 17 14:13:28 10.71.57.0 u109380757 close "/css/bootstrap.min.css" bytes read 160403 written 0
+May 17 14:13:28 10.71.57.0 u109380757 [10.71.57.0|get|0|160403|0|0|0|2f6373732f626f6f7473747261702e6d696e2e637373|]
+May 17 14:13:28 10.71.57.0 u109380757 close "/css/jquery/jquery.slim.min.map" bytes read 108757 written 0
+May 17 14:13:28 10.71.57.0 u109380757 [10.71.57.0|get|0|108757|0|0|0|2f6373732f6a71756572792f6a71756572792e736c696d2e6d696e2e6d6170|]
+May 17 14:13:28 10.71.57.0 u109380757 open "/css/jquery/jquery.slim.min.js" flags READ mode 0666
+May 17 14:13:28 10.71.57.0 u109380757 open "/css/jquery/jquery.slim.js" flags READ mode 0666
+May 17 14:13:28 10.71.57.0 u109380757 close "/css/jquery/jquery.slim.min.js" bytes read 71037 written 0
+May 17 14:13:28 10.71.57.0 u109380757 [10.71.57.0|get|0|71037|0|0|0|2f6373732f6a71756572792f6a71756572792e736c696d2e6d696e2e6a73|]
+May 17 14:13:28 10.71.57.0 u109380757 close "/css/jquery/jquery.slim.js" bytes read 227022 written 0
+May 17 14:13:28 10.71.57.0 u109380757 [10.71.57.0|get|0|227022|0|0|0|2f6373732f6a71756572792f6a71756572792e736c696d2e6a73|]
+May 17 14:13:29 10.71.57.0 u109380757 open "/css/jquery/jquery.min.map" flags READ mode 0666
+May 17 14:13:29 10.71.57.0 u109380757 open "/css/jquery/jquery.min.js" flags READ mode 0666
+May 17 14:13:29 10.71.57.0 u109380757 close "/css/jquery/jquery.min.map" bytes read 136397 written 0
+May 17 14:13:29 10.71.57.0 u109380757 [10.71.57.0|get|0|136397|0|0|0|2f6373732f6a71756572792f6a71756572792e6d696e2e6d6170|]
+May 17 14:13:29 10.71.57.0 u109380757 close "/css/jquery/jquery.min.js" bytes read 88145 written 0
+May 17 14:13:29 10.71.57.0 u109380757 [10.71.57.0|get|0|88145|0|0|0|2f6373732f6a71756572792f6a71756572792e6d696e2e6a73|]
+May 17 14:13:29 10.71.57.0 u109380757 open "/css/jquery/jquery.js" flags READ mode 0666
+May 17 14:13:29 10.71.57.0 u109380757 close "/css/jquery/jquery.js" bytes read 280364 written 0
+May 17 14:13:29 10.71.57.0 u109380757 [10.71.57.0|get|0|280364|0|0|0|2f6373732f6a71756572792f6a71756572792e6a73|]
+May 17 14:13:29 10.71.57.0 u109380757 open "/ejemplosweb/css/estilos2.css" flags READ mode 0666
+May 17 14:13:29 10.71.57.0 u109380757 close "/ejemplosweb/css/estilos2.css" bytes read 416 written 0
+May 17 14:13:29 10.71.57.0 u109380757 [10.71.57.0|get|0|416|0|0|0|2f656a656d706c6f737765622f6373732f657374696c6f73322e637373|]
+May 17 14:13:29 10.71.57.0 u109380757 open "/ejemplosweb/andrei/index.html" flags READ mode 0666
+May 17 14:13:30 10.71.57.0 u109380757 close "/ejemplosweb/andrei/index.html" bytes read 13816 written 0
+May 17 14:13:30 10.71.57.0 u109380757 [10.71.57.0|get|1|13816|0|0|0|2f656a656d706c6f737765622f616e647265692f696e6465782e68746d6c|]
+May 17 14:13:30 10.71.57.0 u109380757 open "/ejemplosweb/andrei/css/main.css" flags READ mode 0666
+May 17 14:13:30 10.71.57.0 u109380757 close "/ejemplosweb/andrei/css/main.css" bytes read 5639 written 0
+May 17 14:13:30 10.71.57.0 u109380757 [10.71.57.0|get|0|5639|0|0|0|2f656a656d706c6f737765622f616e647265692f6373732f6d61696e2e637373|]
+May 17 14:13:30 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/trampolin1.jpg" flags READ mode 0666
+May 17 14:13:30 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/toro.jpg" flags READ mode 0666
+May 17 14:13:30 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/trampolin1.jpg" bytes read 13796 written 0
+May 17 14:13:30 10.71.57.0 u109380757 [10.71.57.0|get|0|13796|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f7472616d706f6c696e312e6a7067|]
+May 17 14:13:30 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/toro.jpg" bytes read 318337 written 0
+May 17 14:13:30 10.71.57.0 u109380757 [10.71.57.0|get|0|318337|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f746f726f2e6a7067|]
+May 17 14:13:30 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/soldador.jpg" flags READ mode 0666
+May 17 14:13:30 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/orla_chico1.png" flags READ mode 0666
+May 17 14:13:30 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/soldador.jpg" bytes read 104023 written 0
+May 17 14:13:30 10.71.57.0 u109380757 [10.71.57.0|get|0|104023|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f736f6c6461646f722e6a7067|]
+May 17 14:13:31 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/orla_chico1.png" bytes read 10001 written 0
+May 17 14:13:31 10.71.57.0 u109380757 [10.71.57.0|get|1|10001|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f6f726c615f636869636f312e706e67|]
+May 17 14:13:31 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/orla_chica1.png" flags READ mode 0666
+May 17 14:13:31 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/orla.png" flags READ mode 0666
+May 17 14:13:31 10.71.57.0 u109380757 sent status No such file
+May 17 14:13:31 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/orla_chica1.png" bytes read 10719 written 0
+May 17 14:13:31 10.71.57.0 u109380757 [10.71.57.0|get|0|10719|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f6f726c615f6368696361312e706e67|]
+May 17 14:13:31 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/orla.png" bytes read 9539 written 0
+May 17 14:13:31 10.71.57.0 u109380757 [10.71.57.0|get|0|9539|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f6f726c612e706e67|]
+May 17 14:13:31 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/logo.png" flags READ mode 0666
+May 17 14:13:31 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/giroscopio1.jpg" flags READ mode 0666
+May 17 14:13:31 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/logo.png" bytes read 98826 written 0
+May 17 14:13:31 10.71.57.0 u109380757 [10.71.57.0|get|0|98826|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f6c6f676f2e706e67|]
+May 17 14:13:31 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/giroscopio1.jpg" bytes read 101077 written 0
+May 17 14:13:31 10.71.57.0 u109380757 [10.71.57.0|get|0|101077|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f6769726f73636f70696f312e6a7067|]
+May 17 14:13:31 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/formas.jpg" flags READ mode 0666
+May 17 14:13:31 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/edificio.jpg" flags READ mode 0666
+May 17 14:13:31 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/formas.jpg" bytes read 42180 written 0
+May 17 14:13:31 10.71.57.0 u109380757 [10.71.57.0|get|0|42180|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f666f726d61732e6a7067|]
+May 17 14:13:31 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/edificio.jpg" bytes read 120478 written 0
+May 17 14:13:31 10.71.57.0 u109380757 [10.71.57.0|get|0|120478|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f656469666963696f2e6a7067|]
+May 17 14:13:31 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/carrousel.png" flags READ mode 0666
+May 17 14:13:32 10.71.57.0 u109380757 open "/ejemplosweb/andrei/img/background.jpg" flags READ mode 0666
+May 17 14:13:32 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/carrousel.png" bytes read 196993 written 0
+May 17 14:13:32 10.71.57.0 u109380757 [10.71.57.0|get|1|196993|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f636172726f7573656c2e706e67|]
+May 17 14:13:32 10.71.57.0 u109380757 close "/ejemplosweb/andrei/img/background.jpg" bytes read 327105 written 0
+May 17 14:13:32 10.71.57.0 u109380757 [10.71.57.0|get|0|327105|0|0|0|2f656a656d706c6f737765622f616e647265692f696d672f6261636b67726f756e642e6a7067|]
+May 17 14:13:32 10.71.57.0 u109380757 open "/ejemplosweb/andrei/js/validacion.js" flags READ mode 0666
+May 17 14:13:32 10.71.57.0 u109380757 open "/ejemplosweb/andrei/js/menu.js" flags READ mode 0666
+May 17 14:13:32 10.71.57.0 u109380757 close "/ejemplosweb/andrei/js/validacion.js" bytes read 2034 written 0
+May 17 14:13:32 10.71.57.0 u109380757 [10.71.57.0|get|0|2034|0|0|0|2f656a656d706c6f737765622f616e647265692f6a732f76616c69646163696f6e2e6a73|]
+May 17 14:13:32 10.71.57.0 u109380757 close "/ejemplosweb/andrei/js/menu.js" bytes read 460 written 0
+May 17 14:13:32 10.71.57.0 u109380757 [10.71.57.0|get|0|460|0|0|0|2f656a656d706c6f737765622f616e647265692f6a732f6d656e752e6a73|]
+May 17 14:13:32 10.71.57.0 u109380757 open "/ejemplosweb/andrei/js/jquery-3.7.1.min.js" flags READ mode 0666
+May 17 14:13:32 10.71.57.0 u109380757 open "/ejemplosweb/andrei/js/cards.js" flags READ mode 0666
+May 17 14:13:32 10.71.57.0 u109380757 close "/ejemplosweb/andrei/js/jquery-3.7.1.min.js" bytes read 87533 written 0
+May 17 14:13:32 10.71.57.0 u109380757 [10.71.57.0|get|0|87533|0|0|0|2f656a656d706c6f737765622f616e647265692f6a732f6a71756572792d332e372e312e6d696e2e6a73|]
+May 17 14:13:32 10.71.57.0 u109380757 close "/ejemplosweb/andrei/js/cards.js" bytes read 200 written 0
+May 17 14:13:32 10.71.57.0 u109380757 [10.71.57.0|get|0|200|0|0|0|2f656a656d706c6f737765622f616e647265692f6a732f63617264732e6a73|]
+May 17 14:13:33 10.71.57.0 u109380757 open "/ejemplosweb/andrei/js/cookies.js" flags READ mode 0666
+May 17 14:13:33 10.71.57.0 u109380757 close "/ejemplosweb/andrei/js/cookies.js" bytes read 610 written 0
+May 17 14:13:33 10.71.57.0 u109380757 [10.71.57.0|get|0|610|0|0|0|2f656a656d706c6f737765622f616e647265692f6a732f636f6f6b6965732e6a73|]
+May 17 14:13:33 10.71.57.0 u109380757 open "/ejemplosweb/andrei/php/enviar.php" flags READ mode 0666
+May 17 14:13:33 10.71.57.0 u109380757 close "/ejemplosweb/andrei/php/enviar.php" bytes read 686 written 0
+May 17 14:13:33 10.71.57.0 u109380757 [10.71.57.0|get|0|686|0|0|0|2f656a656d706c6f737765622f616e647265692f7068702f656e766961722e706870|]
+May 17 14:13:33 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap.rtl.min.css.map" flags READ mode 0666
+May 17 14:13:33 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap.rtl.min.css" flags READ mode 0666
+May 17 14:13:33 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap.rtl.min.css.map" bytes read 587969 written 0
+May 17 14:13:33 10.71.57.0 u109380757 [10.71.57.0|get|0|587969|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:13:33 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap.rtl.css.map" flags READ mode 0666
+May 17 14:13:33 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap.rtl.min.css" bytes read 232798 written 0
+May 17 14:13:33 10.71.57.0 u109380757 [10.71.57.0|get|0|232798|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e72746c2e6d696e2e637373|]
+May 17 14:13:34 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap.rtl.css" flags READ mode 0666
+May 17 14:13:34 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap.rtl.css.map" bytes read 677854 written 0
+May 17 14:13:34 10.71.57.0 u109380757 [10.71.57.0|get|1|677854|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e72746c2e6373732e6d6170|]
+May 17 14:13:34 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap.min.css.map" flags READ mode 0666
+May 17 14:13:34 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap.rtl.css" bytes read 280181 written 0
+May 17 14:13:34 10.71.57.0 u109380757 [10.71.57.0|get|0|280181|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e72746c2e637373|]
+May 17 14:13:34 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap.min.css.map" bytes read 588436 written 0
+May 17 14:13:34 10.71.57.0 u109380757 [10.71.57.0|get|0|588436|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e6d696e2e6373732e6d6170|]
+May 17 14:13:34 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap.min.css" flags READ mode 0666
+May 17 14:13:34 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap.css.map" flags READ mode 0666
+May 17 14:13:34 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap.min.css" bytes read 232691 written 0
+May 17 14:13:34 10.71.57.0 u109380757 [10.71.57.0|get|0|232691|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e6d696e2e637373|]
+May 17 14:13:34 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap.css.map" bytes read 678009 written 0
+May 17 14:13:34 10.71.57.0 u109380757 [10.71.57.0|get|0|678009|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e6373732e6d6170|]
+May 17 14:13:34 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap.css" flags READ mode 0666
+May 17 14:13:35 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.rtl.min.css.map" flags READ mode 0666
+May 17 14:13:35 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap.css" bytes read 280602 written 0
+May 17 14:13:35 10.71.57.0 u109380757 [10.71.57.0|get|1|280602|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702e637373|]
+May 17 14:13:35 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.rtl.min.css.map" bytes read 179035 written 0
+May 17 14:13:35 10.71.57.0 u109380757 [10.71.57.0|get|0|179035|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:13:35 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.rtl.min.css" flags READ mode 0666
+May 17 14:13:35 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.rtl.css.map" flags READ mode 0666
+May 17 14:13:35 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.rtl.min.css" bytes read 84530 written 0
+May 17 14:13:35 10.71.57.0 u109380757 [10.71.57.0|get|0|84530|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e72746c2e6d696e2e637373|]
+May 17 14:13:35 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.rtl.css" flags READ mode 0666
+May 17 14:13:35 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.rtl.css.map" bytes read 265956 written 0
+May 17 14:13:35 10.71.57.0 u109380757 [10.71.57.0|get|0|265956|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e72746c2e6373732e6d6170|]
+May 17 14:13:35 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.min.css.map" flags READ mode 0666
+May 17 14:13:35 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.rtl.css" bytes read 106897 written 0
+May 17 14:13:35 10.71.57.0 u109380757 [10.71.57.0|get|0|106897|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e72746c2e637373|]
+May 17 14:13:35 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.min.css.map" bytes read 179199 written 0
+May 17 14:13:35 10.71.57.0 u109380757 [10.71.57.0|get|0|179199|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e6d696e2e6373732e6d6170|]
+May 17 14:13:35 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.min.css" flags READ mode 0666
+May 17 14:13:35 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.css.map" flags READ mode 0666
+May 17 14:13:36 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.min.css" bytes read 84601 written 0
+May 17 14:13:36 10.71.57.0 u109380757 [10.71.57.0|get|1|84601|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e6d696e2e637373|]
+May 17 14:13:36 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.css.map" bytes read 266015 written 0
+May 17 14:13:36 10.71.57.0 u109380757 [10.71.57.0|get|1|266015|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e6373732e6d6170|]
+May 17 14:13:36 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.css" flags READ mode 0666
+May 17 14:13:36 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.rtl.min.css.map" flags READ mode 0666
+May 17 14:13:36 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-utilities.css" bytes read 107029 written 0
+May 17 14:13:36 10.71.57.0 u109380757 [10.71.57.0|get|0|107029|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7574696c69746965732e637373|]
+May 17 14:13:36 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.rtl.min.css.map" bytes read 63415 written 0
+May 17 14:13:36 10.71.57.0 u109380757 [10.71.57.0|get|0|63415|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:13:36 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.rtl.min.css" flags READ mode 0666
+May 17 14:13:36 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.rtl.css.map" flags READ mode 0666
+May 17 14:13:36 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.rtl.min.css" bytes read 10043 written 0
+May 17 14:13:36 10.71.57.0 u109380757 [10.71.57.0|get|0|10043|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e72746c2e6d696e2e637373|]
+May 17 14:13:36 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.rtl.css.map" bytes read 128561 written 0
+May 17 14:13:36 10.71.57.0 u109380757 [10.71.57.0|get|0|128561|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e72746c2e6373732e6d6170|]
+May 17 14:13:36 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.rtl.css" flags READ mode 0666
+May 17 14:13:36 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.min.css.map" flags READ mode 0666
+May 17 14:13:37 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.rtl.css" bytes read 11880 written 0
+May 17 14:13:37 10.71.57.0 u109380757 [10.71.57.0|get|1|11880|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e72746c2e637373|]
+May 17 14:13:37 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.min.css.map" bytes read 51026 written 0
+May 17 14:13:37 10.71.57.0 u109380757 [10.71.57.0|get|1|51026|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e6d696e2e6373732e6d6170|]
+May 17 14:13:37 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.min.css" flags READ mode 0666
+May 17 14:13:37 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.css.map" flags READ mode 0666
+May 17 14:13:37 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.min.css" bytes read 9971 written 0
+May 17 14:13:37 10.71.57.0 u109380757 [10.71.57.0|get|0|9971|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e6d696e2e637373|]
+May 17 14:13:37 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.css.map" bytes read 128546 written 0
+May 17 14:13:37 10.71.57.0 u109380757 [10.71.57.0|get|0|128546|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e6373732e6d6170|]
+May 17 14:13:37 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.css" flags READ mode 0666
+May 17 14:13:37 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.rtl.min.css.map" flags READ mode 0666
+May 17 14:13:37 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-reboot.css" bytes read 11887 written 0
+May 17 14:13:37 10.71.57.0 u109380757 [10.71.57.0|get|0|11887|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d7265626f6f742e637373|]
+May 17 14:13:37 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.rtl.min.css.map" bytes read 116093 written 0
+May 17 14:13:37 10.71.57.0 u109380757 [10.71.57.0|get|0|116093|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:13:37 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.rtl.min.css" flags READ mode 0666
+May 17 14:13:37 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.rtl.css.map" flags READ mode 0666
+May 17 14:13:37 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.rtl.min.css" bytes read 51901 written 0
+May 17 14:13:37 10.71.57.0 u109380757 [10.71.57.0|get|0|51901|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e72746c2e6d696e2e637373|]
+May 17 14:13:38 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.rtl.css.map" bytes read 202773 written 0
+May 17 14:13:38 10.71.57.0 u109380757 [10.71.57.0|get|1|202773|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e72746c2e6373732e6d6170|]
+May 17 14:13:38 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.rtl.css" flags READ mode 0666
+May 17 14:13:38 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.min.css.map" flags READ mode 0666
+May 17 14:13:38 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.rtl.css" bytes read 70434 written 0
+May 17 14:13:38 10.71.57.0 u109380757 [10.71.57.0|get|0|70434|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e72746c2e637373|]
+May 17 14:13:38 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.min.css.map" bytes read 116016 written 0
+May 17 14:13:38 10.71.57.0 u109380757 [10.71.57.0|get|0|116016|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e6d696e2e6373732e6d6170|]
+May 17 14:13:38 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.min.css" flags READ mode 0666
+May 17 14:13:38 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.css.map" flags READ mode 0666
+May 17 14:13:38 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.min.css" bytes read 51826 written 0
+May 17 14:13:38 10.71.57.0 u109380757 [10.71.57.0|get|0|51826|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e6d696e2e637373|]
+May 17 14:13:38 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.css.map" bytes read 202769 written 0
+May 17 14:13:38 10.71.57.0 u109380757 [10.71.57.0|get|0|202769|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e6373732e6d6170|]
+May 17 14:13:38 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.css" flags READ mode 0666
+May 17 14:13:38 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/css/bootstrap-grid.css" bytes read 70360 written 0
+May 17 14:13:38 10.71.57.0 u109380757 [10.71.57.0|get|0|70360|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6373732f626f6f7473747261702d677269642e637373|]
+May 17 14:13:38 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.min.js.map" flags READ mode 0666
+May 17 14:13:39 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.min.js.map" bytes read 217399 written 0
+May 17 14:13:39 10.71.57.0 u109380757 [10.71.57.0|get|1|217399|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e6d696e2e6a732e6d6170|]
+May 17 14:13:39 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.min.js" flags READ mode 0666
+May 17 14:13:39 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.js.map" flags READ mode 0666
+May 17 14:13:39 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.min.js" bytes read 60505 written 0
+May 17 14:13:39 10.71.57.0 u109380757 [10.71.57.0|get|0|60505|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e6d696e2e6a73|]
+May 17 14:13:39 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.js" flags READ mode 0666
+May 17 14:13:39 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.js.map" bytes read 305954 written 0
+May 17 14:13:39 10.71.57.0 u109380757 [10.71.57.0|get|0|305954|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e6a732e6d6170|]
+May 17 14:13:39 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.esm.min.js.map" flags READ mode 0666
+May 17 14:13:39 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.esm.min.js.map" bytes read 221670 written 0
+May 17 14:13:39 10.71.57.0 u109380757 [10.71.57.0|get|0|221670|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e65736d2e6d696e2e6a732e6d6170|]
+May 17 14:13:39 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.js" bytes read 145349 written 0
+May 17 14:13:39 10.71.57.0 u109380757 [10.71.57.0|get|0|145349|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e6a73|]
+May 17 14:13:40 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.esm.min.js" flags READ mode 0666
+May 17 14:13:40 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.esm.js.map" flags READ mode 0666
+May 17 14:13:40 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.esm.min.js" bytes read 74100 written 0
+May 17 14:13:40 10.71.57.0 u109380757 [10.71.57.0|get|0|74100|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e65736d2e6d696e2e6a73|]
+May 17 14:13:40 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.esm.js.map" bytes read 304787 written 0
+May 17 14:13:40 10.71.57.0 u109380757 [10.71.57.0|get|0|304787|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e65736d2e6a732e6d6170|]
+May 17 14:13:40 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.esm.js" flags READ mode 0666
+May 17 14:13:40 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.bundle.min.js.map" flags READ mode 0666
+May 17 14:13:40 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.esm.js" bytes read 135792 written 0
+May 17 14:13:40 10.71.57.0 u109380757 [10.71.57.0|get|0|135792|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e65736d2e6a73|]
+May 17 14:13:40 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.bundle.min.js.map" bytes read 333719 written 0
+May 17 14:13:40 10.71.57.0 u109380757 [10.71.57.0|get|0|333719|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e62756e646c652e6d696e2e6a732e6d6170|]
+May 17 14:13:40 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.bundle.min.js" flags READ mode 0666
+May 17 14:13:40 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.bundle.js.map" flags READ mode 0666
+May 17 14:13:40 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.bundle.min.js" bytes read 80578 written 0
+May 17 14:13:40 10.71.57.0 u109380757 [10.71.57.0|get|0|80578|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e62756e646c652e6d696e2e6a73|]
+May 17 14:13:40 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.bundle.js.map" bytes read 448641 written 0
+May 17 14:13:40 10.71.57.0 u109380757 [10.71.57.0|get|0|448641|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e62756e646c652e6a732e6d6170|]
+May 17 14:13:41 10.71.57.0 u109380757 open "/ejemplosweb/andrei/Bootstrap/js/bootstrap.bundle.js" flags READ mode 0666
+May 17 14:13:41 10.71.57.0 u109380757 open "/ejemplosweb/img/andrei.PNG" flags READ mode 0666
+May 17 14:13:41 10.71.57.0 u109380757 close "/ejemplosweb/andrei/Bootstrap/js/bootstrap.bundle.js" bytes read 207852 written 0
+May 17 14:13:41 10.71.57.0 u109380757 [10.71.57.0|get|0|207852|0|0|0|2f656a656d706c6f737765622f616e647265692f426f6f7473747261702f6a732f626f6f7473747261702e62756e646c652e6a73|]
+May 17 14:13:41 10.71.57.0 u109380757 close "/ejemplosweb/img/andrei.PNG" bytes read 2536440 written 0
+May 17 14:13:41 10.71.57.0 u109380757 [10.71.57.0|get|0|2536440|0|0|0|2f656a656d706c6f737765622f696d672f616e647265692e504e47|]
+May 17 14:13:41 10.71.57.0 u109380757 open "/ejemplosweb/img/maquetaA.PNG" flags READ mode 0666
+May 17 14:13:41 10.71.57.0 u109380757 close "/ejemplosweb/img/maquetaA.PNG" bytes read 725528 written 0
+May 17 14:13:41 10.71.57.0 u109380757 [10.71.57.0|get|0|725528|0|0|0|2f656a656d706c6f737765622f696d672f6d617175657461412e504e47|]
+May 17 14:13:41 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/index.html" flags READ mode 0666
+May 17 14:13:41 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/index.html" bytes read 11559 written 0
+May 17 14:13:41 10.71.57.0 u109380757 [10.71.57.0|get|0|11559|0|0|0|2f656a656d706c6f737765622f6d617175657461412f696e6465782e68746d6c|]
+May 17 14:13:41 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/estilos.css" flags READ mode 0666
+May 17 14:13:42 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/estilos.css" bytes read 2336 written 0
+May 17 14:13:42 10.71.57.0 u109380757 [10.71.57.0|get|1|2336|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f657374696c6f732e637373|]
+May 17 14:13:42 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.rtl.min.css.map" flags READ mode 0666
+May 17 14:13:42 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.rtl.min.css.map" bytes read 588695 written 0
+May 17 14:13:42 10.71.57.0 u109380757 [10.71.57.0|get|0|588695|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:13:42 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.rtl.min.css" flags READ mode 0666
+May 17 14:13:42 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.rtl.css.map" flags READ mode 0666
+May 17 14:13:42 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.rtl.min.css" bytes read 233055 written 0
+May 17 14:13:42 10.71.57.0 u109380757 [10.71.57.0|get|0|233055|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702e72746c2e6d696e2e637373|]
+May 17 14:13:42 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.rtl.css.map" bytes read 678856 written 0
+May 17 14:13:42 10.71.57.0 u109380757 [10.71.57.0|get|0|678856|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702e72746c2e6373732e6d6170|]
+May 17 14:13:42 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.rtl.css" flags READ mode 0666
+May 17 14:13:42 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.min.css.map" flags READ mode 0666
+May 17 14:13:42 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.rtl.css" bytes read 280392 written 0
+May 17 14:13:42 10.71.57.0 u109380757 [10.71.57.0|get|0|280392|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702e72746c2e637373|]
+May 17 14:13:43 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.min.css" flags READ mode 0666
+May 17 14:13:43 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.min.css.map" bytes read 589161 written 0
+May 17 14:13:43 10.71.57.0 u109380757 [10.71.57.0|get|1|589161|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702e6d696e2e6373732e6d6170|]
+May 17 14:13:43 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.min.css" bytes read 232948 written 0
+May 17 14:13:43 10.71.57.0 u109380757 [10.71.57.0|get|0|232948|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702e6d696e2e637373|]
+May 17 14:13:43 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.css.map" flags READ mode 0666
+May 17 14:13:43 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.css" flags READ mode 0666
+May 17 14:13:43 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.css.map" bytes read 679011 written 0
+May 17 14:13:43 10.71.57.0 u109380757 [10.71.57.0|get|0|679011|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702e6373732e6d6170|]
+May 17 14:13:43 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap.css" bytes read 280813 written 0
+May 17 14:13:43 10.71.57.0 u109380757 [10.71.57.0|get|0|280813|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702e637373|]
+May 17 14:13:43 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.rtl.min.css.map" flags READ mode 0666
+May 17 14:13:43 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.rtl.min.css" flags READ mode 0666
+May 17 14:13:43 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.rtl.min.css.map" bytes read 180217 written 0
+May 17 14:13:43 10.71.57.0 u109380757 [10.71.57.0|get|0|180217|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7574696c69746965732e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:13:43 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.rtl.min.css" bytes read 85281 written 0
+May 17 14:13:43 10.71.57.0 u109380757 [10.71.57.0|get|0|85281|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7574696c69746965732e72746c2e6d696e2e637373|]
+May 17 14:13:43 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.rtl.css.map" flags READ mode 0666
+May 17 14:13:43 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.rtl.css" flags READ mode 0666
+May 17 14:13:44 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.rtl.css.map" bytes read 267432 written 0
+May 17 14:13:44 10.71.57.0 u109380757 [10.71.57.0|get|1|267432|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7574696c69746965732e72746c2e6373732e6d6170|]
+May 17 14:13:44 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.rtl.css" bytes read 107691 written 0
+May 17 14:13:44 10.71.57.0 u109380757 [10.71.57.0|get|1|107691|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7574696c69746965732e72746c2e637373|]
+May 17 14:13:44 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.min.css.map" flags READ mode 0666
+May 17 14:13:44 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.min.css" flags READ mode 0666
+May 17 14:13:44 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.min.css.map" bytes read 180381 written 0
+May 17 14:13:44 10.71.57.0 u109380757 [10.71.57.0|get|0|180381|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7574696c69746965732e6d696e2e6373732e6d6170|]
+May 17 14:13:44 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.min.css" bytes read 85352 written 0
+May 17 14:13:44 10.71.57.0 u109380757 [10.71.57.0|get|0|85352|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7574696c69746965732e6d696e2e637373|]
+May 17 14:13:44 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.css.map" flags READ mode 0666
+May 17 14:13:44 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.css" flags READ mode 0666
+May 17 14:13:44 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.css.map" bytes read 267491 written 0
+May 17 14:13:44 10.71.57.0 u109380757 [10.71.57.0|get|0|267491|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7574696c69746965732e6373732e6d6170|]
+May 17 14:13:44 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-utilities.css" bytes read 107823 written 0
+May 17 14:13:44 10.71.57.0 u109380757 [10.71.57.0|get|0|107823|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7574696c69746965732e637373|]
+May 17 14:13:44 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.rtl.min.css.map" flags READ mode 0666
+May 17 14:13:44 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.rtl.min.css" flags READ mode 0666
+May 17 14:13:45 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.rtl.min.css.map" bytes read 63943 written 0
+May 17 14:13:45 10.71.57.0 u109380757 [10.71.57.0|get|1|63943|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7265626f6f742e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:13:45 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.rtl.min.css" bytes read 10198 written 0
+May 17 14:13:45 10.71.57.0 u109380757 [10.71.57.0|get|1|10198|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7265626f6f742e72746c2e6d696e2e637373|]
+May 17 14:13:45 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.rtl.css.map" flags READ mode 0666
+May 17 14:13:45 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.rtl.css" flags READ mode 0666
+May 17 14:13:45 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.rtl.css.map" bytes read 129342 written 0
+May 17 14:13:45 10.71.57.0 u109380757 [10.71.57.0|get|0|129342|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7265626f6f742e72746c2e6373732e6d6170|]
+May 17 14:13:45 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.rtl.css" bytes read 12058 written 0
+May 17 14:13:45 10.71.57.0 u109380757 [10.71.57.0|get|0|12058|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7265626f6f742e72746c2e637373|]
+May 17 14:13:45 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.min.css.map" flags READ mode 0666
+May 17 14:13:45 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.min.css" flags READ mode 0666
+May 17 14:13:45 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.min.css" bytes read 10126 written 0
+May 17 14:13:45 10.71.57.0 u109380757 [10.71.57.0|get|0|10126|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7265626f6f742e6d696e2e637373|]
+May 17 14:13:45 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.min.css.map" bytes read 51369 written 0
+May 17 14:13:45 10.71.57.0 u109380757 [10.71.57.0|get|0|51369|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7265626f6f742e6d696e2e6373732e6d6170|]
+May 17 14:13:45 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.css.map" flags READ mode 0666
+May 17 14:13:45 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.css" flags READ mode 0666
+May 17 14:13:45 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.css" bytes read 12065 written 0
+May 17 14:13:45 10.71.57.0 u109380757 [10.71.57.0|get|0|12065|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7265626f6f742e637373|]
+May 17 14:13:46 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-reboot.css.map" bytes read 129327 written 0
+May 17 14:13:46 10.71.57.0 u109380757 [10.71.57.0|get|1|129327|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d7265626f6f742e6373732e6d6170|]
+May 17 14:13:46 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.rtl.min.css.map" flags READ mode 0666
+May 17 14:13:46 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.rtl.min.css" flags READ mode 0666
+May 17 14:13:46 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.rtl.min.css.map" bytes read 116064 written 0
+May 17 14:13:46 10.71.57.0 u109380757 [10.71.57.0|get|0|116064|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d677269642e72746c2e6d696e2e6373732e6d6170|]
+May 17 14:13:46 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.rtl.min.css" bytes read 51870 written 0
+May 17 14:13:46 10.71.57.0 u109380757 [10.71.57.0|get|0|51870|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d677269642e72746c2e6d696e2e637373|]
+May 17 14:13:46 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.rtl.css.map" flags READ mode 0666
+May 17 14:13:46 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.rtl.css" flags READ mode 0666
+May 17 14:13:46 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.rtl.css" bytes read 70403 written 0
+May 17 14:13:46 10.71.57.0 u109380757 [10.71.57.0|get|0|70403|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d677269642e72746c2e637373|]
+May 17 14:13:46 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.rtl.css.map" bytes read 203182 written 0
+May 17 14:13:46 10.71.57.0 u109380757 [10.71.57.0|get|0|203182|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d677269642e72746c2e6373732e6d6170|]
+May 17 14:13:46 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.min.css.map" flags READ mode 0666
+May 17 14:13:46 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.min.css" flags READ mode 0666
+May 17 14:13:46 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.min.css" bytes read 51795 written 0
+May 17 14:13:46 10.71.57.0 u109380757 [10.71.57.0|get|0|51795|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d677269642e6d696e2e637373|]
+May 17 14:13:47 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.min.css.map" bytes read 115987 written 0
+May 17 14:13:47 10.71.57.0 u109380757 [10.71.57.0|get|0|115987|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d677269642e6d696e2e6373732e6d6170|]
+May 17 14:13:47 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.css.map" flags READ mode 0666
+May 17 14:13:47 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.css" flags READ mode 0666
+May 17 14:13:47 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.css.map" bytes read 203178 written 0
+May 17 14:13:47 10.71.57.0 u109380757 [10.71.57.0|get|0|203178|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d677269642e6373732e6d6170|]
+May 17 14:13:47 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/css/bootstrap-grid.css" bytes read 70329 written 0
+May 17 14:13:47 10.71.57.0 u109380757 [10.71.57.0|get|0|70329|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6373732f626f6f7473747261702d677269642e637373|]
+May 17 14:13:47 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.min.js.map" flags READ mode 0666
+May 17 14:13:47 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.min.js" flags READ mode 0666
+May 17 14:13:47 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.min.js" bytes read 60577 written 0
+May 17 14:13:47 10.71.57.0 u109380757 [10.71.57.0|get|0|60577|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e6d696e2e6a73|]
+May 17 14:13:47 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.min.js.map" bytes read 220350 written 0
+May 17 14:13:47 10.71.57.0 u109380757 [10.71.57.0|get|0|220350|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e6d696e2e6a732e6d6170|]
+May 17 14:13:47 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.js.map" flags READ mode 0666
+May 17 14:13:47 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.js" flags READ mode 0666
+May 17 14:13:48 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.js.map" bytes read 306320 written 0
+May 17 14:13:48 10.71.57.0 u109380757 [10.71.57.0|get|1|306320|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e6a732e6d6170|]
+May 17 14:13:48 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.js" bytes read 145313 written 0
+May 17 14:13:48 10.71.57.0 u109380757 [10.71.57.0|get|1|145313|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e6a73|]
+May 17 14:13:48 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.esm.min.js.map" flags READ mode 0666
+May 17 14:13:48 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.esm.min.js" flags READ mode 0666
+May 17 14:13:48 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.esm.min.js.map" bytes read 222462 written 0
+May 17 14:13:48 10.71.57.0 u109380757 [10.71.57.0|get|0|222462|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e65736d2e6d696e2e6a732e6d6170|]
+May 17 14:13:48 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.esm.min.js" bytes read 74154 written 0
+May 17 14:13:48 10.71.57.0 u109380757 [10.71.57.0|get|0|74154|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e65736d2e6d696e2e6a73|]
+May 17 14:13:48 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.esm.js.map" flags READ mode 0666
+May 17 14:13:48 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.esm.js" flags READ mode 0666
+May 17 14:13:48 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.esm.js" bytes read 135747 written 0
+May 17 14:13:48 10.71.57.0 u109380757 [10.71.57.0|get|0|135747|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e65736d2e6a73|]
+May 17 14:13:48 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.esm.js.map" bytes read 305152 written 0
+May 17 14:13:48 10.71.57.0 u109380757 [10.71.57.0|get|0|305152|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e65736d2e6a732e6d6170|]
+May 17 14:13:49 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.bundle.min.js.map" flags READ mode 0666
+May 17 14:13:49 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.bundle.min.js" flags READ mode 0666
+May 17 14:13:49 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.bundle.min.js" bytes read 80663 written 0
+May 17 14:13:49 10.71.57.0 u109380757 [10.71.57.0|get|0|80663|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e62756e646c652e6d696e2e6a73|]
+May 17 14:13:49 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.bundle.min.js.map" bytes read 331886 written 0
+May 17 14:13:49 10.71.57.0 u109380757 [10.71.57.0|get|1|331886|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e62756e646c652e6d696e2e6a732e6d6170|]
+May 17 14:13:49 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.bundle.js.map" flags READ mode 0666
+May 17 14:13:49 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.bundle.js" flags READ mode 0666
+May 17 14:13:49 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.bundle.js" bytes read 207731 written 0
+May 17 14:13:49 10.71.57.0 u109380757 [10.71.57.0|get|0|207731|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e62756e646c652e6a73|]
+May 17 14:13:49 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/css/bootstrap-5.3.2-dist/js/bootstrap.bundle.js.map" bytes read 444286 written 0
+May 17 14:13:49 10.71.57.0 u109380757 [10.71.57.0|get|0|444286|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6373732f626f6f7473747261702d352e332e322d646973742f6a732f626f6f7473747261702e62756e646c652e6a732e6d6170|]
+May 17 14:13:49 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/img/tren_favicon.png" flags READ mode 0666
+May 17 14:13:49 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/img/tren_bala.jpg" flags READ mode 0666
+May 17 14:13:49 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/img/tren_favicon.png" bytes read 1004 written 0
+May 17 14:13:49 10.71.57.0 u109380757 [10.71.57.0|get|0|1004|0|0|0|2f656a656d706c6f737765622f6d617175657461412f696d672f7472656e5f66617669636f6e2e706e67|]
+May 17 14:13:49 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/img/tren_bala.jpg" bytes read 329753 written 0
+May 17 14:13:49 10.71.57.0 u109380757 [10.71.57.0|get|0|329753|0|0|0|2f656a656d706c6f737765622f6d617175657461412f696d672f7472656e5f62616c612e6a7067|]
+May 17 14:13:50 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/img/tren3.jpg" flags READ mode 0666
+May 17 14:13:50 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/img/tren2.jpg" flags READ mode 0666
+May 17 14:13:50 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/img/tren3.jpg" bytes read 97791 written 0
+May 17 14:13:50 10.71.57.0 u109380757 [10.71.57.0|get|0|97791|0|0|0|2f656a656d706c6f737765622f6d617175657461412f696d672f7472656e332e6a7067|]
+May 17 14:13:50 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/img/tren2.jpg" bytes read 509653 written 0
+May 17 14:13:50 10.71.57.0 u109380757 [10.71.57.0|get|0|509653|0|0|0|2f656a656d706c6f737765622f6d617175657461412f696d672f7472656e322e6a7067|]
+May 17 14:13:50 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/img/tren.svg" flags READ mode 0666
+May 17 14:13:50 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/img/tren1.jpg" flags READ mode 0666
+May 17 14:13:50 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/img/tren.svg" bytes read 12107 written 0
+May 17 14:13:50 10.71.57.0 u109380757 [10.71.57.0|get|0|12107|0|0|0|2f656a656d706c6f737765622f6d617175657461412f696d672f7472656e2e737667|]
+May 17 14:13:50 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/img/tren1.jpg" bytes read 109032 written 0
+May 17 14:13:50 10.71.57.0 u109380757 [10.71.57.0|get|0|109032|0|0|0|2f656a656d706c6f737765622f6d617175657461412f696d672f7472656e312e6a7067|]
+May 17 14:13:50 10.71.57.0 u109380757 open "/ejemplosweb/maquetaA/js/script.js" flags READ mode 0666
+May 17 14:13:50 10.71.57.0 u109380757 open "/js/scripts.js" flags READ mode 0666
+May 17 14:13:51 10.71.57.0 u109380757 close "/ejemplosweb/maquetaA/js/script.js" bytes read 1130 written 0
+May 17 14:13:51 10.71.57.0 u109380757 [10.71.57.0|get|1|1130|0|0|0|2f656a656d706c6f737765622f6d617175657461412f6a732f7363726970742e6a73|]
+May 17 14:13:51 10.71.57.0 u109380757 close "/js/scripts.js" bytes read 2425 written 0
+May 17 14:13:51 10.71.57.0 u109380757 [10.71.57.0|get|1|2425|0|0|0|2f6a732f736372697074732e6a73|]
+May 17 14:13:51 10.71.57.0 u109380757 open "/js/bootstrap.min.js" flags READ mode 0666
+May 17 14:13:51 10.71.57.0 u109380757 open "/js/jquery.js" flags READ mode 0666
+May 17 14:13:51 10.71.57.0 u109380757 close "/js/bootstrap.min.js" bytes read 60174 written 0
+May 17 14:13:51 10.71.57.0 u109380757 [10.71.57.0|get|0|60174|0|0|0|2f6a732f626f6f7473747261702e6d696e2e6a73|]
+May 17 14:13:51 10.71.57.0 u109380757 close "/js/jquery.js" bytes read 287631 written 0
+May 17 14:13:51 10.71.57.0 u109380757 [10.71.57.0|get|0|287631|0|0|0|2f6a732f6a71756572792e6a73|]
+May 17 14:13:51 10.71.57.0 u109380757 open "/js/bootstrap.bundle.min.js" flags READ mode 0666
+May 17 14:13:51 10.71.57.0 u109380757 close "/js/bootstrap.bundle.min.js" bytes read 81084 written 0
+May 17 14:13:51 10.71.57.0 u109380757 [10.71.57.0|get|0|81084|0|0|0|2f6a732f626f6f7473747261702e62756e646c652e6d696e2e6a73|]
+May 17 14:13:51 10.71.57.0 u109380757 open "/logs/access.log.20.1.gz" flags READ mode 0666
+May 17 14:13:51 10.71.57.0 u109380757 close "/logs/access.log.20.1.gz" bytes read 1742 written 0
+May 17 14:13:51 10.71.57.0 u109380757 [10.71.57.0|get|0|1742|0|0|0|2f6c6f67732f6163636573732e6c6f672e32302e312e677a|]
+May 17 14:13:52 10.71.57.0 u109380757 open "/logs/access.log.19.5.gz" flags READ mode 0666
+May 17 14:13:52 10.71.57.0 u109380757 open "/logs/access.log.19.4.gz" flags READ mode 0666
+May 17 14:13:52 10.71.57.0 u109380757 close "/logs/access.log.19.5.gz" bytes read 1316 written 0
+May 17 14:13:52 10.71.57.0 u109380757 [10.71.57.0|get|1|1316|0|0|0|2f6c6f67732f6163636573732e6c6f672e31392e352e677a|]
+May 17 14:13:52 10.71.57.0 u109380757 close "/logs/access.log.19.4.gz" bytes read 1938 written 0
+May 17 14:13:52 10.71.57.0 u109380757 [10.71.57.0|get|0|1938|0|0|0|2f6c6f67732f6163636573732e6c6f672e31392e342e677a|]
+May 17 14:13:52 10.71.57.0 u109380757 open "/logs/access.log.19.2.gz" flags READ mode 0666
+May 17 14:13:52 10.71.57.0 u109380757 open "/logs/access.log.19.1.gz" flags READ mode 0666
+May 17 14:13:52 10.71.57.0 u109380757 close "/logs/access.log.19.2.gz" bytes read 1415 written 0
+May 17 14:13:52 10.71.57.0 u109380757 [10.71.57.0|get|0|1415|0|0|0|2f6c6f67732f6163636573732e6c6f672e31392e322e677a|]
+May 17 14:13:52 10.71.57.0 u109380757 close "/logs/access.log.19.1.gz" bytes read 1294 written 0
+May 17 14:13:52 10.71.57.0 u109380757 [10.71.57.0|get|0|1294|0|0|0|2f6c6f67732f6163636573732e6c6f672e31392e312e677a|]
+May 17 14:13:52 10.71.57.0 u109380757 open "/logs/access.log.20.4.gz" flags READ mode 0666
+May 17 14:13:52 10.71.57.0 u109380757 open "/logs/access.log.20.3.gz" flags READ mode 0666
+May 17 14:13:52 10.71.57.0 u109380757 close "/logs/access.log.20.4.gz" bytes read 768 written 0
+May 17 14:13:52 10.71.57.0 u109380757 [10.71.57.0|get|0|768|0|0|0|2f6c6f67732f6163636573732e6c6f672e32302e342e677a|]
+May 17 14:13:52 10.71.57.0 u109380757 close "/logs/access.log.20.3.gz" bytes read 1560 written 0
+May 17 14:13:52 10.71.57.0 u109380757 [10.71.57.0|get|0|1560|0|0|0|2f6c6f67732f6163636573732e6c6f672e32302e332e677a|]
+May 17 14:13:52 10.71.57.0 u109380757 open "/logs/access.log.18.gz" flags READ mode 0666
+May 17 14:13:53 10.71.57.0 u109380757 open "/logs/access.log.19.7.gz" flags READ mode 0666
+May 17 14:13:53 10.71.57.0 u109380757 close "/logs/access.log.18.gz" bytes read 7109 written 0
+May 17 14:13:53 10.71.57.0 u109380757 [10.71.57.0|get|1|7109|0|0|0|2f6c6f67732f6163636573732e6c6f672e31382e677a|]
+May 17 14:13:53 10.71.57.0 u109380757 close "/logs/access.log.19.7.gz" bytes read 953 written 0
+May 17 14:13:53 10.71.57.0 u109380757 [10.71.57.0|get|0|953|0|0|0|2f6c6f67732f6163636573732e6c6f672e31392e372e677a|]
+May 17 14:13:53 10.71.57.0 u109380757 open "/logs/access.log.14.gz" flags READ mode 0666
+May 17 14:13:53 10.71.57.0 u109380757 open "/logs/access.log.13.gz" flags READ mode 0666
+May 17 14:13:53 10.71.57.0 u109380757 close "/logs/access.log.14.gz" bytes read 4720 written 0
+May 17 14:13:53 10.71.57.0 u109380757 [10.71.57.0|get|0|4720|0|0|0|2f6c6f67732f6163636573732e6c6f672e31342e677a|]
+May 17 14:13:53 10.71.57.0 u109380757 close "/logs/access.log.13.gz" bytes read 4086 written 0
+May 17 14:13:53 10.71.57.0 u109380757 [10.71.57.0|get|0|4086|0|0|0|2f6c6f67732f6163636573732e6c6f672e31332e677a|]
+May 17 14:13:53 10.71.57.0 u109380757 open "/logs/sftp.log" flags READ mode 0666

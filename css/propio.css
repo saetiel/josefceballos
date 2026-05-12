@@ -1,0 +1,36 @@
+.banderas {
+     width: 2em;
+     height: auto;
+           
+}
+
+#avatar_fer {
+    width: 20%;
+}
+
+#cabecera {
+    background-color: #31C5FF !important;
+}
+
+#presentacion_txt {
+    text-align: justify;
+}
+
+.bordeCaptcha{
+    background-color: #ccc;
+    width: 500px;
+    height: 50px;
+    border-radius: 25px;
+}
+
+.humano{
+    background-color: #fff;
+    margin-top: 2.5%;
+}
+
+.botonEnviar {
+    display: none;
+}
+.botonEnviarActivado{
+    display:block;
+}

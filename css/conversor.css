@@ -1,0 +1,203 @@
+/* Aquí empieza el CSS de la hoja de conversion*/
+.fondo_principal {
+    background-image: url(../assets/img/conversor/fondo_conversor.jpg);
+    background-attachment: fixed;
+    width: 1080px;
+    background-color: rgba(0,0,0,0.6);
+    align-content: center;
+    align-self: center;
+   
+}
+.nueva_entrada_ico {
+    width: 1em;
+    height: 1em;
+}
+
+.starwars_ico {
+    align-self: center;
+    width: 100%;
+
+}
+
+.text_rules {
+    align-content: center;
+    align-self: center;
+    border-radius: 50px;
+    background-image: url(../assets/img/conversor/stars_unsplash.jpg);
+    
+    -webkit-box-shadow: 10px 10px 31px 0px rgba(255,255,255,1);
+    -moz-box-shadow: 10px 10px 31px 0px rgba(255,255,255,1);
+    box-shadow: 10px 10px 31px 0px rgba(255,255,255,1);
+    -webkit-box-shadow: inset 10px 0px 31px 0px rgba(255,255,204,1);
+    -moz-box-shadow: inset 0px 0px 31px 0px rgba(255,255,204,1);
+    box-shadow: inset 0px 0px 31px 0px rgba(255,255,204,1);
+    padding: 2em;
+    border:2px solid #ffffcc;
+}
+
+
+
+.d6_d20_conversor {
+    color:#ffed00;
+    text-align: center;
+    font-size: 2em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 26.32pt;
+}
+
+.rules_conversor {
+    color:#fff;
+    text-align: justify;
+}
+
+
+.firma_footer {
+    color:#fff;
+    text-align: right;
+}
+
+.volver {
+    text-decoration: underline;
+    font-family: 'Poppins', sans-serif;
+    font-weight: regular;
+    font-size: 1em;
+    color:#00ffff;
+}
+
+/*Aquí empiezan los estilos del div de la ficha D6*/
+
+.imagen_dados {
+    width: 10%;
+    align-self: center;
+}
+
+.dseis_titulo {
+    color: #ffed00 !important;
+    text-align: center;
+    font-family: 'poppins', sans-serif;
+    font-weight: bold;
+    font-size: 2.5em;
+    text-transform: uppercase;
+}
+
+.ficha_d6 {
+       
+    border-radius: 20px;
+    background-image: url(../assets/img/conversor/stars_unsplash.jpg);
+    border-style: groove;
+}
+
+.contenedor_formulario {
+    
+    border: 2px solid green;
+    
+}
+
+.selectores_ficha {
+   
+    color:#ffed00;
+    font-family: 'roboto', sans-serif;
+    font-size: .9em;
+    text-align: right;
+    
+    
+}
+
+.cajas_texto {
+    border-radius: 20px;
+    font-family: 'roboto', sans-serif;
+    text-align: center;
+    font-size: .9em;
+    color: #0026ff;
+    
+    
+    
+}
+
+
+.avatar_clase {
+    border-radius:10px;
+    border: 2px solid red;
+    
+    
+}
+
+.desplegable {
+    color:#ffed00;
+    font-size: 1.5em;
+    text-align: right;
+    line-height: 0.2em;
+    
+    
+}
+
+.cajas_texto {
+    grid-area: dados;
+}
+
+.desplegable :hover {
+    cursor: pointer;
+    
+}
+.btn {
+    align-self: center;
+}
+
+.caja_puntos {
+    font-family: 'roboto', sans-serif;
+    text-align: center;
+    font-size: .9em;
+    color: #0026ff;
+    width: 90%;
+    
+
+}
+.nombre_del_pj_copia {
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1em;
+    color: #cc9933;
+    
+    
+}
+
+.caja_armas {
+    background: #fff;
+   
+  
+}
+
+
+.registro_creditos {
+    color:#0026ff;
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1em;
+    width: 75%;
+    
+}
+
+.d6btn {
+    border-radius: 10px;
+    background-color: #fff;
+    border-style: groove;
+    border: 1px solid #cc9933;
+    filter: filter
+}
+
+.pf {
+    color:#ffed00;
+    font-family: 'roboto', sans-serif;
+    font-size: .9em;
+    text-align: center;
+}
+
+.input {
+    box-sizing: border-box;
+    
+}
+
